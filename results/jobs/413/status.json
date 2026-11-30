@@ -1,0 +1,23 @@
+{
+  "state": "error",
+  "issue": 413,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-11-30T07:38:34+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN117095384A（6 篇/局）",
+    "    OPD 暂未返回数据，16s 后重试（1/2）",
+    "    OPD 暂未返回数据，45s 后重试（2/2）",
+    "Traceback (most recent call last):\n  File \"/home/runner/work/global-dossier/global-dossier/runner/opd.py\", line 694, in family_by_publication\n    members = client.family(parts, bul_type=bul_type)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/global-dossier/global-dossier/runner/opd.py\", line 504, in family\n    data = self._post_with_retry(\"/app/opdgw/wsh0701\", body, kind=\"family\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/global-dossier/global-dossier/runner/opd.py\", line 364, in _post_with_retry\n    return self._post(path, body, timeout=timeout, kind=kind)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/global-dossier/global-dossier/runner/opd.py\", line 275, in _post\n    self._check(data)\n  File \"/home/runner/work/global-dossier/global-dossier/runner/opd.py\", line 351, in _check\n    raise OpdError(code or \"UNKNOWN\", joined or STATUS_HINTS.get(code) or \"OPD 返回失败\")\nopd.OpdError: [1] C10033-E：情報が取得できませんでした。（J-PlatPat 暂未提供该 CN 号的同族数据（CNIPA 案卷连携异常或维护窗口））\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/global-dossier/global-dossier/runner/job.py\", line 323, in main\n    full = collect(\n           ^^^^^^^^\n  File \"/home/runner/work/global-dossier/global-dossier/runner/fetch.py\", line 528, in collect\n    input_parts, members = family_by_publication(client, query)\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/global-dossier/global-dossier/runner/opd.py\", line 698, in family_by_publication\n    raise OpdError(\nopd.OpdError: [1] J-PlatPat 暂未提供 CN117095384A 的同族数据（CNIPA 案卷连携异常或维护窗口），请稍后重新提交\n"
+  ],
+  "query": "CN117095384A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": false,
+  "error": "OpdError: [1] J-PlatPat 暂未提供 CN117095384A 的同族数据（CNIPA 案卷连携异常或维护窗口），请稍后重新提交",
+  "finished_at": "2026-11-30T07:39:39+00:00"
+}
