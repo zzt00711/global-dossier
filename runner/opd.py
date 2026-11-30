@@ -89,15 +89,6 @@ NO_DOSSIER_HINT = (
     "常见原因是公开号位数或 kind code 有误，"
     "请核对完整公开号（如 CN111316876A，CN 公开号为 9 位数字 + kind code）后重试"
 )
-# 入口查询最终失败时追加的解释。STATUS_CD_A=1 + C10033-E（「情報が取得できませんでした。」）
-# 既可能是限流抖动，也可能是该局案卷连携整体未就绪：CN 号走 CNIPA，
-# 周末窗口（土曜 01:00～月曜 01:00 JST）与 J-PlatPat 维护后数据重装期间，
-# 会大批量返回此码。这种情况与号码本身无关，必须说清楚，避免用户反复重提。
-FAMILY_UNAVAILABLE_HINT = (
-    "常见原因是 J-PlatPat 与 CNIPA 的案卷连携暂不可用"
-    "（CNIPA 周末窗口、J-PlatPat 维护后数据重装，或上游临时故障），"
-    "与号码本身无关，请隔一段时间再试"
-)
 # 入口同族查询的重试间隔（秒）；该接口失败即整单失败，值得等久一点。
 # 实测 J-PlatPat 的软失败可持续 2~3 分钟以上，故把窗口拉到约 10 分钟，
 # 仍在 job 的 30 分钟上限内；正常任务不会走到这里。
@@ -690,7 +681,7 @@ def family_by_publication(
             raise OpdError(
                 exc.status,
                 f"J-PlatPat 暂未返回 {raw} 的同族信息，已重试 "
-                f"{len(FAMILY_RETRY_DELAYS)} 次仍失败。{FAMILY_UNAVAILABLE_HINT}",
+                f"{len(FAMILY_RETRY_DELAYS)} 次仍失败，请稍后重新提交",
             ) from exc
         raise
     if not members:
