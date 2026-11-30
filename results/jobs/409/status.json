@@ -1,0 +1,130 @@
+{
+  "state": "done",
+  "issue": 409,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-11-30T06:56:40+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN116134719A（6 篇/局）",
+    "    META US Notice of Allowance and Fees Due (PTOL-85)  仅登记元数据（不下载 PDF）",
+    "    OK  US Claims  316 KB",
+    "    META US Search information including classification, databases and other search related notes  仅登记元数据（不下载 PDF）",
+    "    OK  US Examiner's search strategy and results  22 KB",
+    "    META US Issue Notification  仅登记元数据（不下载 PDF）",
+    "    OK  US List of References cited by applicant and considered by examiner  201 KB"
+  ],
+  "query": "CN116134719A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN116134719A",
+    "family_counts": {
+      "US": 1,
+      "CN": 1,
+      "WO": 1,
+      "DE": 1
+    },
+    "generated_at": "2026-11-30T06:56:43+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "US",
+        "app_num": "US.202016945666.A",
+        "status": "ok",
+        "doc_total": 31,
+        "picked": [
+          {
+            "name": "Notice of Allowance and Fees Due (PTOL-85)",
+            "family": "final_grant",
+            "date": "2022-01-21",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2020-07-31",
+            "status": "ok",
+            "bytes": 323341,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/409/CN116134719A/US/2020-07-31_US_Claims_WZCPHRXEAPX3.pdf",
+            "error": null
+          },
+          {
+            "name": "Search information including classification, databases and other search related notes",
+            "family": "citation",
+            "date": "2021-11-17",
+            "status": "meta_only",
+            "bytes": 20168,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Examiner's search strategy and results",
+            "family": "citation",
+            "date": "2021-11-17",
+            "status": "ok",
+            "bytes": 22984,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/409/CN116134719A/US/2021-11-17_US_Examiner%27s_search_strategy_and_results_2FNTRDFLYX10.pdf",
+            "error": null
+          },
+          {
+            "name": "Issue Notification",
+            "family": "final_grant",
+            "date": "2022-03-09",
+            "status": "meta_only",
+            "bytes": 48273,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "List of References cited by applicant and considered by examiner",
+            "family": "citation",
+            "date": "2022-01-21",
+            "status": "ok",
+            "bytes": 205824,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/409/CN116134719A/US/2022-01-21_US_List_of_References_cited_by_applicant_and_considered_by_exam_JYDF8DFLYX11.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，本代（2021-08-02）未取到文书，已降级使用上一代（2020-07-31）"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202180058958.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "WO",
+        "app_num": "US.2021044121.W",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "DE",
+        "app_num": "DE.112021004093.T",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-11-30T06:57:04+00:00"
+}
