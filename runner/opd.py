@@ -93,6 +93,10 @@ NO_DOSSIER_HINT = (
 # 实测 J-PlatPat 的软失败可持续 2~3 分钟以上，故把窗口拉到约 10 分钟，
 # 仍在 job 的 30 分钟上限内；正常任务不会走到这里。
 FAMILY_RETRY_DELAYS = (5.0, 30.0, 90.0, 180.0, 300.0)
+# C10033-E（情報が取得できませんでした）多为上游案卷未就绪，例如 CNIPA 连携
+# 在维护窗口内或维护后尚未回灌数据；这种失败重试 10 分钟也常常无效，只缩到
+# 约 1 分钟兜住瞬时抖动，让用户尽快看到明确提示而不是干等。
+C10033_RETRY_DELAYS = (15.0, 45.0)
 # 成员级接口（wsh0501 / wsh0901）的短重试：单篇失败只影响一篇，
 # 等 5 分钟没有意义，3 次、合计约 20 秒足够兜住瞬时抖动。
 SHORT_RETRY_DELAYS = (2.0, 5.0, 10.0)
@@ -117,6 +121,7 @@ MSG_HINTS = {
     "C10130-E": "J-PlatPat 验证码校验未通过，请稍后重试",
     "C10131-E": "J-PlatPat 服务器繁忙（外部系统连携错误），请稍后重试",
     "C10132-E": "J-PlatPat 同一 IP 验证码次数超限，请稍后重试",
+    "C10033-E": "J-PlatPat 暂未提供该 CN 号的同族数据（CNIPA 案卷连携异常或维护窗口）",
 }
 
 # MSG_LIST 为空壳（STATUS_CD_A=8 时常见 [{}] 或 MSG_ID==""）时，
@@ -320,14 +325,19 @@ class OpdClient:
         messages: list[str] = []
         for item in _as_list(info.get("MSG_LIST")):
             if isinstance(item, dict):
+                mid = str(item.get("ID") or "").strip()
                 text = item.get("MSG") or item.get("MESSAGE") or item.get("MSG_TXT")
                 if not text:
-                    mid = str(item.get("ID") or "").strip()
                     # 空壳条目（STATUS_CD_A=8 的 [{}]）没有任何可用信息，
                     # 直接 str(item) 会得到 "{}"，不如跳过交给状态码兜底。
                     if not mid:
                         continue
                     text = f"{mid}：{MSG_HINTS[mid]}" if mid in MSG_HINTS else mid
+                elif mid in MSG_HINTS:
+                    # 有日文原文时也要带上 ID 与中文提示：
+                    # 否则 _needs_reauth（靠 message 里出现 C10131-E）永远失效，
+                    # 用户也只看到一句「情報が取得できませんでした。」。
+                    text = f"{mid}：{text}（{MSG_HINTS[mid]}）"
                 messages.append(str(text))
             else:
                 messages.append(str(item))
@@ -353,12 +363,18 @@ class OpdClient:
             try:
                 return self._post(path, body, timeout=timeout, kind=kind)
             except OpdError as exc:
-                if not _is_transient(exc) or attempt >= len(FAMILY_RETRY_DELAYS):
+                # C10033-E 多为上游案卷未就绪，只做约 1 分钟短重试
+                delays = (
+                    C10033_RETRY_DELAYS
+                    if "C10033-E" in exc.message
+                    else FAMILY_RETRY_DELAYS
+                )
+                if not _is_transient(exc) or attempt >= len(delays):
                     raise
-                wait = FAMILY_RETRY_DELAYS[attempt] + random.random() * 3
+                wait = delays[attempt] + random.random() * 3
                 print(
                     f"    OPD 暂未返回数据，{wait:.0f}s 后重试"
-                    f"（{attempt + 1}/{len(FAMILY_RETRY_DELAYS)}）"
+                    f"（{attempt + 1}/{len(delays)}）"
                 )
                 time.sleep(wait)
                 attempt += 1
@@ -678,6 +694,12 @@ def family_by_publication(
         members = client.family(parts, bul_type=bul_type)
     except OpdError as exc:
         if _is_transient(exc):
+            if "C10033-E" in exc.message:
+                raise OpdError(
+                    exc.status,
+                    f"J-PlatPat 暂未提供 {raw} 的同族数据"
+                    "（CNIPA 案卷连携异常或维护窗口），请稍后重新提交",
+                ) from exc
             raise OpdError(
                 exc.status,
                 f"J-PlatPat 暂未返回 {raw} 的同族信息，已重试 "
