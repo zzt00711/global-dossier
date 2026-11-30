@@ -1,0 +1,395 @@
+{
+  "query": "CN117501072A",
+  "input": {
+    "CNTRY_CD_PART": "CN",
+    "NUM_PART": "117501072",
+    "KIND_CD_PART": "A"
+  },
+  "generated_at": "2026-11-30T06:57:18+00:00",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs_per_office": 6,
+  "download": true,
+  "family_counts": {
+    "JP": 1,
+    "CN": 1,
+    "WO": 1
+  },
+  "members": [
+    {
+      "country": "JP",
+      "app_num": "JP.2023531708.A",
+      "app_date": "2022-05-23",
+      "family_id": "84691250",
+      "pub_nums": [
+        "JP.WO2023276488.A1"
+      ],
+      "status": "ok",
+      "doc_total": 29,
+      "picked": [
+        {
+          "doc_id": "Decision_to_Grant_a_Patent_06125614170_JP",
+          "name": "特許査定",
+          "name_en": "Decision to Grant a Patent",
+          "date": "2026-01-13",
+          "family": "final_grant",
+          "status": "meta_only",
+          "tender_date": "2026-01-13"
+        },
+        {
+          "doc_id": "Notice_of_Reasons_for_Refusal_06125488562_JP",
+          "name": "拒絶理由通知書",
+          "name_en": "Notice of Reasons for Refusal",
+          "date": "2025-11-11",
+          "family": "rejection",
+          "tender_date": "2025-11-11",
+          "file": "JP/2025-11-11_JP_Notice_of_Reasons_for_Refusal_125488562_JP.pdf",
+          "bytes": 184519,
+          "status": "ok"
+        },
+        {
+          "doc_id": "Written_Opinion_52502674256_JP",
+          "name": "意見書",
+          "name_en": "Written Opinion",
+          "date": "2025-12-05",
+          "family": "applicant",
+          "tender_date": "2025-12-05",
+          "file": "JP/2025-12-05_JP_Written_Opinion_502674256_JP.pdf",
+          "bytes": 165152,
+          "status": "ok"
+        },
+        {
+          "doc_id": "Claims_62339929467_JP",
+          "name": "請求の範囲",
+          "name_en": "Claims",
+          "date": "2023-12-07",
+          "family": "claims",
+          "tender_date": "2023-12-07",
+          "file": "JP/2023-12-07_JP_Claims_339929467_JP.pdf",
+          "bytes": 107978,
+          "status": "ok"
+        },
+        {
+          "doc_id": "Written_Amendment_%2528voluntary-content%2529_52502674258_JP",
+          "name": "手続補正書（自発・内容）",
+          "name_en": "Written Amendment (voluntary-content)",
+          "date": "2025-12-05",
+          "family": "applicant",
+          "tender_date": "2025-12-05",
+          "file": "JP/2025-12-05_JP_Written_Amendment_(voluntary-content)_502674258_JP.pdf",
+          "bytes": 130645,
+          "status": "ok"
+        },
+        {
+          "doc_id": "Written_Statement_%2528applicant%252Fdemandant%2529_52302644712_JP",
+          "name": "上申書（出願人・請求人）",
+          "name_en": "Written Statement (applicant/demandant)",
+          "date": "2023-12-07",
+          "family": "applicant",
+          "tender_date": "2023-12-07",
+          "file": "JP/2023-12-07_JP_Written_Statement_(applicant_demandant)_302644712_JP.pdf",
+          "bytes": 103154,
+          "status": "ok"
+        }
+      ],
+      "title": "Rotation detector",
+      "documents": [
+        {
+          "doc_id": "Priority_Document_62360300814_JP",
+          "name": "優先権書類",
+          "date": "2023-04-03",
+          "family": "other",
+          "group": "4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "Drawings_62371160004_JP",
+          "name": "図面",
+          "date": "2023-04-03",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Attached_Document_62311200044_JP",
+          "name": "添付書類",
+          "date": "2023-04-03",
+          "family": "other",
+          "group": "4,101,102",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "International_Search_Report%2528in_Japanese%2529_62311200044_JP",
+          "name": "国際調査報告（日本語）",
+          "date": "2023-04-03",
+          "family": "other",
+          "group": "4,101,102",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Communication_of_International_Applications_62311200041_JP",
+          "name": "国際公開",
+          "date": "2023-04-03",
+          "family": "other",
+          "group": "1,4,102",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "Attached_Document_62311200041_JP",
+          "name": "添付書類",
+          "date": "2023-04-03",
+          "family": "other",
+          "group": "1,4,102",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Front_Page_Drawings__62371160004_JP",
+          "name": "日本語国際公開要約図（職権）",
+          "date": "2023-04-03",
+          "family": "other",
+          "group": "1,4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "Attached_Document_62360300814_JP",
+          "name": "添付書類",
+          "date": "2023-04-03",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Written_Statement_%2528applicant%252Fdemandant%2529_52302644712_JP",
+          "name": "上申書（出願人・請求人）",
+          "date": "2023-12-07",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "National_Entry_Form_52302644706_JP",
+          "name": "国内書面",
+          "date": "2023-12-07",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Written_Amendment_%2528voluntary-content%2529_52302644710_JP",
+          "name": "手続補正書（自発・内容）",
+          "date": "2023-12-07",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Description_62339929467_JP",
+          "name": "明細書",
+          "date": "2023-12-07",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Claims_62339929467_JP",
+          "name": "請求の範囲",
+          "date": "2023-12-07",
+          "family": "claims",
+          "group": "1,4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Abstract_62339929467_JP",
+          "name": "要約書",
+          "date": "2023-12-07",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Drawings_62339929467_JP",
+          "name": "図面",
+          "date": "2023-12-07",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "International_Applications_%2528Communication_of_International_Applications_in_Japanese%2529_62339929467_JP",
+          "name": "日本語国際公開（職権）",
+          "date": "2023-12-07",
+          "family": "other",
+          "group": "1,4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "Attached_Document_62442100603_JP",
+          "name": "添付書類",
+          "date": "2024-01-22",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "International_Preliminary_Report_on_Patentability_%2528Chapter_I_of_the_Patent_Cooperation_Treaty%2529_62442100603_JP",
+          "name": "特許性に関する国際予備報告（第Ｉ章）",
+          "date": "2024-01-22",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Attached_Document_62442100602_JP",
+          "name": "添付書類",
+          "date": "2024-01-22",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "International_Preliminary_Report_on_Patentability_%2528Chapter_I_of_the_Patent_Cooperation_Treaty%2529_62442100602_JP",
+          "name": "特許性に関する国際予備報告（第Ｉ章）",
+          "date": "2024-01-22",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Notification_of_Determination_of_Application_Number_02124037295_JP",
+          "name": "出願番号特定通知書",
+          "date": "2024-03-26",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Notification_of_Determination_of_Application_Number_02124037296_JP",
+          "name": "出願番号特定通知書",
+          "date": "2024-03-26",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Notification_of_Change_of_Agent_%2528applicant%252Fdemandant%2529_52402036231_JP",
+          "name": "代理人変更届（出願人・請求人）",
+          "date": "2024-09-18",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Request_for_Examination_52500482176_JP",
+          "name": "出願審査請求書",
+          "date": "2025-03-04",
+          "family": "other",
+          "group": "4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "Notification_of_Change_of_Agent_%2528applicant%252Fdemandant%2529_52501117753_JP",
+          "name": "代理人変更届（出願人・請求人）",
+          "date": "2025-05-23",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Notice_of_Reasons_for_Refusal_06125488562_JP",
+          "name": "拒絶理由通知書",
+          "date": "2025-11-11",
+          "family": "rejection",
+          "group": "2,21,101,102",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Written_Opinion_52502674256_JP",
+          "name": "意見書",
+          "date": "2025-12-05",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Written_Amendment_%2528voluntary-content%2529_52502674258_JP",
+          "name": "手続補正書（自発・内容）",
+          "date": "2025-12-05",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Decision_to_Grant_a_Patent_06125614170_JP",
+          "name": "特許査定",
+          "date": "2026-01-13",
+          "family": "final_grant",
+          "group": "2,23,101,102",
+          "excluded": false,
+          "picked": true
+        }
+      ],
+      "note": "该局同族成员 1 个，使用本代原申请"
+    },
+    {
+      "country": "CN",
+      "app_num": "CN.202280042574.A",
+      "app_date": "2022-05-23",
+      "family_id": "84691250",
+      "pub_nums": [
+        "CN.117501072.A"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    },
+    {
+      "country": "WO",
+      "app_num": "JP.2022021057.W",
+      "app_date": "2022-05-23",
+      "family_id": "84691250",
+      "pub_nums": [
+        "WO.2023276488.A1"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    }
+  ],
+  "anchor": {
+    "app_num": "CN.202280042574.A",
+    "app_date": "2022-05-23",
+    "family_id": "84691250"
+  }
+}
