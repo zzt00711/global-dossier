@@ -8,8 +8,12 @@ permissions:
   contents: write
   issues: write
 
+# 按 Issue 分组的并发：不同任务互不排队。
+# 不用全局组的原因：GitHub 每个并发组只保留 1 个等待中的 run，
+# 全局组下后到的任务会把先前排队的 run 直接取消（cancelled 不执行任何步骤，
+# Issue 于是永远 open、无评论、无 status.json）。
 concurrency:
-  group: opd-global
+  group: opd-${{ github.event.issue.number }}
   cancel-in-progress: false
 
 jobs:
