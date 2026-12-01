@@ -1,0 +1,40 @@
+name: GD Token Broker
+
+# Global Dossier 的 Okta token 只有 30 分钟，且账号强制 MFA，无法在 Actions 里登录。
+# 这里做单点续期：每 5 分钟用上一次轮换出的 refresh_token 换新 token，
+# 写回仓库 Variables（GD_ACCESS_TOKEN / GD_REFRESH_TOKEN / GD_TOKEN_EXPIRES）。
+# 业务任务（opd-job.yml）只读 GD_ACCESS_TOKEN，绝不自己刷新，
+# 避免 refresh token 轮换被并发请求顶掉。
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# 续期必须串行，否则两次刷新会互相使对方失效
+concurrency:
+  group: gd-token
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install deps
+        run: python -m pip install --quiet requests curl_cffi
+
+      - name: Refresh token
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+          REPO: ${{ github.repository }}
+        run: python runner/gdtoken.py
