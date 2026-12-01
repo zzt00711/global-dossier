@@ -1,0 +1,790 @@
+{
+  "query": "CN112352203A",
+  "input": {
+    "CNTRY_CD_PART": "CN",
+    "NUM_PART": "112352203",
+    "KIND_CD_PART": "A"
+  },
+  "generated_at": "2026-12-01T10:14:16+00:00",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs_per_office": 2,
+  "download": true,
+  "family_counts": {
+    "CN": 1,
+    "US": 2,
+    "KR": 1,
+    "EP": 1,
+    "JP": 1
+  },
+  "members": [
+    {
+      "country": "CN",
+      "app_num": "CN.201980043771.A",
+      "app_date": "2019-06-14",
+      "family_id": null,
+      "pub_nums": [
+        "CN112352203A"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    },
+    {
+      "country": "US",
+      "app_num": "US.PCT/US19/37163.W",
+      "app_date": "2019-06-14",
+      "family_id": null,
+      "pub_nums": [
+        "WO2020005574A1"
+      ],
+      "status": "doc_list_failed",
+      "doc_total": 0,
+      "picked": [],
+      "error": "[SKIP] US PCT/US19/37163 是 PCT 国际阶段成员，无国家局案卷，已跳过"
+    },
+    {
+      "country": "KR",
+      "app_num": "KR.20217001974.A",
+      "app_date": "2019-06-14",
+      "family_id": null,
+      "pub_nums": [
+        "KR20210024570A"
+      ],
+      "status": "no_doc",
+      "doc_total": 1,
+      "picked": [],
+      "title": "LIGHT HOMOGENIZING ELEMENTS WITH CORRECTIVE FEATURES",
+      "documents": [
+        {
+          "doc_id": "[Patent_Application]_Paper_according_to_the_Article_203_of_Patent_Act_112021007723477",
+          "name": "[Patent Application] Paper according to the Article 203 of Patent Act",
+          "date": "2021-01-20",
+          "family": "other",
+          "group": "1",
+          "excluded": true,
+          "picked": false
+        }
+      ],
+      "error": "该国 1 份文书均为申请文件或程序性表格，无实质审查文书可取"
+    },
+    {
+      "country": "EP",
+      "app_num": "EP.19734631.A",
+      "app_date": "2019-06-14",
+      "family_id": null,
+      "pub_nums": [
+        "EP3814841A1"
+      ],
+      "status": "ok",
+      "doc_total": 19,
+      "picked": [
+        {
+          "doc_id": "LD0BZBM7X6F9RL9",
+          "name": "Application deemed to be withdrawn (non-payment of renewal fee)",
+          "name_en": "Application deemed to be withdrawn (non-payment of renewal fee)",
+          "date": "2023-01-24",
+          "family": "rejection",
+          "tender_date": "2023-01-24",
+          "file": "EP/2023-01-24_EP_Application_deemed_to_be_withdrawn_(non-payment_of_renewal_f_BZBM7X6F9RL9.pdf",
+          "bytes": 40553,
+          "status": "ok"
+        },
+        {
+          "doc_id": "E5Y74W5W8901DSU",
+          "name": "Communication of amended entries concerning the representative",
+          "name_en": "Communication of amended entries concerning the representative",
+          "date": "2021-03-16",
+          "family": "applicant",
+          "tender_date": "2021-03-16",
+          "file": "EP/2021-03-16_EP_Communication_of_amended_entries_concerning_the_representati_74W5W8901DSU.pdf",
+          "bytes": 27774,
+          "status": "ok"
+        }
+      ],
+      "title": "LIGHT HOMOGENIZING ELEMENTS WITH CORRECTIVE FEATURES",
+      "documents": [
+        {
+          "doc_id": "E3VV5T3D1207DSU",
+          "name": "Annex to a communication",
+          "date": "2019-10-07",
+          "family": "other",
+          "group": "22,2,101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "E39X9XKD4348DSU",
+          "name": "Published international application - A1",
+          "date": "2020-01-02",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "E39X9XKE7359DSU",
+          "name": "Copy of the international search report",
+          "date": "2020-01-02",
+          "family": "other",
+          "group": "101,102,5",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "E4BYZ38U9130DSU",
+          "name": "Priority document (electronically transmitted)",
+          "date": "2020-01-21",
+          "family": "other",
+          "group": "unknown",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "E5GVGERM5257DSU",
+          "name": "Information on entry into European phase",
+          "date": "2020-11-06",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "E5QUAOU45069DSU",
+          "name": "Copy of the international preliminary report on patentability",
+          "date": "2021-01-11",
+          "family": "other",
+          "group": "23,2,101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "E5RD4OGJ6615DSU",
+          "name": "Request for entry into the European phase",
+          "date": "2021-01-15",
+          "family": "other",
+          "group": "4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "E5RD4OKK0382DSU",
+          "name": "Amended claims filed after receipt of (European) search report",
+          "date": "2021-01-15",
+          "family": "applicant",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "E5RD4ONA9125DSU",
+          "name": "(Electronic) Receipt",
+          "date": "2021-01-15",
+          "family": "other",
+          "group": "unknown",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "E5S0NBIL2808DSU",
+          "name": "Communication to designated inventor",
+          "date": "2021-02-01",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "E5S0NHYV6215DSU",
+          "name": "Communication to designated inventor",
+          "date": "2021-02-01",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "E5S0NODH5361DSU",
+          "name": "Communication regarding comments on written opinion/amendment of application/payment of claims fee",
+          "date": "2021-02-03",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "E5S0N0VY8310DSU",
+          "name": "Communication to designated inventor",
+          "date": "2021-02-01",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "E5Y74W5W8901DSU",
+          "name": "Communication of amended entries concerning the representative",
+          "date": "2021-03-16",
+          "family": "applicant",
+          "group": "unknown",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "E5Y75V1S6232656",
+          "name": "Document concerning representation",
+          "date": "2021-02-26",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "E52A415P4501DSU",
+          "name": "Notification on forthcoming publication of bibliographic data",
+          "date": "2021-04-08",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "L670N0B51RHSPNS",
+          "name": "Notice drawing attention to the payment of the renewal fee and additional fee",
+          "date": "2022-08-03",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LD0BZBM7X6F9RL9",
+          "name": "Application deemed to be withdrawn (non-payment of renewal fee)",
+          "date": "2023-01-24",
+          "family": "rejection",
+          "group": "2",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "LGZQX87XTA1B92D",
+          "name": "Refund of fees",
+          "date": "2023-05-04",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        }
+      ],
+      "note": "该局同族成员 1 个，使用本代原申请"
+    },
+    {
+      "country": "US",
+      "app_num": "US.16433285.A",
+      "app_date": "2019-06-06",
+      "family_id": null,
+      "pub_nums": [
+        "US20200004013A1"
+      ],
+      "status": "ok",
+      "doc_total": 30,
+      "picked": [
+        {
+          "doc_id": "KZ31C33SLDFLYX5",
+          "name": "Non-Final Rejection",
+          "name_en": "Non-Final Rejection",
+          "date": "2022-02-02",
+          "family": "rejection",
+          "tender_date": "2022-02-02",
+          "file": "US/2022-02-02_US_Non-Final_Rejection_1C33SLDFLYX5.pdf",
+          "bytes": 522882,
+          "status": "ok"
+        },
+        {
+          "doc_id": "JWKYAPAKRXEAPX2",
+          "name": "Claims",
+          "name_en": "Claims",
+          "date": "2019-06-06",
+          "family": "claims",
+          "tender_date": "2019-06-06",
+          "file": "US/2019-06-06_US_Claims_YAPAKRXEAPX2.pdf",
+          "bytes": 121508,
+          "status": "ok"
+        }
+      ],
+      "title": "LIGHT HOMOGENIZING ELEMENTS WITH CORRECTIVE FEATURES",
+      "documents": [
+        {
+          "doc_id": "L795WJ27GREENX1",
+          "name": "Abandonment",
+          "date": "2022-08-29",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "KZ31C33SLDFLYX5",
+          "name": "Non-Final Rejection",
+          "date": "2022-02-02",
+          "family": "rejection",
+          "group": "2, 22",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "KZ31C33TLDFLYX5",
+          "name": "List of references cited by examiner",
+          "date": "2022-02-02",
+          "family": "citation",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "KZ31C33ULDFLYX5",
+          "name": "Search information including classification, databases and other search related notes",
+          "date": "2022-02-02",
+          "family": "citation",
+          "group": "102",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "KZ31C33VLDFLYX5",
+          "name": "Bibliographic Data Sheet",
+          "date": "2022-02-02",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "KZ31C33WLDFLYX5",
+          "name": "List of References cited by applicant and considered by examiner",
+          "date": "2022-02-02",
+          "family": "citation",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "KZ31C33XLDFLYX5",
+          "name": "Examiner's search strategy and results",
+          "date": "2022-02-02",
+          "family": "citation",
+          "group": "5",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "KZ31C33YLDFLYX5",
+          "name": "List of References cited by applicant and considered by examiner",
+          "date": "2022-02-02",
+          "family": "citation",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "K4X30MK0RXEAPX3",
+          "name": "Notice of Publication",
+          "date": "2020-01-02",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "K1RZU058RXEAPX5",
+          "name": "Information Disclosure Statement (IDS) Form (SB08)",
+          "date": "2019-10-15",
+          "family": "other",
+          "group": "3",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "K1RZU059RXEAPX5",
+          "name": "Other reference-Patent/Application/Search Documents",
+          "date": "2019-10-15",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "K1RZU05ARXEAPX5",
+          "name": "Foreign Reference",
+          "date": "2019-10-15",
+          "family": "other",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "K1RZU05BRXEAPX5",
+          "name": "Foreign Reference",
+          "date": "2019-10-15",
+          "family": "other",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "K1RZU05CRXEAPX5",
+          "name": "Electronic Filing System Acknowledgment Receipt",
+          "date": "2019-10-15",
+          "family": "other",
+          "group": "2",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "JZ2W227DRXEAPX4",
+          "name": "Information Disclosure Statement (IDS) Form (SB08)",
+          "date": "2019-08-08",
+          "family": "other",
+          "group": "3",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "JZ2W227ERXEAPX4",
+          "name": "Foreign Reference",
+          "date": "2019-08-08",
+          "family": "other",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "JZ2W227FRXEAPX4",
+          "name": "Electronic Filing System Acknowledgment Receipt",
+          "date": "2019-08-08",
+          "family": "other",
+          "group": "2",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "JWTN2SX5RXEAPX1",
+          "name": "Filing Receipt",
+          "date": "2019-06-13",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "JWTMVHDURXEAPX2",
+          "name": "Fee Worksheet (SB06)",
+          "date": "2019-06-13",
+          "family": "other",
+          "group": "5",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "JWKYAPAIRXEAPX2",
+          "name": "Drawings-other than black and white line drawings",
+          "date": "2019-06-06",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "JWKYAPAJRXEAPX2",
+          "name": "Abstract",
+          "date": "2019-06-06",
+          "family": "other",
+          "group": "1",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "JWKYAPAKRXEAPX2",
+          "name": "Claims",
+          "date": "2019-06-06",
+          "family": "claims",
+          "group": "1",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "JWKYAPALRXEAPX2",
+          "name": "Specification",
+          "date": "2019-06-06",
+          "family": "other",
+          "group": "1",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "JWKYAPAMRXEAPX2",
+          "name": "Fee Worksheet (SB06)",
+          "date": "2019-06-06",
+          "family": "other",
+          "group": "5",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "JWKYAPANRXEAPX2",
+          "name": "Electronic Filing System Acknowledgment Receipt",
+          "date": "2019-06-06",
+          "family": "other",
+          "group": "2",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "JWKYAPAPRXEAPX2",
+          "name": "Transmittal Letter",
+          "date": "2019-06-06",
+          "family": "other",
+          "group": "unknown",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "JWQNL858LXEAPX4",
+          "name": "Assignee showing of ownership per 37 CFR 3.73",
+          "date": "2019-06-06",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "JWQNNY45LXEAPX5",
+          "name": "Power of Attorney",
+          "date": "2019-06-06",
+          "family": "other",
+          "group": "4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "JWKYAOHERXEAPX2",
+          "name": "Transmittal of New Application",
+          "date": "2019-06-06",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "JX1SEXO5RXEAPX1",
+          "name": "Placeholder sheet indicating presence of supplemental content in Supplemental Complex Repository for Examiners(SCORE)",
+          "date": "2019-06-06",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        }
+      ],
+      "note": "该局同族成员 2 个，本代（2019-06-14）未取到文书，已降级使用上一代（2019-06-06）"
+    },
+    {
+      "country": "JP",
+      "app_num": "JP.2020571831.A",
+      "app_date": "2019-06-14",
+      "family_id": null,
+      "pub_nums": [
+        "JP2021529982A"
+      ],
+      "status": "ok",
+      "doc_total": 18,
+      "picked": [
+        {
+          "doc_id": "Claims_52100373691",
+          "name": "Claims",
+          "name_en": "Claims",
+          "date": "2021-02-19",
+          "family": "claims",
+          "tender_date": "2021-02-19",
+          "file": "JP/2021-02-19_JP_Claims_52100373691.pdf",
+          "bytes": 64705,
+          "status": "ok"
+        }
+      ],
+      "title": "Light homogenizing element with corrective features",
+      "documents": [
+        {
+          "doc_id": "National_Entry_Form_52002648070",
+          "name": "National Entry Form",
+          "date": "2020-12-23",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Claims_52100373691",
+          "name": "Claims",
+          "date": "2021-02-19",
+          "family": "claims",
+          "group": "1,4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Abstract_52100373691",
+          "name": "Abstract",
+          "date": "2021-02-19",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Submission_of_Translation_of_International_Application_52100373691",
+          "name": "Submission of Translation of International Application",
+          "date": "2021-02-19",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Description_52100373691",
+          "name": "Description",
+          "date": "2021-02-19",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Drawings_52100373691",
+          "name": "Drawings",
+          "date": "2021-02-19",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Priority_Document_62160200296",
+          "name": "Priority Document",
+          "date": "2021-03-15",
+          "family": "other",
+          "group": "4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "Attached_Document_62160200296",
+          "name": "Attached Document",
+          "date": "2021-03-15",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Attached_Document_62142260280",
+          "name": "Attached Document",
+          "date": "2021-03-15",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "International_Preliminary_Report_on_Patentability_(Chapter_I_of_the_Patent_Cooperation_Treaty)_62142260280",
+          "name": "International Preliminary Report on Patentability (Chapter I of the Patent Cooperation Treaty)",
+          "date": "2021-03-15",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Drawings_62170730042",
+          "name": "Drawings",
+          "date": "2021-03-15",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Front_Page_Drawings_62170730042",
+          "name": "Front Page Drawings",
+          "date": "2021-03-15",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Drawings_62120720425",
+          "name": "Drawings",
+          "date": "2021-03-15",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Attached_Document_62110720421",
+          "name": "Attached Document",
+          "date": "2021-03-15",
+          "family": "other",
+          "group": "1,102,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Communication_of_International_Applications_62110720421",
+          "name": "Communication of International Applications",
+          "date": "2021-03-15",
+          "family": "other",
+          "group": "1,102,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "International_Search_Report_62110720423",
+          "name": "International Search Report",
+          "date": "2021-03-15",
+          "family": "other",
+          "group": "101,102,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Attached_Document_62110720423",
+          "name": "Attached Document",
+          "date": "2021-03-15",
+          "family": "other",
+          "group": "101,102,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Drawings_(Communication_of_International_Applications_in_Foreign_Language)_62120720425",
+          "name": "Drawings (Communication of International Applications in Foreign Language)",
+          "date": "2021-03-15",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        }
+      ],
+      "note": "该局同族成员 1 个，使用本代原申请"
+    }
+  ],
+  "anchor": {
+    "app_num": "CN.201980043771.A",
+    "app_date": "2019-06-14",
+    "family_id": null
+  }
+}

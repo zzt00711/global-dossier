@@ -1,0 +1,141 @@
+{
+  "state": "done",
+  "issue": 427,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-01T10:14:14+00:00",
+  "logs": [
+    "未命中缓存，开始抓取（GD）：CN112352203A（2 篇/局）",
+    "    OK  JP Claims  63 KB",
+    "    OK  EP Application deemed to be withdrawn (non-payment of renewal fee)  40 KB",
+    "    OK  EP Communication of amended entries concerning the representative  27 KB",
+    "    OK  US Non-Final Rejection  511 KB",
+    "    OK  US Claims  119 KB"
+  ],
+  "query": "CN112352203A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 2,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN112352203A",
+    "family_counts": {
+      "CN": 1,
+      "US": 2,
+      "KR": 1,
+      "EP": 1,
+      "JP": 1
+    },
+    "generated_at": "2026-12-01T10:14:16+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "CN",
+        "app_num": "CN.201980043771.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "US",
+        "app_num": "US.PCT/US19/37163.W",
+        "status": "doc_list_failed",
+        "doc_total": 0,
+        "picked": [],
+        "error": "[SKIP] US PCT/US19/37163 是 PCT 国际阶段成员，无国家局案卷，已跳过",
+        "note": null
+      },
+      {
+        "country": "KR",
+        "app_num": "KR.20217001974.A",
+        "status": "no_doc",
+        "doc_total": 1,
+        "picked": [],
+        "error": "该国 1 份文书均为申请文件或程序性表格，无实质审查文书可取",
+        "note": null
+      },
+      {
+        "country": "EP",
+        "app_num": "EP.19734631.A",
+        "status": "ok",
+        "doc_total": 19,
+        "picked": [
+          {
+            "name": "Application deemed to be withdrawn (non-payment of renewal fee)",
+            "family": "rejection",
+            "date": "2023-01-24",
+            "status": "ok",
+            "bytes": 40553,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/427/CN112352203A/EP/2023-01-24_EP_Application_deemed_to_be_withdrawn_%28non-payment_of_renewal_f_BZBM7X6F9RL9.pdf",
+            "error": null
+          },
+          {
+            "name": "Communication of amended entries concerning the representative",
+            "family": "applicant",
+            "date": "2021-03-16",
+            "status": "ok",
+            "bytes": 27774,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/427/CN112352203A/EP/2021-03-16_EP_Communication_of_amended_entries_concerning_the_representati_74W5W8901DSU.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "US",
+        "app_num": "US.16433285.A",
+        "status": "ok",
+        "doc_total": 30,
+        "picked": [
+          {
+            "name": "Non-Final Rejection",
+            "family": "rejection",
+            "date": "2022-02-02",
+            "status": "ok",
+            "bytes": 522882,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/427/CN112352203A/US/2022-02-02_US_Non-Final_Rejection_1C33SLDFLYX5.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2019-06-06",
+            "status": "ok",
+            "bytes": 121508,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/427/CN112352203A/US/2019-06-06_US_Claims_YAPAKRXEAPX2.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 2 个，本代（2019-06-14）未取到文书，已降级使用上一代（2019-06-06）"
+      },
+      {
+        "country": "JP",
+        "app_num": "JP.2020571831.A",
+        "status": "ok",
+        "doc_total": 18,
+        "picked": [
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2021-02-19",
+            "status": "ok",
+            "bytes": 64705,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/427/CN112352203A/JP/2021-02-19_JP_Claims_52100373691.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      }
+    ]
+  },
+  "finished_at": "2026-12-01T10:14:34+00:00"
+}
