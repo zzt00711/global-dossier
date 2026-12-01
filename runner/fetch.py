@@ -2,8 +2,9 @@
 # -*- coding: utf-8 -*-
 """按 CN 公开号抓取五局同族审查文书。
 
+数据源默认 Global Dossier（runner/gdclient.py），SOURCE=opd 时回退 J-PlatPat OPD。
 流程：
-    wsh0701 族列表 -> 逐局 wsh0501 文书列表 -> 筛选 -> wsh0901 + PDF 下载
+    同族列表 -> 逐局文书列表 -> 筛选 -> 直链 + PDF 下载
 
 产物：
     out/<query>/manifest.json
@@ -23,6 +24,7 @@ from opd import (
     OpdClient,
     OpdError,
     family_by_publication,
+    parse_cn_publication,
     parse_member_num,
 )
 
@@ -57,6 +59,14 @@ EXCLUDE_NAME = re.compile(
     r"|electronic\s+filing\s+system|maintenance\s+fee"
     r"|notification\s+of\s+forthcoming\s+publication|request\s+for\s+entry\s+into\s+the\s+european\s+phase"
     r"|request\s+for\s+extension|extension\s+of\s+time\s+limit"
+    # Global Dossier 返回英文文书名：申请文件、受理/缴费回执、代理与著录变更等纯表格
+    r"|power\s+of\s+attorney|acknowledg(e)?ment\s+receipt|fee\s+worksheet"
+    r"|electronic\s+fee\s+payment|transmittal\s+letter|summary\s+of\s+subsequently\s+filed"
+    r"|request\s+for\s+a\s+patent|notification\s+of\s+determination\s+of\s+application\s+number"
+    r"|notification\s+of\s+(appointment|resignation)\s+of\s+agent"
+    r"|notification\s+of\s+ex\s+officio\s+correction|amendment\s+to\s+bibliographic\s+information"
+    r"|filing\s+of\s+the\s+translation(s)?\s+of\s+the\s+claims"
+    r"|^\s*(description|drawings|abstract)\s*$"
     r"|国際公開|公表",
     re.I,
 )
@@ -70,7 +80,7 @@ RE_FINAL_GRANT = re.compile(
 )
 RE_APPLICANT = re.compile(
     r"amend(ed|ment)?|remarks|written\s+opinion|argument|reply|response"
-    r"|request\s+for\s+(continued\s+examination|reconsideration)"
+    r"|request\s+for\s+(continued\s+examination|reconsideration)|written\s+statement"
     r"|意見書|補正書|手続補正書|答弁書|上申書|보정|의견서|陈述意见|修改",
     re.I,
 )
@@ -113,6 +123,8 @@ RE_REJECTION = re.compile(
     r"|notice\s+of\s+examination\s+opinion|examination\s+opinion|search\s+opinion"
     r"|request\s+for\s+the\s+submission\s+of\s+an\s+opinion"
     r"|communication\s+(from|under|pursuant)|decision\s+(of|on)\s+rejection|revocat"
+    # GD 英文名：JP 拒絶査定 / EP 视为撤回通知属结论性文书
+    r"|decision\s+of\s+refusal|deemed\s+to\s+be\s+withdrawn|notice\s+of\s+abandonment"
     r"|拒絶理由|拒絶査定|審査意見|意見照会|거절이유|거절결정|审查意见|驳回",
     re.I,
 )
@@ -206,6 +218,10 @@ def classify(name: str, group: str = "") -> str:
     # 它本身只是一张期限提醒，同期真正的驳回/Quayle 通知仍会单独出现。
     if re.search(r"non-?responsive\s+amendment", name, re.I):
         return "other"
+    # GD 英文名里的纯程序性动作：审查员签注的修改封面、形式审查答复、转送函，
+    # 名称含 amendment / response，会被下面的 RE_APPLICANT 抢走申请人类配额。
+    if re.search(r"initialed\s+by\s+the\s+examiner|pre-?exam\s+formalities|transmittal", name, re.I):
+        return "other"
     # 答复类先于审查意见，避免 "Amendment after Non-Final Rejection" 被误判
     if RE_APPLICANT.search(name) and not office:
         return "applicant"
@@ -253,6 +269,9 @@ def _family_rank(family: str, doc: dict[str, Any]) -> int:
         if re.search(r"board\s+of\s+appeal|decision\s+on\s+appeal|appeal\s+decision|審決", name):
             return 1
         if "final rejection" in name or "拒絶査定" in name:
+            return 1
+        # GD 英文名：拒絶査定 / 视为撤回是结论性文书，次于承载审查理由的通知书
+        if "decision of refusal" in name or "deemed to be withdrawn" in name:
             return 1
         return 0
     if family == "citation":
@@ -525,7 +544,18 @@ def collect(
     out_dir = (out_root or Path(__file__).parent / "out") / query.upper()
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    input_parts, members = family_by_publication(client, query)
+    if getattr(client, "SOURCE", "") == "gd":
+        # GD 同族接口要求不带 kind 后缀（带后缀 HTTP 417），成员结构已由 gdclient 归一化
+        input_parts = parse_cn_publication(query)
+        members = client.family(query)
+        if not any(m.get("country") in offices for m in members):
+            raise OpdError(
+                "EMPTY",
+                f"Global Dossier 同族（{query}）中没有 {','.join(offices)} 成员，"
+                "无法抓取五局审查文书",
+            )
+    else:
+        input_parts, members = family_by_publication(client, query)
     # 同族成员按申请号去重
     seen: set[str] = set()
     unique_members = []
