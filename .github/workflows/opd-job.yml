@@ -29,12 +29,21 @@ jobs:
           python-version: '3.12'
 
       - name: Install deps
-        run: python -m pip install --quiet requests
+        run: python -m pip install --quiet requests curl_cffi
+
+      - name: Install Playwright (GD 登录兜底)
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
 
       - name: Run OPD job
         env:
           ISSUE_NUMBER: ${{ github.event.issue.number }}
           ISSUE_BODY: ${{ github.event.issue.body }}
+          SOURCE: gd
+          GD_USER: ${{ secrets.GD_USER }}
+          GD_PASS: ${{ secrets.GD_PASS }}
+          GD_HEADLESS: '1'
         run: python runner/job.py
 
       - name: Commit results
