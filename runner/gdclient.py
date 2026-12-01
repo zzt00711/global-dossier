@@ -95,6 +95,17 @@ class GDClient:
 
     # ── HTTP ──
     def _token(self, force: bool = False) -> str:
+        # 线上（Actions）由 gd-token.yml 定时续期后注入 GD_ACCESS_TOKEN，
+        # 任务自身不刷新，避免 refresh token 轮换被并发顶掉。
+        if not force:
+            injected = os.environ.get("GD_ACCESS_TOKEN", "").strip()
+            if injected:
+                return injected
+        elif os.environ.get("GD_ACCESS_TOKEN", "").strip():
+            raise OpdError(
+                "AUTH",
+                "Global Dossier 访问令牌已过期（线上由 gd-token.yml 每 5 分钟续期），请稍后重提",
+            )
         try:
             return self.auth.token(force=force)
         except GDAuthError as exc:
