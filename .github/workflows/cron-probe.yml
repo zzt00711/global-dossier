@@ -1,0 +1,17 @@
+name: Cron Probe
+
+# 临时诊断：验证本仓库的 schedule 是否能按 */5 触发（排查 gd-token.yml 从未被 cron 触发）
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: echo "cron probe $(date -u +%FT%TZ)"
