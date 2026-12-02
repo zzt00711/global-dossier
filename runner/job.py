@@ -1,13 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""GitHub Actions 任务入口：解析 Issue 正文 -> 抓取 -> 写 status.json。
-
-默认数据源 Global Dossier；设置环境变量 SOURCE=opd 可回退 J-PlatPat OPD。
+"""GitHub Actions 任务入口：解析 Issue 正文 -> OPD 抓取 -> 写 status.json。
 
 环境变量：
     ISSUE_NUMBER  Issue 编号（同时作为任务目录名）
     ISSUE_BODY    Issue 正文，内含 <!--OPD_JOB:<base64 JSON>-->
-    SOURCE        数据源，gd（默认）/ opd
 """
 
 from __future__ import annotations
@@ -35,23 +32,12 @@ from fetch import collect  # noqa: E402
 SITE = "https://zzt00711.github.io/global-dossier"
 ALLOWED_OFFICES = ("JP", "EP", "US", "KR")
 MAX_JOBS_KEEP = 10
-# 同 CN 号重复提交时直接复用上次抓取结果，避免重复请求上游
+# 同 CN 号重复提交时直接复用上次抓取结果，避免重复请求 OPD
 CACHE_TTL = 72 * 3600
 MAX_CACHE_KEEP = 10
 # workflow 上限 30 分钟，留 6 分钟给 checkout / 提交 / 回写 issue；
 # 到点主动收尾，至少把已抓到的结果和 manifest 落盘。
 JOB_BUDGET_SECONDS = 24 * 60
-
-# 数据源：默认 Global Dossier（gdclient.GDClient），SOURCE=opd 回退 J-PlatPat
-DATA_SOURCE = (os.environ.get("SOURCE") or "gd").strip().lower()
-
-
-def make_client():
-    if DATA_SOURCE == "opd":
-        from opd import OpdClient
-        return OpdClient()
-    from gdclient import GDClient
-    return GDClient()
 
 
 class _LogWriter(io.TextIOBase):
@@ -298,8 +284,7 @@ def main() -> int:
         query, offices, max_docs = parse_payload(body)
         status.update({"query": query, "offices": offices, "max_docs": max_docs})
         write_status(status_path, status)
-        print(f"开始：{query}  offices={','.join(offices)}  max_docs={max_docs}  "
-              f"source={DATA_SOURCE}")
+        print(f"开始：{query}  offices={','.join(offices)}  max_docs={max_docs}")
 
         if job_dir.exists():
             shutil.rmtree(job_dir, ignore_errors=True)
@@ -310,7 +295,6 @@ def main() -> int:
         cache_dir = cache_root / query
         cached = load_cache_manifest(cache_dir)
         fetched = False
-        client = make_client()
 
         def flush_status() -> None:
             status["logs"] = logs[-300:]
@@ -321,7 +305,7 @@ def main() -> int:
             if cached and cache_covers(cached, offices, max_docs):
                 print(
                     f"命中缓存 {query}（{cached.get('max_docs_per_office')} 篇/局，"
-                    f"{','.join(cached.get('offices', []))}），跳过抓取"
+                    f"{','.join(cached.get('offices', []))}），跳过 OPD 抓取"
                 )
                 status["cached"] = True
                 manifest = select_manifest(cached, offices, max_docs)
@@ -334,7 +318,7 @@ def main() -> int:
                 fetch_max = max(
                     max_docs, int(cached.get("max_docs_per_office", 0)) if cached else 0
                 )
-                print(f"未命中缓存，开始抓取（{DATA_SOURCE.upper()}）：{query}（{fetch_max} 篇/局）")
+                print(f"未命中缓存，开始 OPD 抓取：{query}（{fetch_max} 篇/局）")
                 shutil.rmtree(cache_dir, ignore_errors=True)
                 full = collect(
                     query,
@@ -342,7 +326,6 @@ def main() -> int:
                     max_docs=fetch_max,
                     out_root=cache_root,
                     download=True,
-                    client=client,
                     deadline=started + JOB_BUDGET_SECONDS,
                 )
                 manifest = select_manifest(full, offices, max_docs)
