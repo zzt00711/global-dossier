@@ -1,0 +1,2000 @@
+{
+  "query": "CN116507914A",
+  "input": {
+    "CNTRY_CD_PART": "CN",
+    "NUM_PART": "116507914",
+    "KIND_CD_PART": "A"
+  },
+  "generated_at": "2026-12-02T13:14:58+00:00",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs_per_office": 6,
+  "download": true,
+  "family_counts": {
+    "JP": 1,
+    "US": 1,
+    "EP": 1,
+    "CN": 1,
+    "KR": 1,
+    "CA": 1,
+    "WO": 1,
+    "SE": 1
+  },
+  "members": [
+    {
+      "country": "JP",
+      "app_num": "JP.2022580818.A",
+      "app_date": "2021-06-29",
+      "family_id": "76797069",
+      "pub_nums": [
+        "JP.2023531768.A"
+      ],
+      "status": "ok",
+      "doc_total": 30,
+      "picked": [
+        {
+          "doc_id": "Decision_to_Grant_a_Patent_06126356042_JP",
+          "name": "特許査定",
+          "name_en": "Decision to Grant a Patent",
+          "date": "2026-08-04",
+          "family": "final_grant",
+          "status": "meta_only",
+          "tender_date": "2026-08-04"
+        },
+        {
+          "doc_id": "Notice_of_Reasons_for_Refusal_06126140734_JP",
+          "name": "拒絶理由通知書",
+          "name_en": "Notice of Reasons for Refusal",
+          "date": "2026-04-01",
+          "family": "rejection",
+          "tender_date": "2026-04-01",
+          "file": "JP/2026-04-01_JP_Notice_of_Reasons_for_Refusal_126140734_JP.pdf",
+          "bytes": 136266,
+          "status": "ok"
+        },
+        {
+          "doc_id": "Written_Opinion_52601411939_JP",
+          "name": "意見書",
+          "name_en": "Written Opinion",
+          "date": "2026-06-29",
+          "family": "applicant",
+          "tender_date": "2026-06-29",
+          "file": "JP/2026-06-29_JP_Written_Opinion_601411939_JP.pdf",
+          "bytes": 126754,
+          "status": "ok"
+        },
+        {
+          "doc_id": "Claims_52300364128_JP",
+          "name": "請求の範囲",
+          "name_en": "Claims",
+          "date": "2023-02-21",
+          "family": "claims",
+          "tender_date": "2023-02-21",
+          "file": "JP/2023-02-21_JP_Claims_300364128_JP.pdf",
+          "bytes": 127913,
+          "status": "ok"
+        },
+        {
+          "doc_id": "Notice_of_Reasons_for_Refusal_06125361359_JP",
+          "name": "拒絶理由通知書",
+          "name_en": "Notice of Reasons for Refusal",
+          "date": "2025-08-07",
+          "family": "rejection",
+          "tender_date": "2025-08-07",
+          "file": "JP/2025-08-07_JP_Notice_of_Reasons_for_Refusal_125361359_JP.pdf",
+          "bytes": 157576,
+          "status": "ok"
+        },
+        {
+          "doc_id": "Written_Amendment_%2528voluntary-content%2529_52601411940_JP",
+          "name": "手続補正書（自発・内容）",
+          "name_en": "Written Amendment (voluntary-content)",
+          "date": "2026-06-29",
+          "family": "applicant",
+          "tender_date": "2026-06-29",
+          "file": "JP/2026-06-29_JP_Written_Amendment_(voluntary-content)_601411940_JP.pdf",
+          "bytes": 148364,
+          "status": "ok"
+        }
+      ],
+      "title": "INSPECTION SYSTEM",
+      "documents": [
+        {
+          "doc_id": "Notification_of_the_Recording_of_a_Change_62200730593_JP",
+          "name": "記録の変更通知",
+          "date": "2022-12-12",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Attached_Document_62200730593_JP",
+          "name": "添付書類",
+          "date": "2022-12-12",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "National_Entry_Form_52202875226_JP",
+          "name": "国内書面",
+          "date": "2022-12-27",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Submission_of_Translation_of_International_Application_52300364128_JP",
+          "name": "国際出願翻訳文提出書",
+          "date": "2023-02-21",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Abstract_52300364128_JP",
+          "name": "要約書",
+          "date": "2023-02-21",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Drawings_52300364128_JP",
+          "name": "図面",
+          "date": "2023-02-21",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Description_52300364128_JP",
+          "name": "明細書",
+          "date": "2023-02-21",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Claims_52300364128_JP",
+          "name": "請求の範囲",
+          "date": "2023-02-21",
+          "family": "claims",
+          "group": "1,4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Communication_of_International_Applications_62310801961_JP",
+          "name": "国際公開",
+          "date": "2023-03-06",
+          "family": "other",
+          "group": "1,4,102",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "Drawings_%2528Communication_of_International_Applications_in_Foreign_Language%2529_62320801965_JP",
+          "name": "外国語国際公開図面（職権）",
+          "date": "2023-03-06",
+          "family": "other",
+          "group": "1,4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "Drawings_62320801965_JP",
+          "name": "図面",
+          "date": "2023-03-06",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "International_Preliminary_Report_on_Patentability_%2528Chapter_I_of_the_Patent_Cooperation_Treaty%2529_62342300133_JP",
+          "name": "特許性に関する国際予備報告（第Ｉ章）",
+          "date": "2023-03-06",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Attached_Document_62342300133_JP",
+          "name": "添付書類",
+          "date": "2023-03-06",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Priority_Document_62360210803_JP",
+          "name": "優先権書類",
+          "date": "2023-03-06",
+          "family": "other",
+          "group": "4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "Attached_Document_62360210803_JP",
+          "name": "添付書類",
+          "date": "2023-03-06",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Drawings_62370780196_JP",
+          "name": "図面",
+          "date": "2023-03-06",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Front_Page_Drawings_62370780196_JP",
+          "name": "外国語国際公開要約図（職権）",
+          "date": "2023-03-06",
+          "family": "other",
+          "group": "1,4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "International_Search_Report_62310801963_JP",
+          "name": "国際調査報告",
+          "date": "2023-03-06",
+          "family": "other",
+          "group": "4,101,102",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Attached_Document_62310801963_JP",
+          "name": "添付書類",
+          "date": "2023-03-06",
+          "family": "other",
+          "group": "4,101,102",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Attached_Document_62310801961_JP",
+          "name": "添付書類",
+          "date": "2023-03-06",
+          "family": "other",
+          "group": "1,4,102",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Request_for_Examination_52401392559_JP",
+          "name": "出願審査請求書",
+          "date": "2024-06-26",
+          "family": "other",
+          "group": "4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "Notice_of_Reasons_for_Refusal_06125361359_JP",
+          "name": "拒絶理由通知書",
+          "date": "2025-08-07",
+          "family": "rejection",
+          "group": "2,21,101,102",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Request_for_Extension_of_Time_Limits_52502407528_JP",
+          "name": "期間延長請求書",
+          "date": "2025-11-05",
+          "family": "other",
+          "group": "4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "Request_for_Extension_of_Time_Limits_52502407525_JP",
+          "name": "期間延長請求書",
+          "date": "2025-11-05",
+          "family": "other",
+          "group": "4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "Written_Amendment_%2528voluntary-content%2529_52600268994_JP",
+          "name": "手続補正書（自発・内容）",
+          "date": "2026-02-06",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Written_Opinion_52600268993_JP",
+          "name": "意見書",
+          "date": "2026-02-06",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Notice_of_Reasons_for_Refusal_06126140734_JP",
+          "name": "拒絶理由通知書",
+          "date": "2026-04-01",
+          "family": "rejection",
+          "group": "2,22,101,102",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Written_Opinion_52601411939_JP",
+          "name": "意見書",
+          "date": "2026-06-29",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Written_Amendment_%2528voluntary-content%2529_52601411940_JP",
+          "name": "手続補正書（自発・内容）",
+          "date": "2026-06-29",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Decision_to_Grant_a_Patent_06126356042_JP",
+          "name": "特許査定",
+          "date": "2026-08-04",
+          "family": "final_grant",
+          "group": "2,23,101,102",
+          "excluded": false,
+          "picked": true
+        }
+      ],
+      "note": "该局同族成员 1 个，使用本代原申请"
+    },
+    {
+      "country": "US",
+      "app_num": "US.202118002565.A",
+      "app_date": "2021-06-29",
+      "family_id": "76797069",
+      "pub_nums": [
+        "US.20230236168.A1"
+      ],
+      "status": "ok",
+      "doc_total": 89,
+      "picked": [
+        {
+          "doc_id": "MPE27LZRX145X36",
+          "name": "Final Rejection",
+          "name_en": "",
+          "date": "2026-05-21",
+          "family": "rejection",
+          "tender_date": "2026-05-21",
+          "file": "US/2026-05-21_US_Final_Rejection_27LZRX145X36.pdf",
+          "bytes": 655799,
+          "status": "ok"
+        },
+        {
+          "doc_id": "MVIDBUKT233X247",
+          "name": "Request for Continued Examination (RCE)",
+          "name_en": "",
+          "date": "2026-10-21",
+          "family": "applicant",
+          "tender_date": "2026-10-21",
+          "file": "US/2026-10-21_US_Request_for_Continued_Examination_(RCE)_DBUKT233X247.pdf",
+          "bytes": 198873,
+          "status": "ok"
+        },
+        {
+          "doc_id": "MVJJERYNX222X64",
+          "name": "Claims",
+          "name_en": "",
+          "date": "2026-10-21",
+          "family": "claims",
+          "tender_date": "2026-10-21",
+          "file": "US/2026-10-21_US_Claims_JERYNX222X64.pdf",
+          "bytes": 239123,
+          "status": "ok"
+        },
+        {
+          "doc_id": "MPE27LZUX145X36",
+          "name": "Search information including classification, databases and other search related notes",
+          "name_en": "",
+          "date": "2026-05-21",
+          "family": "citation",
+          "status": "meta_only",
+          "tender_date": "2026-05-21"
+        },
+        {
+          "doc_id": "MGF4Y61F4X174X7",
+          "name": "Final Rejection",
+          "name_en": "",
+          "date": "2025-10-07",
+          "family": "rejection",
+          "tender_date": "2025-10-07",
+          "file": "US/2025-10-07_US_Final_Rejection_4Y61F4X174X7.pdf",
+          "bytes": 578403,
+          "status": "ok"
+        },
+        {
+          "doc_id": "MVJJERYIX222X64",
+          "name": "Amendment Submitted/Entered with Filing of Continued Prosecution Application (CPA)/Request for Continued Examination(RCE)",
+          "name_en": "",
+          "date": "2026-10-21",
+          "family": "applicant",
+          "tender_date": "2026-10-21",
+          "file": "US/2026-10-21_US_Amendment_Submitted_Entered_with_Filing_of_Continued_Prosecu_JERYIX222X64.pdf",
+          "bytes": 14546,
+          "status": "ok"
+        }
+      ],
+      "title": "TEST SYSTEM",
+      "documents": [
+        {
+          "doc_id": "LBWO93XZXBLUEX2",
+          "name": "Preliminary Amendment",
+          "date": "2022-12-20",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBWO93Y1XBLUEX2",
+          "name": "Claims",
+          "date": "2022-12-20",
+          "family": "claims",
+          "group": "1",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBWO93Y2XBLUEX2",
+          "name": "Applicant Arguments/Remarks Made in an Amendment",
+          "date": "2022-12-20",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBWO93Y3XBLUEX2",
+          "name": "Foreign Reference",
+          "date": "2022-12-20",
+          "family": "other",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBWO93Y4XBLUEX2",
+          "name": "Foreign Reference",
+          "date": "2022-12-20",
+          "family": "other",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBWO93Y5XBLUEX2",
+          "name": "Documents submitted with 371 (National Stage) Applications",
+          "date": "2022-12-20",
+          "family": "other",
+          "group": "1",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBWO93Y6XBLUEX2",
+          "name": "Foreign Reference",
+          "date": "2022-12-20",
+          "family": "other",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBWO93Y7XBLUEX2",
+          "name": "Other reference-Patent/Application/Search Documents",
+          "date": "2022-12-20",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBWO93Y8XBLUEX2",
+          "name": "Foreign Reference",
+          "date": "2022-12-20",
+          "family": "other",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBWO93Y9XBLUEX2",
+          "name": "Transmittal Letter",
+          "date": "2022-12-20",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBWO93YLXBLUEX3",
+          "name": "Information Disclosure Statement (IDS) Form (SB08)",
+          "date": "2022-12-20",
+          "family": "other",
+          "group": "3",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBWO944EXBLUEX1",
+          "name": "Power of Attorney",
+          "date": "2022-12-20",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBWO944HXBLUEX1",
+          "name": "Electronic Fee Payment",
+          "date": "2022-12-20",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBWO944IXBLUEX1",
+          "name": "Electronic Filing System Acknowledgment Receipt",
+          "date": "2022-12-20",
+          "family": "other",
+          "group": "2",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "LBX58HJUXBLUEX4",
+          "name": "Certified Copy of Foreign Priority Application",
+          "date": "2022-12-20",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBX58K9FXBLUEX2",
+          "name": "PCT/IB/306 - Notification of the Recording of a Change",
+          "date": "2022-12-20",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBX58OUTXBLUEX3",
+          "name": "PCT/RO/101 - Request form for new International Application - Conventional",
+          "date": "2022-12-20",
+          "family": "other",
+          "group": "1",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBX58QPZXBLUEX2",
+          "name": "Abstract",
+          "date": "2022-12-20",
+          "family": "other",
+          "group": "1",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBX58TV2XBLUEX2",
+          "name": "Specification",
+          "date": "2022-12-20",
+          "family": "other",
+          "group": "1",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBX58VZ2XBLUEX4",
+          "name": "Claims",
+          "date": "2022-12-20",
+          "family": "claims",
+          "group": "1",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBX58Y8EXBLUEX0",
+          "name": "Drawings-only black and white line drawings",
+          "date": "2022-12-20",
+          "family": "other",
+          "group": "1",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LGLD01GCXBLUEX1",
+          "name": "Filing Receipt",
+          "date": "2023-04-18",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LGLD02WXXBLUEX2",
+          "name": "Fee Worksheet (SB06)",
+          "date": "2023-04-18",
+          "family": "other",
+          "group": "5",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LGLD051RXBLUEX2",
+          "name": "Claims Worksheet (PTO-2022)",
+          "date": "2023-04-18",
+          "family": "claims",
+          "group": "5",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "LGO6JDXPXBLUEX2",
+          "name": "Notice of Designated Office (DO) / Elected Office (EO) Acceptance Mailed",
+          "date": "2023-04-18",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LKKGZG2EGREENX3",
+          "name": "Notice of Publication",
+          "date": "2023-07-27",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LN99061KXBLUEX1",
+          "name": "Request for withdrawal as attorney or agent",
+          "date": "2023-10-02",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LN99061RXBLUEX1",
+          "name": "Electronic Filing System Acknowledgment Receipt",
+          "date": "2023-10-02",
+          "family": "other",
+          "group": "2",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "LOD8JUPWXBLUEX2",
+          "name": "Communication - Re:  Power of Attorney (PTOL-308)",
+          "date": "2023-10-31",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LOD8JUPXXBLUEX2",
+          "name": "Communication - Re:  Power of Attorney (PTOL-308)",
+          "date": "2023-10-31",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "M5CI9AUBWFYGX61",
+          "name": "Requirement for Restriction/Election",
+          "date": "2024-12-31",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "M7MH20TAWFYGX59",
+          "name": "Electronic Filing System Acknowledgment Receipt",
+          "date": "2025-02-26",
+          "family": "other",
+          "group": "2",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "M7MH20TCWFYGX59",
+          "name": "Response to Election / Restriction Filed",
+          "date": "2025-02-26",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "M7YUCLRIWFYGX54",
+          "name": "Non-Final Rejection",
+          "date": "2025-03-07",
+          "family": "rejection",
+          "group": "21,22",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "M7YUCLRJWFYGX54",
+          "name": "List of references cited by examiner",
+          "date": "2025-03-07",
+          "family": "citation",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "M7YUCLRKWFYGX54",
+          "name": "Search information including classification, databases and other search related notes",
+          "date": "2025-03-07",
+          "family": "citation",
+          "group": "102",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "M7YUCLRLWFYGX54",
+          "name": "Bibliographic Data Sheet",
+          "date": "2025-03-07",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "M7YUCLRMWFYGX54",
+          "name": "Examiner's search strategy and results",
+          "date": "2025-03-07",
+          "family": "citation",
+          "group": "5",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "M7YUCLROWFYGX54",
+          "name": "Foreign Reference",
+          "date": "2025-03-07",
+          "family": "other",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "M7YUCLRPWFYGX54",
+          "name": "List of References cited by applicant and considered by examiner",
+          "date": "2025-03-07",
+          "family": "citation",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "M7YUCLRRWFYGX54",
+          "name": "Examiner's search strategy and results",
+          "date": "2025-03-07",
+          "family": "citation",
+          "group": "5",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "M7Z2XXGSWFYGX52",
+          "name": "Assertion regarding Information Disclosure Statement (IDS) Size Fee (SB/08C)",
+          "date": "2025-03-07",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "M7Z2XXGTWFYGX52",
+          "name": "Electronic Filing System Acknowledgment Receipt",
+          "date": "2025-03-07",
+          "family": "other",
+          "group": "2",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "M7Z2XXGVWFYGX52",
+          "name": "Information Disclosure Statement (IDS) Form (SB08)",
+          "date": "2025-03-07",
+          "family": "other",
+          "group": "3",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MFBAJD3U120X170",
+          "name": "Request under 37CFR1.46(c) to correct, update, change applicant",
+          "date": "2025-09-08",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MFBAJD3X120X170",
+          "name": "Electronic Filing System Acknowledgment Receipt",
+          "date": "2025-09-08",
+          "family": "other",
+          "group": "2",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "MFBAJD3Z120X170",
+          "name": "Power of Attorney",
+          "date": "2025-09-08",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MFBAJD40120X170",
+          "name": "Assignee showing of ownership per 37 CFR 3.73",
+          "date": "2025-09-08",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MFBAJD41120X170",
+          "name": "Request for Corrected Filing Receipt",
+          "date": "2025-09-08",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MFBH42JI215X111",
+          "name": "Electronic Filing System Acknowledgment Receipt",
+          "date": "2025-09-08",
+          "family": "other",
+          "group": "2",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "MFBH42JK215X111",
+          "name": "Extension of Time",
+          "date": "2025-09-08",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MFBH42JL215X111",
+          "name": "Electronic Fee Payment",
+          "date": "2025-09-08",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MFG03HKX4X59X54",
+          "name": "Amendment/Request for Reconsideration-After Non-Final Rejection",
+          "date": "2025-09-08",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MFG03HKY4X59X54",
+          "name": "Claims",
+          "date": "2025-09-08",
+          "family": "claims",
+          "group": "1",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MFG03HKZ4X59X54",
+          "name": "Applicant Arguments/Remarks Made in an Amendment",
+          "date": "2025-09-08",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MFG06EP564X73X1",
+          "name": "Fee Worksheet (SB06)",
+          "date": "2025-09-08",
+          "family": "other",
+          "group": "5",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MFDYKKBT66X22X0",
+          "name": "Communication - Re:  Power of Attorney (PTOL-308)",
+          "date": "2025-09-11",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MFDYM0UA64X73X1",
+          "name": "Filing Receipt",
+          "date": "2025-09-11",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MFO4W1JO5X176X0",
+          "name": "Electronic Filing System Acknowledgment Receipt",
+          "date": "2025-09-17",
+          "family": "other",
+          "group": "2",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "MFO4W1JR5X176X0",
+          "name": "Assertion regarding Information Disclosure Statement (IDS) Size Fee (SB/08C)",
+          "date": "2025-09-17",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MFO4W1JS5X176X0",
+          "name": "Electronic Fee Payment",
+          "date": "2025-09-17",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MG6Q77D5234X108",
+          "name": "Transmittal Letter",
+          "date": "2025-09-17",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MG6Q77D9234X108",
+          "name": "Information Disclosure Statement (IDS) Form (SB08)",
+          "date": "2025-09-17",
+          "family": "other",
+          "group": "3",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MGF4Y61F4X174X7",
+          "name": "Final Rejection",
+          "date": "2025-10-07",
+          "family": "rejection",
+          "group": "2,23",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "MGF4Y61G4X174X7",
+          "name": "Search information including classification, databases and other search related notes",
+          "date": "2025-10-07",
+          "family": "citation",
+          "group": "102",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MGF4Y61H4X174X7",
+          "name": "List of References cited by applicant and considered by examiner",
+          "date": "2025-10-07",
+          "family": "citation",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MGF4Y61I4X174X7",
+          "name": "List of References cited by applicant and considered by examiner",
+          "date": "2025-10-07",
+          "family": "citation",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MGF4Y61J4X174X7",
+          "name": "Examiner's search strategy and results",
+          "date": "2025-10-07",
+          "family": "citation",
+          "group": "5",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MNHT843D126X173",
+          "name": "Electronic Filing System Acknowledgment Receipt",
+          "date": "2026-04-02",
+          "family": "other",
+          "group": "2",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "MNOVRJP9X17X173",
+          "name": "Electronic Filing System Acknowledgment Receipt",
+          "date": "2026-04-07",
+          "family": "other",
+          "group": "2",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "MNP32HTJ165X122",
+          "name": "Request for Continued Examination (RCE)",
+          "date": "2026-04-07",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MNP32HTM165X122",
+          "name": "Electronic Fee Payment",
+          "date": "2026-04-07",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MNP32HTP165X122",
+          "name": "Extension of Time",
+          "date": "2026-04-07",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MNP32HTV165X122",
+          "name": "Electronic Filing System Acknowledgment Receipt",
+          "date": "2026-04-07",
+          "family": "other",
+          "group": "2",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "MNXLPCNNX78X173",
+          "name": "Amendment Submitted/Entered with Filing of Continued Prosecution Application (CPA)/Request for Continued Examination(RCE)",
+          "date": "2026-04-07",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MNXLPCNRX78X173",
+          "name": "Claims",
+          "date": "2026-04-07",
+          "family": "claims",
+          "group": "1",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MNXLPCNSX78X173",
+          "name": "Applicant Arguments/Remarks Made in an Amendment",
+          "date": "2026-04-07",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MNXM3RIKX17X173",
+          "name": "Fee Worksheet (SB06)",
+          "date": "2026-04-07",
+          "family": "other",
+          "group": "5",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MPE27LZRX145X36",
+          "name": "Final Rejection",
+          "date": "2026-05-21",
+          "family": "rejection",
+          "group": "2,23",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "MPE27LZUX145X36",
+          "name": "Search information including classification, databases and other search related notes",
+          "date": "2026-05-21",
+          "family": "citation",
+          "group": "102",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "MPE27LZXX145X36",
+          "name": "Examiner's search strategy and results",
+          "date": "2026-05-21",
+          "family": "citation",
+          "group": "5",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MVIDBUKR233X247",
+          "name": "Electronic Filing System Acknowledgment Receipt",
+          "date": "2026-10-21",
+          "family": "other",
+          "group": "2",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "MVIDBUKT233X247",
+          "name": "Request for Continued Examination (RCE)",
+          "date": "2026-10-21",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "MVIDBUKX233X247",
+          "name": "Extension of Time",
+          "date": "2026-10-21",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MVIDBUKY233X247",
+          "name": "Electronic Fee Payment",
+          "date": "2026-10-21",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MVJJERYIX222X64",
+          "name": "Amendment Submitted/Entered with Filing of Continued Prosecution Application (CPA)/Request for Continued Examination(RCE)",
+          "date": "2026-10-21",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "MVJJERYNX222X64",
+          "name": "Claims",
+          "date": "2026-10-21",
+          "family": "claims",
+          "group": "1",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "MVJJERYQX222X64",
+          "name": "Applicant Arguments/Remarks Made in an Amendment",
+          "date": "2026-10-21",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MVJJTQGP5X161X6",
+          "name": "Fee Worksheet (SB06)",
+          "date": "2026-10-21",
+          "family": "other",
+          "group": "5",
+          "excluded": false,
+          "picked": false
+        }
+      ],
+      "note": "该局同族成员 1 个，使用本代原申请"
+    },
+    {
+      "country": "EP",
+      "app_num": "EP.21737832.A",
+      "app_date": "2021-06-29",
+      "family_id": "76797069",
+      "pub_nums": [
+        "EP.4176260.A1"
+      ],
+      "status": "ok",
+      "doc_total": 51,
+      "picked": [
+        {
+          "doc_id": "MLUA138TGKR4QAW",
+          "name": "Decision to grant a European patent",
+          "name_en": "",
+          "date": "2026-02-26",
+          "family": "final_grant",
+          "status": "meta_only",
+          "tender_date": "2026-02-26"
+        },
+        {
+          "doc_id": "LKV71V5F1QOAJ8G",
+          "name": "Amendments received before examination",
+          "name_en": "",
+          "date": "2023-08-03",
+          "family": "applicant",
+          "tender_date": "2023-08-03",
+          "file": "EP/2023-08-03_EP_Amendments_received_before_examination_71V5F1QOAJ8G.pdf",
+          "bytes": 325245,
+          "status": "ok"
+        },
+        {
+          "doc_id": "E6FKW48X5877DSU",
+          "name": "Claims",
+          "name_en": "",
+          "date": "2021-07-03",
+          "family": "claims",
+          "tender_date": "2021-07-03",
+          "file": "EP/2021-07-03_EP_Claims_KW48X5877DSU.pdf",
+          "bytes": 216102,
+          "status": "ok"
+        },
+        {
+          "doc_id": "LKV71VRU1STGWAY",
+          "name": "Amended claims filed after receipt of (European) search report",
+          "name_en": "",
+          "date": "2023-08-03",
+          "family": "applicant",
+          "tender_date": "2023-08-03",
+          "file": "EP/2023-08-03_EP_Amended_claims_filed_after_receipt_of_(European)_search_repo_71VRU1STGWAY.pdf",
+          "bytes": 238769,
+          "status": "ok"
+        },
+        {
+          "doc_id": "MLJLRXNX1TYIKTN",
+          "name": "French translation of claims",
+          "name_en": "",
+          "date": "2026-02-12",
+          "family": "claims",
+          "tender_date": "2026-02-12",
+          "file": "EP/2026-02-12_EP_French_translation_of_claims_LRXNX1TYIKTN.pdf",
+          "bytes": 609805,
+          "status": "ok"
+        },
+        {
+          "doc_id": "MLJLRYEG1LPC37R",
+          "name": "German translation of the claims",
+          "name_en": "",
+          "date": "2026-02-12",
+          "family": "claims",
+          "tender_date": "2026-02-12",
+          "file": "EP/2026-02-12_EP_German_translation_of_the_claims_LRYEG1LPC37R.pdf",
+          "bytes": 285059,
+          "status": "ok"
+        }
+      ],
+      "title": "TEST SYSTEM",
+      "documents": [
+        {
+          "doc_id": "E6FKW48X3485DSU",
+          "name": "Description",
+          "date": "2021-07-03",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "E6FKW48X5877DSU",
+          "name": "Claims",
+          "date": "2021-07-03",
+          "family": "claims",
+          "group": "1,4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "E6FKW48X8082DSU",
+          "name": "Abstract",
+          "date": "2021-07-03",
+          "family": "other",
+          "group": "1",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "E6FKW48Y0466DSU",
+          "name": "Drawings",
+          "date": "2021-07-03",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "E6FKW48Z8484DSU",
+          "name": "Request form for international application (copy for ISA/EP)",
+          "date": "2021-07-03",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "E6HGF01C9970DSU",
+          "name": "Notification of receipt of Search copy",
+          "date": "2021-07-20",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "KTUYTHVUQMH1WON",
+          "name": "ISR: cited documents",
+          "date": "2021-09-27",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "KTUZB78C1DDCOGB",
+          "name": "Written opinion of the ISA, cover sheet",
+          "date": "2021-09-27",
+          "family": "other",
+          "group": "2,21",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "KTUZB7EJCPJN1A4",
+          "name": "Written opinion of the ISA, boxes No. I to VIII",
+          "date": "2021-09-27",
+          "family": "other",
+          "group": "2,21",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "KTUZB7J46ERVFTX",
+          "name": "Written opinion of the ISA, supplemental box",
+          "date": "2021-09-27",
+          "family": "other",
+          "group": "2,21",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "KXJ5MD4WVVE77F3",
+          "name": "Notification of the recording of a change",
+          "date": "2021-12-23",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "KY8GKD4H1USM2XQ",
+          "name": "Published international application - A1",
+          "date": "2022-01-06",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "KY8GKD4J1ARUMAF",
+          "name": "Copy of the international search report",
+          "date": "2022-01-06",
+          "family": "other",
+          "group": "5,101,102",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "KYSFTLEN18DZLB3",
+          "name": "Priority document (electronically transmitted)",
+          "date": "2022-01-24",
+          "family": "other",
+          "group": "unknown",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "LA7EHGQ81J08MCR",
+          "name": "Information on entry into European phase",
+          "date": "2022-11-11",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBGPA7TKT8M4SBZ",
+          "name": "Notification of the recording of a change",
+          "date": "2022-12-09",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBGPA8HX139APTO",
+          "name": "Notification of the recording of a change",
+          "date": "2022-12-09",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBGP9UCQFEV9MMU",
+          "name": "Notification of the recording of a change",
+          "date": "2022-12-09",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBGP9UJN3S40JPA",
+          "name": "Notification of the recording of a change",
+          "date": "2022-12-09",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LCYKJYQV1A7DM6T",
+          "name": "Copy of the international preliminary report on patentability",
+          "date": "2023-01-16",
+          "family": "other",
+          "group": "2,23,101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LCYUYPNR1PF0CGI",
+          "name": "Request for entry into the European phase",
+          "date": "2023-01-16",
+          "family": "other",
+          "group": "4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "LCYUYQIX1RH53PE",
+          "name": "(Electronic) Receipt",
+          "date": "2023-01-16",
+          "family": "other",
+          "group": "unknown",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "LDMA3KC6AIGBA7W",
+          "name": "Communication concerning correction of deficiencies in written opinion/amendment of application/payment of claims fee",
+          "date": "2023-02-09",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LG5PGBEX1VUVPRF",
+          "name": "Notification on forthcoming publication of bibliographic data",
+          "date": "2023-04-13",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LKV71ULAEA812MF",
+          "name": "Letter accompanying subsequently filed items",
+          "date": "2023-08-03",
+          "family": "other",
+          "group": "4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "LKV71V5F1QOAJ8G",
+          "name": "Amendments received before examination",
+          "date": "2023-08-03",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "LKV71VRU1STGWAY",
+          "name": "Amended claims filed after receipt of (European) search report",
+          "date": "2023-08-03",
+          "family": "applicant",
+          "group": "unknown",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "LKV71WCB13W7Y83",
+          "name": "Amended claims with annotations",
+          "date": "2023-08-03",
+          "family": "applicant",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LKV71X471RMY4IQ",
+          "name": "(Electronic) Receipt",
+          "date": "2023-08-03",
+          "family": "other",
+          "group": "unknown",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "LZ8ZHP191F75KZI",
+          "name": "Notice drawing attention to the payment of the renewal fee and additional fee",
+          "date": "2024-08-05",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MBZ2ZK8Z7ZGKUGF",
+          "name": "Letter accompanying subsequently filed items",
+          "date": "2025-06-16",
+          "family": "other",
+          "group": "4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "MBZ2ZKQCXUES02Z",
+          "name": "Submission concerning a transfer of rights (applicant)",
+          "date": "2025-06-16",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MBZ2ZLVVDT0CWGL",
+          "name": "General authorisation",
+          "date": "2025-06-16",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MBZ2ZM96167UKVK",
+          "name": "Submission concerning a transfer of rights (applicant)",
+          "date": "2025-06-16",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MBZ2ZMOR1BI65F6",
+          "name": "(Electronic) Receipt",
+          "date": "2025-06-16",
+          "family": "other",
+          "group": "unknown",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "MCOXDMZC1DB2NBM",
+          "name": "Communication of the registration of a transfer or change of name and/or address",
+          "date": "2025-07-09",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MGZ1IL2GXZ6HTND",
+          "name": "Examination started",
+          "date": "2025-10-20",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MHCOECZC1X0HLFQ",
+          "name": "Text intended for grant (clean copy)",
+          "date": "2025-11-03",
+          "family": "final_grant",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MHCOEHLZ1P8MTOV",
+          "name": "Text intended for grant (version for approval)",
+          "date": "2025-11-03",
+          "family": "final_grant",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MHDDTZ1KY46F9UJ",
+          "name": "Communication about intention to grant a European patent",
+          "date": "2025-11-03",
+          "family": "final_grant",
+          "group": "2,23",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MHDDTZ1TXDJVMK3",
+          "name": "Bibliographic data of the European patent application",
+          "date": "2025-11-03",
+          "family": "other",
+          "group": "2,102",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MHDDTZ1X49M5133",
+          "name": "Annex to the communication about intention to grant a European patent",
+          "date": "2025-11-03",
+          "family": "final_grant",
+          "group": "2,23",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MHDDTZ2CUC3G83Z",
+          "name": "Intention to grant (signatures)",
+          "date": "2025-11-03",
+          "family": "final_grant",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MLJLRX3V2RQNC4M",
+          "name": "Letter accompanying subsequently filed items",
+          "date": "2026-02-12",
+          "family": "other",
+          "group": "4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "MLJLRXNX1TYIKTN",
+          "name": "French translation of claims",
+          "date": "2026-02-12",
+          "family": "claims",
+          "group": "unknown",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "MLJLRYEG1LPC37R",
+          "name": "German translation of the claims",
+          "date": "2026-02-12",
+          "family": "claims",
+          "group": "unknown",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "MLJLRZ9O11PWGUY",
+          "name": "Submission concerning change of applicant's address",
+          "date": "2026-02-12",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MLJLRZZO10I8TB8",
+          "name": "(Electronic) Receipt",
+          "date": "2026-02-12",
+          "family": "other",
+          "group": "unknown",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "MLKOCR1R1JZWOP7",
+          "name": "Communication of the registration of a transfer or change of name and/or address",
+          "date": "2026-02-18",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MLUA138TGKR4QAW",
+          "name": "Decision to grant a European patent",
+          "date": "2026-02-26",
+          "family": "final_grant",
+          "group": "2,23",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "MNDUUNFF1RCBCVH",
+          "name": "Transmission of the certificate for a European patent pursuant to Rule 74 EPC",
+          "date": "2026-04-09",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        }
+      ],
+      "note": "该局同族成员 1 个，使用本代原申请"
+    },
+    {
+      "country": "CN",
+      "app_num": "CN.202180046557.A",
+      "app_date": "2021-06-29",
+      "family_id": "76797069",
+      "pub_nums": [
+        "CN.116507914.A"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    },
+    {
+      "country": "KR",
+      "app_num": "KR.20237003559.A",
+      "app_date": "2021-06-29",
+      "family_id": "76797069",
+      "pub_nums": [
+        "KR.20230042469.A"
+      ],
+      "status": "ok",
+      "doc_total": 8,
+      "picked": [
+        {
+          "doc_id": "Request_for_the_Submission_of_an_Opinion_952026006828514_KR",
+          "name": "Request for the Submission of an Opinion",
+          "name_en": "Request for the Submission of an Opinion",
+          "date": "2026-01-20",
+          "family": "rejection",
+          "tender_date": "2026-01-20",
+          "file": "KR/2026-01-20_KR_Request_for_the_Submission_of_an_Opinion_006828514_KR.pdf",
+          "bytes": 81037,
+          "status": "ok"
+        },
+        {
+          "doc_id": "Amendment_including_Specification_etc._112026075719146_KR",
+          "name": "Amendment including Specification etc.",
+          "name_en": "Amendment including Specification etc.",
+          "date": "2026-06-22",
+          "family": "applicant",
+          "tender_date": "2026-06-22",
+          "file": "KR/2026-06-22_KR_Amendment_including_Specification_etc_075719146_KR.pdf",
+          "bytes": 55681,
+          "status": "ok"
+        },
+        {
+          "doc_id": "Written_Opinion_112026075719292_KR",
+          "name": "Written Opinion",
+          "name_en": "Written Opinion",
+          "date": "2026-06-22",
+          "family": "applicant",
+          "tender_date": "2026-06-22",
+          "file": "KR/2026-06-22_KR_Written_Opinion_075719292_KR.pdf",
+          "bytes": 156656,
+          "status": "ok"
+        },
+        {
+          "doc_id": "Amendment_including_Specification_etc._112024070470907_KR",
+          "name": "Amendment including Specification etc.",
+          "name_en": "Amendment including Specification etc.",
+          "date": "2024-06-28",
+          "family": "applicant",
+          "tender_date": "2024-06-28",
+          "file": "KR/2024-06-28_KR_Amendment_including_Specification_etc_070470907_KR.pdf",
+          "bytes": 53244,
+          "status": "ok"
+        },
+        {
+          "doc_id": "Amendment_to_Bibliographic_Information_112023020705205_KR",
+          "name": "Amendment to Bibliographic Information",
+          "name_en": "Amendment to Bibliographic Information",
+          "date": "2023-02-22",
+          "family": "applicant",
+          "tender_date": "2023-02-22",
+          "file": "KR/2023-02-22_KR_Amendment_to_Bibliographic_Information_020705205_KR.pdf",
+          "bytes": 38024,
+          "status": "ok"
+        }
+      ],
+      "title": "TEST SYSTEM",
+      "documents": [
+        {
+          "doc_id": "%255BPatent_Application%255D_Paper_according_to_the_Article_203_of_Patent_Act_112023011202049_KR",
+          "name": "[Patent Application] Paper according to the Article 203 of Patent Act",
+          "date": "2023-01-31",
+          "family": "other",
+          "group": "1",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "Amendment_to_Bibliographic_Information_112023020705205_KR",
+          "name": "Amendment to Bibliographic Information",
+          "date": "2023-02-22",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Request_for_Examination_112024070470716_KR",
+          "name": "Request for Examination",
+          "date": "2024-06-28",
+          "family": "other",
+          "group": "4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "Amendment_including_Specification_etc._112024070470907_KR",
+          "name": "Amendment including Specification etc.",
+          "date": "2024-06-28",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Request_for_the_Submission_of_an_Opinion_952026006828514_KR",
+          "name": "Request for the Submission of an Opinion",
+          "date": "2026-01-20",
+          "family": "rejection",
+          "group": "2,21,101",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Request_for_Extension_of_Designated_Period_112026059804211_KR",
+          "name": "Request for Extension of Designated Period",
+          "date": "2026-05-18",
+          "family": "other",
+          "group": "4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "Amendment_including_Specification_etc._112026075719146_KR",
+          "name": "Amendment including Specification etc.",
+          "date": "2026-06-22",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Written_Opinion_112026075719292_KR",
+          "name": "Written Opinion",
+          "date": "2026-06-22",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": true
+        }
+      ],
+      "note": "该局同族成员 1 个，使用本代原申请"
+    },
+    {
+      "country": "CA",
+      "app_num": "CA.3184259.A",
+      "app_date": "2021-06-29",
+      "family_id": "76797069",
+      "pub_nums": [
+        "CA.3184259.A1"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    },
+    {
+      "country": "WO",
+      "app_num": "SE.2021050647.W",
+      "app_date": "2021-06-29",
+      "family_id": "76797069",
+      "pub_nums": [
+        "WO.2022005381.A1"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    },
+    {
+      "country": "SE",
+      "app_num": "SE.2050823.A",
+      "app_date": "2020-07-02",
+      "family_id": "76797069",
+      "pub_nums": [
+        "SE.2050823.A1",
+        "SE.544897.C2"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    }
+  ],
+  "anchor": {
+    "app_num": "CN.202180046557.A",
+    "app_date": "2021-06-29",
+    "family_id": "76797069"
+  }
+}
