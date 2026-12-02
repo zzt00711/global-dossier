@@ -1,0 +1,239 @@
+{
+  "state": "done",
+  "issue": 450,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-02T08:28:23+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN117679032A（8 篇/局）",
+    "    META JP 特許査定  仅登记元数据（不下载 PDF）",
+    "    OK  JP 拒絶理由通知書  218 KB",
+    "    OK  JP 意見書  192 KB",
+    "    OK  JP 請求の範囲  140 KB",
+    "    OK  JP 検索報告書  249 KB",
+    "    OK  JP 手続補正書（自発・内容）  135 KB",
+    "    OK  JP 手続補正書（自発・内容）  156 KB",
+    "    META US Notice of Allowance and Fees Due (PTOL-85)  仅登记元数据（不下载 PDF）",
+    "    OK  US Non-Final Rejection  667 KB",
+    "    OK  US Amendment/Request for Reconsideration-After Non-Final Rejection  35 KB",
+    "    OK  US Claims  482 KB",
+    "    META US Search information including classification, databases and other search related notes  仅登记元数据（不下载 PDF）",
+    "    OK  US Applicant Arguments/Remarks Made in an Amendment  294 KB",
+    "    OK  US Examiner's search strategy and results  7643 KB",
+    "    META US Issue Notification  仅登记元数据（不下载 PDF）"
+  ],
+  "query": "CN117679032A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 8,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN117679032A",
+    "family_counts": {
+      "JP": 2,
+      "US": 1,
+      "CN": 2,
+      "WO": 1
+    },
+    "generated_at": "2026-12-02T08:28:31+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "JP",
+        "app_num": "JP.2020565947.A",
+        "status": "ok",
+        "doc_total": 26,
+        "picked": [
+          {
+            "name": "特許査定",
+            "family": "final_grant",
+            "date": "2022-08-30",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "拒絶理由通知書",
+            "family": "rejection",
+            "date": "2022-01-25",
+            "status": "ok",
+            "bytes": 223016,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/450/CN117679032A/JP/2022-01-25_JP_Notice_of_Reasons_for_Refusal_122015143_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "意見書",
+            "family": "applicant",
+            "date": "2022-06-23",
+            "status": "ok",
+            "bytes": 196423,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/450/CN117679032A/JP/2022-06-23_JP_Written_Opinion_201487097_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "請求の範囲",
+            "family": "claims",
+            "date": "2020-11-25",
+            "status": "ok",
+            "bytes": 143840,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/450/CN117679032A/JP/2020-11-25_JP_Claims_002418071_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "検索報告書",
+            "family": "citation",
+            "date": "2022-01-11",
+            "status": "ok",
+            "bytes": 255104,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/450/CN117679032A/JP/2022-01-11_JP_Search_Report_by_Registered_Search_Organization_822001489_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "手続補正書（自発・内容）",
+            "family": "applicant",
+            "date": "2022-06-23",
+            "status": "ok",
+            "bytes": 137939,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/450/CN117679032A/JP/2022-06-23_JP_Written_Amendment_%28voluntary-content%29_201487099_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "手続補正書（自発・内容）",
+            "family": "applicant",
+            "date": "2020-12-15",
+            "status": "ok",
+            "bytes": 159571,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/450/CN117679032A/JP/2020-12-15_JP_Written_Amendment_%28voluntary-content%29_002586877_JP.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 2 个，使用本代原申请"
+      },
+      {
+        "country": "JP",
+        "app_num": "JP.2022101049.A",
+        "status": "other_generation",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 2 个，已取到 2018-05-25 代的文书，不再重复下载"
+      },
+      {
+        "country": "US",
+        "app_num": "US.201817054189.A",
+        "status": "ok",
+        "doc_total": 68,
+        "picked": [
+          {
+            "name": "Notice of Allowance and Fees Due (PTOL-85)",
+            "family": "final_grant",
+            "date": "2024-06-06",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Non-Final Rejection",
+            "family": "rejection",
+            "date": "2023-12-28",
+            "status": "ok",
+            "bytes": 683450,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/450/CN117679032A/US/2023-12-28_US_Non-Final_Rejection_K9NLPREENX12.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendment/Request for Reconsideration-After Non-Final Rejection",
+            "family": "applicant",
+            "date": "2024-03-26",
+            "status": "ok",
+            "bytes": 36239,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/450/CN117679032A/US/2024-03-26_US_Amendment_Request_for_Reconsideration-After_Non-Final_Reject_TV9AZBLUEM21.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2024-03-26",
+            "status": "ok",
+            "bytes": 494049,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/450/CN117679032A/US/2024-03-26_US_Claims_TV9B2BLUEM21.pdf",
+            "error": null
+          },
+          {
+            "name": "Search information including classification, databases and other search related notes",
+            "family": "citation",
+            "date": "2024-06-06",
+            "status": "meta_only",
+            "bytes": 57452,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Applicant Arguments/Remarks Made in an Amendment",
+            "family": "applicant",
+            "date": "2024-03-26",
+            "status": "ok",
+            "bytes": 300912,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/450/CN117679032A/US/2024-03-26_US_Applicant_Arguments_Remarks_Made_in_an_Amendment_TV9B3BLUEM21.pdf",
+            "error": null
+          },
+          {
+            "name": "Examiner's search strategy and results",
+            "family": "citation",
+            "date": "2024-06-06",
+            "status": "ok",
+            "bytes": 7826434,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/450/CN117679032A/US/2024-06-06_US_Examiner%27s_search_strategy_and_results_F1HI7XBLUEX5.pdf",
+            "error": null
+          },
+          {
+            "name": "Issue Notification",
+            "family": "final_grant",
+            "date": "2024-09-11",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.201880093707.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202311740009.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "WO",
+        "app_num": "EP.2018063809.W",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-02T08:30:12+00:00"
+}
