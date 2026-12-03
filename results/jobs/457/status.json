@@ -1,0 +1,161 @@
+{
+  "state": "done",
+  "issue": 457,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-03T01:00:13+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN117930694A（6 篇/局）",
+    "    META US Notice of Allowance and Fees Due (PTOL-85)  仅登记元数据（不下载 PDF）",
+    "    OK  US Non-Final Rejection  357 KB",
+    "    OK  US Amendment/Request for Reconsideration-After Non-Final Rejection  24 KB",
+    "    OK  US Claims  240 KB",
+    "    META US Search information including classification, databases and other search related notes  仅登记元数据（不下载 PDF）",
+    "    OK  US Non-Final Rejection  267 KB",
+    "    OK  KR Request for the Submission of an Opinion  69 KB",
+    "    OK  KR Written Opinion  49 KB",
+    "    OK  KR Amendment including Specification etc.  53 KB"
+  ],
+  "query": "CN117930694A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN117930694A",
+    "family_counts": {
+      "US": 1,
+      "CN": 1,
+      "KR": 1,
+      "DE": 1
+    },
+    "generated_at": "2026-12-03T01:00:16+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "US",
+        "app_num": "US.202318138036.A",
+        "status": "ok",
+        "doc_total": 69,
+        "picked": [
+          {
+            "name": "Notice of Allowance and Fees Due (PTOL-85)",
+            "family": "final_grant",
+            "date": "2026-10-16",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Non-Final Rejection",
+            "family": "rejection",
+            "date": "2026-05-11",
+            "status": "ok",
+            "bytes": 365313,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/457/CN117930694A/US/2026-05-11_US_Non-Final_Rejection_1S6BW6X95X53.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendment/Request for Reconsideration-After Non-Final Rejection",
+            "family": "applicant",
+            "date": "2026-08-11",
+            "status": "ok",
+            "bytes": 25019,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/457/CN117930694A/US/2026-08-11_US_Amendment_Request_for_Reconsideration-After_Non-Final_Reject_BIJRVX147X80.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2026-08-11",
+            "status": "ok",
+            "bytes": 245801,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/457/CN117930694A/US/2026-08-11_US_Claims_BIJRZX147X80.pdf",
+            "error": null
+          },
+          {
+            "name": "Search information including classification, databases and other search related notes",
+            "family": "citation",
+            "date": "2026-10-16",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Non-Final Rejection",
+            "family": "rejection",
+            "date": "2025-05-06",
+            "status": "ok",
+            "bytes": 273770,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/457/CN117930694A/US/2025-05-06_US_Non-Final_Rejection_QLJGRWFYBX96.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，本代（2023-05-26）未取到文书，已降级使用上一代（2023-04-22）"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202310604325.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "KR",
+        "app_num": "KR.20220139258.A",
+        "status": "ok",
+        "doc_total": 5,
+        "picked": [
+          {
+            "name": "Request for the Submission of an Opinion",
+            "family": "rejection",
+            "date": "2026-06-01",
+            "status": "ok",
+            "bytes": 70692,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/457/CN117930694A/KR/2026-06-01_KR_Request_for_the_Submission_of_an_Opinion_049857412_KR.pdf",
+            "error": null
+          },
+          {
+            "name": "Written Opinion",
+            "family": "applicant",
+            "date": "2026-09-02",
+            "status": "ok",
+            "bytes": 50665,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/457/CN117930694A/KR/2026-09-02_KR_Written_Opinion_108113994_KR.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendment including Specification etc.",
+            "family": "applicant",
+            "date": "2026-09-02",
+            "status": "ok",
+            "bytes": 54312,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/457/CN117930694A/KR/2026-09-02_KR_Amendment_including_Specification_etc_108114030_KR.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，本代（2023-05-26）未取到文书，已降级使用上一代（2022-10-26）"
+      },
+      {
+        "country": "DE",
+        "app_num": "DE.102023209788.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-03T01:01:04+00:00"
+}
