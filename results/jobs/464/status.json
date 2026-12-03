@@ -1,0 +1,120 @@
+{
+  "state": "done",
+  "issue": 464,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-03T08:23:50+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN117255644A（6 篇/局）",
+    "    OK  US Final Rejection  754 KB",
+    "    OK  US Amendment After Final or under 37CFR 1.312, initialed by the examiner.  369 KB",
+    "    OK  US Claims  227 KB",
+    "    META US Search information including classification, databases and other search related notes  仅登记元数据（不下载 PDF）",
+    "    OK  US Non-Final Rejection  661 KB",
+    "    OK  US Response After Final Action  368 KB"
+  ],
+  "query": "CN117255644A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN117255644A",
+    "family_counts": {
+      "US": 1,
+      "CN": 1,
+      "WO": 1
+    },
+    "generated_at": "2026-12-03T08:23:56+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "US",
+        "app_num": "US.202218548621.A",
+        "status": "ok",
+        "doc_total": 57,
+        "picked": [
+          {
+            "name": "Final Rejection",
+            "family": "rejection",
+            "date": "2026-09-08",
+            "status": "ok",
+            "bytes": 772448,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/464/CN117255644A/US/2026-09-08_US_Final_Rejection_A49K9163X253.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendment After Final or under 37CFR 1.312, initialed by the examiner.",
+            "family": "applicant",
+            "date": "2026-11-19",
+            "status": "ok",
+            "bytes": 377919,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/464/CN117255644A/US/2026-11-19_US_Amendment_After_Final_or_under_37CFR_1.312%2C_initialed_by_the_BBRJK120X149.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2026-06-04",
+            "status": "ok",
+            "bytes": 232911,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/464/CN117255644A/US/2026-06-04_US_Claims_BLV49219X232.pdf",
+            "error": null
+          },
+          {
+            "name": "Search information including classification, databases and other search related notes",
+            "family": "citation",
+            "date": "2026-09-08",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Non-Final Rejection",
+            "family": "rejection",
+            "date": "2026-03-04",
+            "status": "ok",
+            "bytes": 676646,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/464/CN117255644A/US/2026-03-04_US_Non-Final_Rejection_WXVKVX57X249.pdf",
+            "error": null
+          },
+          {
+            "name": "Response After Final Action",
+            "family": "applicant",
+            "date": "2026-11-03",
+            "status": "ok",
+            "bytes": 376872,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/464/CN117255644A/US/2026-11-03_US_Response_After_Final_Action_1GDH76X90X38.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202280030821.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "WO",
+        "app_num": "IB.2022000377.W",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-03T08:24:25+00:00"
+}
