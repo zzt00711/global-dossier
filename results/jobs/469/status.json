@@ -1,0 +1,201 @@
+{
+  "state": "done",
+  "issue": 469,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-04T01:27:11+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN117202845A（6 篇/局）",
+    "    META EP Decision to grant a European patent  仅登记元数据（不下载 PDF）",
+    "    OK  EP European search opinion  401 KB",
+    "    OK  EP Amendments received before examination  151 KB",
+    "    OK  EP German translation of the claims  104 KB",
+    "    OK  EP Supplementary European search report  57 KB",
+    "    OK  EP Amended claims filed after receipt of (European) search report  79 KB",
+    "    OK  US Final Rejection  1085 KB",
+    "    OK  US Request for Continued Examination (RCE)  121 KB",
+    "    OK  US Claims  278 KB",
+    "    META US Search information including classification, databases and other search related notes  仅登记元数据（不下载 PDF）",
+    "    OK  US Non-Final Rejection  762 KB",
+    "    OK  US Amendment After Final or under 37CFR 1.312, initialed by the examiner.  30 KB"
+  ],
+  "query": "CN117202845A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN117202845A",
+    "family_counts": {
+      "US": 1,
+      "EP": 1,
+      "CN": 1,
+      "AU": 1,
+      "WO": 1
+    },
+    "generated_at": "2026-12-04T01:27:17+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "US",
+        "app_num": "US.202218487647.A",
+        "status": "ok",
+        "doc_total": 73,
+        "picked": [
+          {
+            "name": "Final Rejection",
+            "family": "rejection",
+            "date": "2026-06-08",
+            "status": "ok",
+            "bytes": 1111243,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/469/CN117202845A/US/2026-06-08_US_Final_Rejection_H9VLBX59X181.pdf",
+            "error": null
+          },
+          {
+            "name": "Request for Continued Examination (RCE)",
+            "family": "applicant",
+            "date": "2026-09-24",
+            "status": "ok",
+            "bytes": 123480,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/469/CN117202845A/US/2026-09-24_US_Request_for_Continued_Examination_%28RCE%29_N2O9R121X250.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2026-09-08",
+            "status": "ok",
+            "bytes": 284901,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/469/CN117202845A/US/2026-09-08_US_Claims_Z14114X70X16.pdf",
+            "error": null
+          },
+          {
+            "name": "Search information including classification, databases and other search related notes",
+            "family": "citation",
+            "date": "2026-06-08",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Non-Final Rejection",
+            "family": "rejection",
+            "date": "2025-11-19",
+            "status": "ok",
+            "bytes": 780716,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/469/CN117202845A/US/2025-11-19_US_Non-Final_Rejection_ZN6AN6X66X87.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendment After Final or under 37CFR 1.312, initialed by the examiner.",
+            "family": "applicant",
+            "date": "2026-09-16",
+            "status": "ok",
+            "bytes": 31227,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/469/CN117202845A/US/2026-09-16_US_Amendment_After_Final_or_under_37CFR_1.312%2C_initialed_by_the_RKYZJX247X49.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "EP",
+        "app_num": "EP.22814595.A",
+        "status": "ok",
+        "doc_total": 53,
+        "picked": [
+          {
+            "name": "Decision to grant a European patent",
+            "family": "final_grant",
+            "date": "2026-02-12",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "European search opinion",
+            "family": "rejection",
+            "date": "2024-11-15",
+            "status": "ok",
+            "bytes": 410790,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/469/CN117202845A/EP/2024-11-15_EP_European_search_opinion_QG4JE13F87XJ.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendments received before examination",
+            "family": "applicant",
+            "date": "2025-06-03",
+            "status": "ok",
+            "bytes": 155076,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/469/CN117202845A/EP/2025-06-03_EP_Amendments_received_before_examination_AQD8U8IDURT4.pdf",
+            "error": null
+          },
+          {
+            "name": "German translation of the claims",
+            "family": "claims",
+            "date": "2026-01-30",
+            "status": "ok",
+            "bytes": 106593,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/469/CN117202845A/EP/2026-01-30_EP_German_translation_of_the_claims_3HBOS16F49C6.pdf",
+            "error": null
+          },
+          {
+            "name": "Supplementary European search report",
+            "family": "citation",
+            "date": "2024-11-15",
+            "status": "ok",
+            "bytes": 58826,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/469/CN117202845A/EP/2024-11-15_EP_Supplementary_European_search_report_Q8MSNQRXJH59.pdf",
+            "error": null
+          },
+          {
+            "name": "Amended claims filed after receipt of (European) search report",
+            "family": "applicant",
+            "date": "2025-06-03",
+            "status": "ok",
+            "bytes": 81381,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/469/CN117202845A/EP/2025-06-03_EP_Amended_claims_filed_after_receipt_of_%28European%29_search_repo_AQDX81BJB2GR.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202280030622.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "AU",
+        "app_num": "AU.2022285318.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "WO",
+        "app_num": "AU.2022050478.W",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-04T01:28:22+00:00"
+}
