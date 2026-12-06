@@ -5,13 +5,13 @@
     "NUM_PART": "117581150",
     "KIND_CD_PART": "A"
   },
-  "generated_at": "2026-12-06T02:54:37+00:00",
+  "generated_at": "2026-12-06T02:57:54+00:00",
   "offices": [
     "JP",
     "EP",
     "US"
   ],
-  "max_docs_per_office": 6,
+  "max_docs_per_office": 8,
   "download": true,
   "family_counts": {
     "JP": 1,
@@ -308,6 +308,26 @@
           "tender_date": "2026-05-12",
           "file": "US/2026-05-12_US_List_of_References_cited_by_applicant_and_considered_by_exam_HFLI6X145X36.pdf",
           "bytes": 36785,
+          "status": "ok"
+        },
+        {
+          "doc_id": "MMNTORPJ130X101",
+          "name": "Notice of Allowance and Fees Due (PTOL-85)",
+          "name_en": "",
+          "date": "2026-03-13",
+          "family": "final_grant",
+          "status": "meta_only",
+          "tender_date": "2026-03-13"
+        },
+        {
+          "doc_id": "MMNTORPN130X101",
+          "name": "List of references cited by examiner",
+          "name_en": "",
+          "date": "2026-03-13",
+          "family": "citation",
+          "tender_date": "2026-03-13",
+          "file": "US/2026-03-13_US_List_of_references_cited_by_examiner_TORPN130X101.pdf",
+          "bytes": 21590,
           "status": "ok"
         }
       ],
@@ -743,7 +763,7 @@
           "family": "final_grant",
           "group": "2,23",
           "excluded": false,
-          "picked": false
+          "picked": true
         },
         {
           "doc_id": "MMNTORPM130X101",
@@ -761,7 +781,7 @@
           "family": "citation",
           "group": "101",
           "excluded": false,
-          "picked": false
+          "picked": true
         },
         {
           "doc_id": "MMNTORPO130X101",
@@ -1038,6 +1058,28 @@
           "tender_date": "2026-02-05",
           "file": "EP/2026-02-05_EP_Filing_of_the_translations_of_the_claims_823OJF4C1AI6.pdf",
           "bytes": 241637,
+          "status": "ok"
+        },
+        {
+          "doc_id": "ML9824442B06K14",
+          "name": "German translation of the claims",
+          "name_en": "",
+          "date": "2026-02-05",
+          "family": "claims",
+          "tender_date": "2026-02-05",
+          "file": "EP/2026-02-05_EP_German_translation_of_the_claims_824442B06K14.pdf",
+          "bytes": 147948,
+          "status": "ok"
+        },
+        {
+          "doc_id": "ML9824N41XGBA4J",
+          "name": "French translation of claims",
+          "name_en": "",
+          "date": "2026-02-05",
+          "family": "claims",
+          "tender_date": "2026-02-05",
+          "file": "EP/2026-02-05_EP_French_translation_of_claims_824N41XGBA4J.pdf",
+          "bytes": 118339,
           "status": "ok"
         }
       ],
@@ -1347,7 +1389,7 @@
           "family": "claims",
           "group": "unknown",
           "excluded": false,
-          "picked": false
+          "picked": true
         },
         {
           "doc_id": "ML9824N41XGBA4J",
@@ -1356,7 +1398,7 @@
           "family": "claims",
           "group": "unknown",
           "excluded": false,
-          "picked": false
+          "picked": true
         },
         {
           "doc_id": "ML9825MCAPD6QZ0",
