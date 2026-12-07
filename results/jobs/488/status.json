@@ -1,0 +1,308 @@
+{
+  "state": "done",
+  "issue": 488,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-07T06:39:59+00:00",
+  "logs": [
+    "命中缓存 CN118213858A（6 篇/局，JP,EP,US,KR），跳过 OPD 抓取"
+  ],
+  "query": "CN118213858A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": true,
+  "partial": false,
+  "result": {
+    "query": "CN118213858A",
+    "family_counts": {
+      "JP": 2,
+      "US": 1,
+      "EP": 1,
+      "CN": 1,
+      "KR": 1
+    },
+    "generated_at": "2026-12-07T01:50:41+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "JP",
+        "app_num": "JP.2023212199.A",
+        "status": "ok",
+        "doc_total": 19,
+        "picked": [
+          {
+            "name": "特許査定",
+            "family": "final_grant",
+            "date": "2025-08-18",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "拒絶理由通知書",
+            "family": "rejection",
+            "date": "2025-06-03",
+            "status": "ok",
+            "bytes": 174730,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/JP/2025-06-03_JP_Notice_of_Reasons_for_Refusal_125233941_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "手続補正書（自発・内容）",
+            "family": "applicant",
+            "date": "2025-07-29",
+            "status": "ok",
+            "bytes": 130462,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/JP/2025-07-29_JP_Written_Amendment_%28voluntary-content%29_501651652_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "請求の範囲",
+            "family": "claims",
+            "date": "2024-02-19",
+            "status": "ok",
+            "bytes": 109761,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/JP/2024-02-19_JP_Claims_400352405_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "検索報告書",
+            "family": "citation",
+            "date": "2024-12-26",
+            "status": "ok",
+            "bytes": 281475,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/JP/2024-12-26_JP_Search_Report_by_Registered_Search_Organization_824164183_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "拒絶理由通知書",
+            "family": "rejection",
+            "date": "2025-01-21",
+            "status": "ok",
+            "bytes": 217159,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/JP/2025-01-21_JP_Notice_of_Reasons_for_Refusal_125011131_JP.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 2 个，本代（2023-12-18）未取到文书，已降级使用上一代（2023-12-15）"
+      },
+      {
+        "country": "JP",
+        "app_num": "JP.2025152034.A",
+        "status": "other_generation",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 2 个，已取到 2023-12-15 代的文书，不再重复下载"
+      },
+      {
+        "country": "US",
+        "app_num": "US.202318530296.A",
+        "status": "ok",
+        "doc_total": 61,
+        "picked": [
+          {
+            "name": "Response to Election / Restriction Filed",
+            "family": "applicant",
+            "date": "2026-11-05",
+            "status": "ok",
+            "bytes": 26360,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/US/2026-11-05_US_Response_to_Election___Restriction_Filed_1URED6X199X1.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2026-11-05",
+            "status": "ok",
+            "bytes": 83117,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/US/2026-11-05_US_Claims_1UREH6X199X1.pdf",
+            "error": null
+          },
+          {
+            "name": "Applicant Arguments/Remarks Made in an Amendment",
+            "family": "applicant",
+            "date": "2026-11-05",
+            "status": "ok",
+            "bytes": 170966,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/US/2026-11-05_US_Applicant_Arguments_Remarks_Made_in_an_Amendment_1UREK6X199X1.pdf",
+            "error": null
+          },
+          {
+            "name": "Preliminary Amendment",
+            "family": "applicant",
+            "date": "2023-12-18",
+            "status": "ok",
+            "bytes": 85471,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/US/2023-12-18_US_Preliminary_Amendment_7XH83GREENX4.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2023-12-18",
+            "status": "ok",
+            "bytes": 192200,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/US/2023-12-18_US_Claims_7XH84GREENX4.pdf",
+            "error": null
+          },
+          {
+            "name": "Applicant Arguments/Remarks Made in an Amendment",
+            "family": "applicant",
+            "date": "2023-12-18",
+            "status": "ok",
+            "bytes": 58234,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/US/2023-12-18_US_Applicant_Arguments_Remarks_Made_in_an_Amendment_7XH85GREENX4.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，本代（2023-12-18）未取到文书，已降级使用上一代（2023-12-06）"
+      },
+      {
+        "country": "EP",
+        "app_num": "EP.23217092.A",
+        "status": "ok",
+        "doc_total": 53,
+        "picked": [
+          {
+            "name": "Decision to grant a European patent",
+            "family": "final_grant",
+            "date": "2026-09-03",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "European search opinion",
+            "family": "rejection",
+            "date": "2024-08-07",
+            "status": "ok",
+            "bytes": 165304,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/EP/2024-08-07_EP_European_search_opinion_4NIEK1P0AEC0.pdf",
+            "error": null
+          },
+          {
+            "name": "Amended claims with annotations",
+            "family": "applicant",
+            "date": "2026-04-17",
+            "status": "ok",
+            "bytes": 132761,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/EP/2026-04-17_EP_Amended_claims_with_annotations_0W97ZR07Y630.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2026-04-17",
+            "status": "ok",
+            "bytes": 68147,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/EP/2026-04-17_EP_Claims_0W8P71IEJBA5.pdf",
+            "error": null
+          },
+          {
+            "name": "European search report",
+            "family": "citation",
+            "date": "2024-08-07",
+            "status": "ok",
+            "bytes": 91543,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/EP/2024-08-07_EP_European_search_report_4QMT454L94YJ.pdf",
+            "error": null
+          },
+          {
+            "name": "Request for correction/amendment of the text proposed for grant sent from 01.04.2012",
+            "family": "applicant",
+            "date": "2026-04-17",
+            "status": "ok",
+            "bytes": 230399,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/EP/2026-04-17_EP_Request_for_correction_amendment_of_the_text_proposed_for_gr_0W9RXRYIXBU1.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，本代（2023-12-18）未取到文书，已降级使用上一代（2023-12-15）"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202311743370.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "KR",
+        "app_num": "KR.20230184613.A",
+        "status": "ok",
+        "doc_total": 11,
+        "picked": [
+          {
+            "name": "Request for the Submission of an Opinion",
+            "family": "rejection",
+            "date": "2026-04-22",
+            "status": "ok",
+            "bytes": 94140,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/KR/2026-04-22_KR_Request_for_the_Submission_of_an_Opinion_037347367_KR.pdf",
+            "error": null
+          },
+          {
+            "name": "Written Opinion",
+            "family": "applicant",
+            "date": "2026-08-21",
+            "status": "ok",
+            "bytes": 60014,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/KR/2026-08-21_KR_Written_Opinion_102706367_KR.pdf",
+            "error": null
+          },
+          {
+            "name": "Request for the Submission of an Opinion",
+            "family": "rejection",
+            "date": "2025-09-01",
+            "status": "ok",
+            "bytes": 93742,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/KR/2025-09-01_KR_Request_for_the_Submission_of_an_Opinion_083425713_KR.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendment including Specification etc.",
+            "family": "applicant",
+            "date": "2026-08-21",
+            "status": "ok",
+            "bytes": 45089,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/KR/2026-08-21_KR_Amendment_including_Specification_etc_102706413_KR.pdf",
+            "error": null
+          },
+          {
+            "name": "Written Opinion",
+            "family": "applicant",
+            "date": "2025-12-29",
+            "status": "ok",
+            "bytes": 176035,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/KR/2025-12-29_KR_Written_Opinion_148238131_KR.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendment including Specification etc.",
+            "family": "applicant",
+            "date": "2025-12-29",
+            "status": "ok",
+            "bytes": 46979,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/488/CN118213858A/KR/2025-12-29_KR_Amendment_including_Specification_etc_148238287_KR.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      }
+    ]
+  },
+  "finished_at": "2026-12-07T06:39:59+00:00"
+}
