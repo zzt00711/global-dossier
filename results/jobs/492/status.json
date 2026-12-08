@@ -1,0 +1,244 @@
+{
+  "state": "done",
+  "issue": 492,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-08T02:25:27+00:00",
+  "logs": [
+    "命中缓存 CN117882023A（6 篇/局，JP,EP,US,KR），跳过 OPD 抓取"
+  ],
+  "query": "CN117882023A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": true,
+  "partial": false,
+  "result": {
+    "query": "CN117882023A",
+    "family_counts": {
+      "JP": 1,
+      "US": 1,
+      "EP": 1,
+      "CN": 1,
+      "WO": 1
+    },
+    "generated_at": "2026-12-07T07:24:57+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "JP",
+        "app_num": "JP.2023549188.A",
+        "status": "ok",
+        "doc_total": 24,
+        "picked": [
+          {
+            "name": "特許査定",
+            "family": "final_grant",
+            "date": "2025-11-18",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "拒絶理由通知書",
+            "family": "rejection",
+            "date": "2025-08-19",
+            "status": "ok",
+            "bytes": 202002,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/492/CN117882023A/JP/2025-08-19_JP_Notice_of_Reasons_for_Refusal_125344148_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "意見書",
+            "family": "applicant",
+            "date": "2025-10-09",
+            "status": "ok",
+            "bytes": 180050,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/492/CN117882023A/JP/2025-10-09_JP_Written_Opinion_502216786_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "請求の範囲",
+            "family": "claims",
+            "date": "2024-01-29",
+            "status": "ok",
+            "bytes": 108461,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/492/CN117882023A/JP/2024-01-29_JP_Claims_439902082_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "拒絶理由通知書",
+            "family": "rejection",
+            "date": "2025-06-03",
+            "status": "ok",
+            "bytes": 192845,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/492/CN117882023A/JP/2025-06-03_JP_Notice_of_Reasons_for_Refusal_125227164_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "手続補正書（自発・内容）",
+            "family": "applicant",
+            "date": "2025-10-09",
+            "status": "ok",
+            "bytes": 133359,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/492/CN117882023A/JP/2025-10-09_JP_Written_Amendment_%28voluntary-content%29_502216789_JP.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "US",
+        "app_num": "US.202118690924.A",
+        "status": "ok",
+        "doc_total": 90,
+        "picked": [
+          {
+            "name": "Notice of Allowance and Fees Due (PTOL-85)",
+            "family": "final_grant",
+            "date": "2026-02-04",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Non-Final Rejection",
+            "family": "rejection",
+            "date": "2025-07-30",
+            "status": "ok",
+            "bytes": 583274,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/492/CN117882023A/US/2025-07-30_US_Non-Final_Rejection_RFCSR171X101.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendment/Request for Reconsideration-After Non-Final Rejection",
+            "family": "applicant",
+            "date": "2025-09-15",
+            "status": "ok",
+            "bytes": 18761,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/492/CN117882023A/US/2025-09-15_US_Amendment_Request_for_Reconsideration-After_Non-Final_Reject_QLA61147X179.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2025-09-15",
+            "status": "ok",
+            "bytes": 243086,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/492/CN117882023A/US/2025-09-15_US_Claims_QLA64147X179.pdf",
+            "error": null
+          },
+          {
+            "name": "Search information including classification, databases and other search related notes",
+            "family": "citation",
+            "date": "2026-02-04",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Applicant Arguments/Remarks Made in an Amendment",
+            "family": "applicant",
+            "date": "2025-09-15",
+            "status": "ok",
+            "bytes": 113607,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/492/CN117882023A/US/2025-09-15_US_Applicant_Arguments_Remarks_Made_in_an_Amendment_QLA65147X179.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "EP",
+        "app_num": "EP.21958331.A",
+        "status": "ok",
+        "doc_total": 38,
+        "picked": [
+          {
+            "name": "Decision to grant a European patent",
+            "family": "final_grant",
+            "date": "2026-09-10",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "European search opinion",
+            "family": "rejection",
+            "date": "2024-09-23",
+            "status": "ok",
+            "bytes": 383588,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/492/CN117882023A/EP/2024-09-23_EP_European_search_opinion_31EBE172WIV3.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendments received before examination",
+            "family": "applicant",
+            "date": "2025-03-21",
+            "status": "ok",
+            "bytes": 552787,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/492/CN117882023A/EP/2025-03-21_EP_Amendments_received_before_examination_GJWSK10F3UCC.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2024-03-20",
+            "status": "ok",
+            "bytes": 134314,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/492/CN117882023A/EP/2024-03-20_EP_Claims_WOMYF1SZ8S4J.pdf",
+            "error": null
+          },
+          {
+            "name": "Supplementary European search report",
+            "family": "citation",
+            "date": "2024-09-23",
+            "status": "ok",
+            "bytes": 51641,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/492/CN117882023A/EP/2024-09-23_EP_Supplementary_European_search_report_2ZG1FL2DGX5A.pdf",
+            "error": null
+          },
+          {
+            "name": "Amended claims with annotations",
+            "family": "applicant",
+            "date": "2025-03-21",
+            "status": "ok",
+            "bytes": 600486,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/492/CN117882023A/EP/2025-03-21_EP_Amended_claims_with_annotations_GJXQ911TWUGK.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202180101417.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "WO",
+        "app_num": "JP.2021034537.W",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-08T02:25:27+00:00"
+}
