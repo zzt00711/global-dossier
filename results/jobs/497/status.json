@@ -1,0 +1,161 @@
+{
+  "state": "done",
+  "issue": 497,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-09T04:43:54+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN117413230A（6 篇/局）",
+    "    META JP 特許査定  仅登记元数据（不下载 PDF）",
+    "    OK  JP 請求の範囲  92 KB",
+    "    META US Notice of Allowance and Fees Due (PTOL-85)  仅登记元数据（不下载 PDF）",
+    "    OK  US Preliminary Amendment  29 KB",
+    "    OK  US Claims  93 KB",
+    "    META US Search information including classification, databases and other search related notes  仅登记元数据（不下载 PDF）",
+    "    OK  US Applicant Arguments/Remarks Made in an Amendment  25 KB",
+    "    OK  US Examiner's search strategy and results  523 KB"
+  ],
+  "query": "CN117413230A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN117413230A",
+    "family_counts": {
+      "JP": 1,
+      "US": 1,
+      "CN": 1,
+      "WO": 1,
+      "DE": 1
+    },
+    "generated_at": "2026-12-09T04:43:56+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "JP",
+        "app_num": "JP.2023534493.A",
+        "status": "ok",
+        "doc_total": 18,
+        "picked": [
+          {
+            "name": "特許査定",
+            "family": "final_grant",
+            "date": "2024-09-17",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "請求の範囲",
+            "family": "claims",
+            "date": "2023-09-06",
+            "status": "ok",
+            "bytes": 94506,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/497/CN117413230A/JP/2023-09-06_JP_Claims_339921637_JP.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "US",
+        "app_num": "US.202118567042.A",
+        "status": "ok",
+        "doc_total": 38,
+        "picked": [
+          {
+            "name": "Notice of Allowance and Fees Due (PTOL-85)",
+            "family": "final_grant",
+            "date": "2024-08-07",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Preliminary Amendment",
+            "family": "applicant",
+            "date": "2023-12-20",
+            "status": "ok",
+            "bytes": 29988,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/497/CN117413230A/US/2023-12-20_US_Preliminary_Amendment_AP7GCGREENX5.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2023-12-05",
+            "status": "ok",
+            "bytes": 94924,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/497/CN117413230A/US/2023-12-05_US_Claims_ERCT3GREENX7.pdf",
+            "error": null
+          },
+          {
+            "name": "Search information including classification, databases and other search related notes",
+            "family": "citation",
+            "date": "2024-08-07",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Applicant Arguments/Remarks Made in an Amendment",
+            "family": "applicant",
+            "date": "2023-12-20",
+            "status": "ok",
+            "bytes": 25553,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/497/CN117413230A/US/2023-12-20_US_Applicant_Arguments_Remarks_Made_in_an_Amendment_AP7GFGREENX5.pdf",
+            "error": null
+          },
+          {
+            "name": "Examiner's search strategy and results",
+            "family": "citation",
+            "date": "2024-08-07",
+            "status": "ok",
+            "bytes": 535812,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/497/CN117413230A/US/2024-08-07_US_Examiner%27s_search_strategy_and_results_WMXOBWFYGX59.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202180098805.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "WO",
+        "app_num": "JP.2021026371.W",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "DE",
+        "app_num": "DE.112021007957.T",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-09T04:44:33+00:00"
+}
