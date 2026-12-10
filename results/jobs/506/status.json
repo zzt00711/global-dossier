@@ -1,0 +1,110 @@
+{
+  "state": "done",
+  "issue": 506,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-10T08:29:49+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN115993684A（6 篇/局）",
+    "    META US Notice of Allowance and Fees Due (PTOL-85)  仅登记元数据（不下载 PDF）",
+    "    OK  US Final Rejection  214 KB",
+    "    OK  US Amendment After Final or under 37CFR 1.312, initialed by the examiner.  21 KB",
+    "    OK  US Claims  197 KB",
+    "    META US Search information including classification, databases and other search related notes  仅登记元数据（不下载 PDF）",
+    "    OK  US Non-Final Rejection  573 KB"
+  ],
+  "query": "CN115993684A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN115993684A",
+    "family_counts": {
+      "US": 1,
+      "CN": 1
+    },
+    "generated_at": "2026-12-10T08:29:52+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "US",
+        "app_num": "US.202217969543.A",
+        "status": "ok",
+        "doc_total": 64,
+        "picked": [
+          {
+            "name": "Notice of Allowance and Fees Due (PTOL-85)",
+            "family": "final_grant",
+            "date": "2025-03-12",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Final Rejection",
+            "family": "rejection",
+            "date": "2025-01-16",
+            "status": "ok",
+            "bytes": 219060,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/506/CN115993684A/US/2025-01-16_US_Final_Rejection_M37TQWFYGX57.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendment After Final or under 37CFR 1.312, initialed by the examiner.",
+            "family": "applicant",
+            "date": "2025-03-12",
+            "status": "ok",
+            "bytes": 21410,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/506/CN115993684A/US/2025-03-12_US_Amendment_After_Final_or_under_37CFR_1.312%2C_initialed_by_the_1H5QXWFYGX54.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2025-02-26",
+            "status": "ok",
+            "bytes": 201626,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/506/CN115993684A/US/2025-02-26_US_Claims_V9VJ5X119X23.pdf",
+            "error": null
+          },
+          {
+            "name": "Search information including classification, databases and other search related notes",
+            "family": "citation",
+            "date": "2025-03-12",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Non-Final Rejection",
+            "family": "rejection",
+            "date": "2024-07-18",
+            "status": "ok",
+            "bytes": 587074,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/506/CN115993684A/US/2024-07-18_US_Non-Final_Rejection_UR8BDGREENX3.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，本代（2022-10-20）未取到文书，已降级使用上一代（2022-10-19）"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202211288208.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-10T08:30:20+00:00"
+}
