@@ -1,0 +1,229 @@
+{
+  "state": "done",
+  "issue": 504,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-10T02:31:01+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN116848482A（6 篇/局）",
+    "    OK  EP Communication from the Examining Division  106 KB",
+    "    OK  EP Amended claims filed after receipt of (European) search report  119 KB",
+    "    OK  EP Supplementary European search report  63 KB",
+    "    OK  EP European search opinion  226 KB",
+    "    OK  EP Amended description filed after receipt of (European) search report  1232 KB",
+    "    OK  EP Information on Search Strategy  35 KB",
+    "    META US Notice of Allowance and Fees Due (PTOL-85)  仅登记元数据（不下载 PDF）",
+    "    OK  US Supervisory Patent Examiner Response - Return for Certificate of Correction  55 KB",
+    "    OK  US Claims  248 KB",
+    "    META US Search information including classification, databases and other search related notes  仅登记元数据（不下载 PDF）",
+    "    OK  US Preliminary Amendment  21 KB",
+    "    OK  US Examiner's search strategy and results  82 KB"
+  ],
+  "query": "CN116848482A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN116848482A",
+    "family_counts": {
+      "US": 3,
+      "EP": 1,
+      "CN": 1,
+      "CA": 1,
+      "AU": 1,
+      "WO": 1
+    },
+    "generated_at": "2026-12-10T02:31:04+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "US",
+        "app_num": "US.202117451278.A",
+        "status": "ok",
+        "doc_total": 70,
+        "picked": [
+          {
+            "name": "Notice of Allowance and Fees Due (PTOL-85)",
+            "family": "final_grant",
+            "date": "2023-04-17",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Supervisory Patent Examiner Response - Return for Certificate of Correction",
+            "family": "applicant",
+            "date": "2025-02-18",
+            "status": "ok",
+            "bytes": 56082,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/504/CN116848482A/US/2025-02-18_US_Supervisory_Patent_Examiner_Response_-_Return_for_Certificat_NIET5WFYGX53.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2021-10-18",
+            "status": "ok",
+            "bytes": 253907,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/504/CN116848482A/US/2021-10-18_US_Claims_GIFD0DFLYX10.pdf",
+            "error": null
+          },
+          {
+            "name": "Search information including classification, databases and other search related notes",
+            "family": "citation",
+            "date": "2023-04-17",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Preliminary Amendment",
+            "family": "applicant",
+            "date": "2021-12-14",
+            "status": "ok",
+            "bytes": 21415,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/504/CN116848482A/US/2021-12-14_US_Preliminary_Amendment_WIAIJDFLYX11.pdf",
+            "error": null
+          },
+          {
+            "name": "Examiner's search strategy and results",
+            "family": "citation",
+            "date": "2023-04-17",
+            "status": "ok",
+            "bytes": 83711,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/504/CN116848482A/US/2023-04-17_US_Examiner%27s_search_strategy_and_results_HATSBXBLUEX4.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 3 个，使用本代原申请"
+      },
+      {
+        "country": "US",
+        "app_num": "US.202318353015.A",
+        "status": "other_generation",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 3 个，已取到 2021-10-18 代的文书，不再重复下载"
+      },
+      {
+        "country": "US",
+        "app_num": "US.202418970490.A",
+        "status": "other_generation",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 3 个，已取到 2021-10-18 代的文书，不再重复下载"
+      },
+      {
+        "country": "EP",
+        "app_num": "EP.21883641.A",
+        "status": "ok",
+        "doc_total": 32,
+        "picked": [
+          {
+            "name": "Communication from the Examining Division",
+            "family": "rejection",
+            "date": "2026-11-25",
+            "status": "ok",
+            "bytes": 108380,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/504/CN116848482A/EP/2026-11-25_EP_Communication_from_the_Examining_Division_ZA1SG1LPM4UM.pdf",
+            "error": null
+          },
+          {
+            "name": "Amended claims filed after receipt of (European) search report",
+            "family": "applicant",
+            "date": "2025-03-11",
+            "status": "ok",
+            "bytes": 121813,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/504/CN116848482A/EP/2025-03-11_EP_Amended_claims_filed_after_receipt_of_%28European%29_search_repo_K3XB416X7NNT.pdf",
+            "error": null
+          },
+          {
+            "name": "Supplementary European search report",
+            "family": "citation",
+            "date": "2024-08-26",
+            "status": "ok",
+            "bytes": 64098,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/504/CN116848482A/EP/2024-08-26_EP_Supplementary_European_search_report_29R5I1UHUVBD.pdf",
+            "error": null
+          },
+          {
+            "name": "European search opinion",
+            "family": "rejection",
+            "date": "2024-08-26",
+            "status": "ok",
+            "bytes": 231074,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/504/CN116848482A/EP/2024-08-26_EP_European_search_opinion_2FR201ELRTM3.pdf",
+            "error": null
+          },
+          {
+            "name": "Amended description filed after receipt of (European) search report",
+            "family": "applicant",
+            "date": "2025-03-11",
+            "status": "ok",
+            "bytes": 1261427,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/504/CN116848482A/EP/2025-03-11_EP_Amended_description_filed_after_receipt_of_%28European%29_search_K3XTZ1FJ6HAZ.pdf",
+            "error": null
+          },
+          {
+            "name": "Information on Search Strategy",
+            "family": "citation",
+            "date": "2024-08-26",
+            "status": "ok",
+            "bytes": 35360,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/504/CN116848482A/EP/2024-08-26_EP_Information_on_Search_Strategy_29RG81754PVO.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202180076695.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "CA",
+        "app_num": "CA.3198821.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "AU",
+        "app_num": "AU.2021364416.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "WO",
+        "app_num": "US.2021055466.W",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-10T02:32:09+00:00"
+}
