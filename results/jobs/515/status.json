@@ -1,0 +1,218 @@
+{
+  "state": "done",
+  "issue": 515,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-11T15:33:33+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN112513703A（6 篇/局）",
+    "    META EP Decision to grant a European patent  仅登记元数据（不下载 PDF）",
+    "    OK  EP Communication from the Examining Division  37 KB",
+    "    OK  EP Reply to communication from the Examining Division  458 KB",
+    "    OK  EP Claims  394 KB",
+    "    OK  EP Supplementary European search report  45 KB",
+    "    OK  EP Communication from the Examining Division  40 KB",
+    "    META US Amendment after Notice of Allowance (Rule 312)  仅登记元数据（不下载 PDF）",
+    "    OK  US Final Rejection  242 KB",
+    "    OK  US Amendment After Final or under 37CFR 1.312, initialed by the examiner.  30 KB",
+    "    OK  US Claims  149 KB",
+    "    META US Search information including classification, databases and other search related notes  仅登记元数据（不下载 PDF）",
+    "    OK  US Non-Final Rejection  410 KB"
+  ],
+  "query": "CN112513703A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN112513703A",
+    "family_counts": {
+      "US": 3,
+      "EP": 1,
+      "CN": 2,
+      "WO": 1
+    },
+    "generated_at": "2026-12-11T15:33:36+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "US",
+        "app_num": "US.201917046956.A",
+        "status": "ok",
+        "doc_total": 75,
+        "picked": [
+          {
+            "name": "Amendment after Notice of Allowance (Rule 312)",
+            "family": "final_grant",
+            "date": "2022-09-26",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Final Rejection",
+            "family": "rejection",
+            "date": "2022-06-13",
+            "status": "ok",
+            "bytes": 247921,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/515/CN112513703A/US/2022-06-13_US_Final_Rejection_JYGJ8XBLUEX3.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendment After Final or under 37CFR 1.312, initialed by the examiner.",
+            "family": "applicant",
+            "date": "2022-10-05",
+            "status": "ok",
+            "bytes": 30795,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/515/CN112513703A/US/2022-10-05_US_Amendment_After_Final_or_under_37CFR_1.312%2C_initialed_by_the_3X2Q5GREENX5.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2022-09-26",
+            "status": "ok",
+            "bytes": 152234,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/515/CN112513703A/US/2022-09-26_US_Claims_CD7MRGREENM0.pdf",
+            "error": null
+          },
+          {
+            "name": "Search information including classification, databases and other search related notes",
+            "family": "citation",
+            "date": "2022-09-16",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Non-Final Rejection",
+            "family": "rejection",
+            "date": "2022-01-25",
+            "status": "ok",
+            "bytes": 419984,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/515/CN112513703A/US/2022-01-25_US_Non-Final_Rejection_W7YDYLDFLYX9.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 3 个，使用本代原申请"
+      },
+      {
+        "country": "US",
+        "app_num": "US.202318481919.A",
+        "status": "other_generation",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 3 个，已取到 2019-04-11 代的文书，不再重复下载"
+      },
+      {
+        "country": "US",
+        "app_num": "US.202519210880.A",
+        "status": "other_generation",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 3 个，已取到 2019-04-11 代的文书，不再重复下载"
+      },
+      {
+        "country": "EP",
+        "app_num": "EP.19785484.A",
+        "status": "ok",
+        "doc_total": 70,
+        "picked": [
+          {
+            "name": "Decision to grant a European patent",
+            "family": "final_grant",
+            "date": "2026-11-05",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Communication from the Examining Division",
+            "family": "rejection",
+            "date": "2024-09-18",
+            "status": "ok",
+            "bytes": 37697,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/515/CN112513703A/EP/2024-09-18_EP_Communication_from_the_Examining_Division_IB8C41W6H4LD.pdf",
+            "error": null
+          },
+          {
+            "name": "Reply to communication from the Examining Division",
+            "family": "applicant",
+            "date": "2024-11-18",
+            "status": "ok",
+            "bytes": 469098,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/515/CN112513703A/EP/2024-11-18_EP_Reply_to_communication_from_the_Examining_Division_V0QM5U1V7TF0.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2024-11-18",
+            "status": "ok",
+            "bytes": 403409,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/515/CN112513703A/EP/2024-11-18_EP_Claims_V0R5P1A3OA73.pdf",
+            "error": null
+          },
+          {
+            "name": "Supplementary European search report",
+            "family": "citation",
+            "date": "2021-12-02",
+            "status": "ok",
+            "bytes": 46012,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/515/CN112513703A/EP/2021-12-02_EP_Supplementary_European_search_report_BS308ZKR1O6V.pdf",
+            "error": null
+          },
+          {
+            "name": "Communication from the Examining Division",
+            "family": "rejection",
+            "date": "2023-05-03",
+            "status": "ok",
+            "bytes": 40600,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/515/CN112513703A/EP/2023-05-03_EP_Communication_from_the_Examining_Division_TZEFGC6J2C03.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.201980025226.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202410226623.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "WO",
+        "app_num": "US.2019026938.W",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-11T15:34:29+00:00"
+}
