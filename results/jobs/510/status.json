@@ -1,0 +1,250 @@
+{
+  "state": "done",
+  "issue": 510,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-11T02:54:11+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN117280293A（6 篇/局）",
+    "    META EP Decision to grant a European patent  仅登记元数据（不下载 PDF）",
+    "    OK  EP Communication from the Examining Division  39 KB",
+    "    OK  EP Amended description with annotations  2032 KB",
+    "    OK  EP Claims  265 KB",
+    "    OK  EP Notification concerning the date of oral proceedings  60 KB",
+    "    OK  EP Amended description with annotations  2033 KB",
+    "    META US Notice of Allowance and Fees Due (PTOL-85)  仅登记元数据（不下载 PDF）",
+    "    OK  US Non-Final Rejection  326 KB",
+    "    OK  US Request for Continued Examination (RCE)  136 KB",
+    "    OK  US Claims  217 KB",
+    "    META US Search information including classification, databases and other search related notes  仅登记元数据（不下载 PDF）",
+    "    OK  US Amendment/Request for Reconsideration-After Non-Final Rejection  23 KB",
+    "    OK  KR Amendment including Specification etc.  58 KB",
+    "    OK  KR Amendment including Specification etc.  68 KB"
+  ],
+  "query": "CN117280293A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN117280293A",
+    "family_counts": {
+      "US": 2,
+      "EP": 2,
+      "CN": 1,
+      "KR": 1,
+      "AU": 1,
+      "WO": 1
+    },
+    "generated_at": "2026-12-11T02:54:13+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "US",
+        "app_num": "US.202217574951.A",
+        "status": "ok",
+        "doc_total": 81,
+        "picked": [
+          {
+            "name": "Notice of Allowance and Fees Due (PTOL-85)",
+            "family": "final_grant",
+            "date": "2025-02-11",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Non-Final Rejection",
+            "family": "rejection",
+            "date": "2024-08-20",
+            "status": "ok",
+            "bytes": 333345,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/510/CN117280293A/US/2024-08-20_US_Non-Final_Rejection_151P6WFYBX96.pdf",
+            "error": null
+          },
+          {
+            "name": "Request for Continued Examination (RCE)",
+            "family": "applicant",
+            "date": "2025-02-03",
+            "status": "ok",
+            "bytes": 139415,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/510/CN117280293A/US/2025-02-03_US_Request_for_Continued_Examination_%28RCE%29_BY4BTWFYBX91.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2024-10-21",
+            "status": "ok",
+            "bytes": 222398,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/510/CN117280293A/US/2024-10-21_US_Claims_B1IX2WFYGX55.pdf",
+            "error": null
+          },
+          {
+            "name": "Search information including classification, databases and other search related notes",
+            "family": "citation",
+            "date": "2025-02-11",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Amendment/Request for Reconsideration-After Non-Final Rejection",
+            "family": "applicant",
+            "date": "2024-10-21",
+            "status": "ok",
+            "bytes": 23537,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/510/CN117280293A/US/2024-10-21_US_Amendment_Request_for_Reconsideration-After_Non-Final_Reject_B1IX0WFYGX55.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 2 个，使用本代原申请"
+      },
+      {
+        "country": "US",
+        "app_num": "US.202519172907.A",
+        "status": "other_generation",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 2 个，已取到 2022-01-13 代的文书，不再重复下载"
+      },
+      {
+        "country": "EP",
+        "app_num": "EP.22703142.A",
+        "status": "ok",
+        "doc_total": 91,
+        "picked": [
+          {
+            "name": "Decision to grant a European patent",
+            "family": "final_grant",
+            "date": "2026-03-05",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Communication from the Examining Division",
+            "family": "rejection",
+            "date": "2024-06-05",
+            "status": "ok",
+            "bytes": 40363,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/510/CN117280293A/EP/2024-06-05_EP_Communication_from_the_Examining_Division_Y5KPYTQ6BPYO.pdf",
+            "error": null
+          },
+          {
+            "name": "Amended description with annotations",
+            "family": "applicant",
+            "date": "2025-10-10",
+            "status": "ok",
+            "bytes": 2081109,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/510/CN117280293A/EP/2025-10-10_EP_Amended_description_with_annotations_U7MLY167TMWC.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2025-10-10",
+            "status": "ok",
+            "bytes": 271302,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/510/CN117280293A/EP/2025-10-10_EP_Claims_U7SHB1023Z6D.pdf",
+            "error": null
+          },
+          {
+            "name": "Notification concerning the date of oral proceedings",
+            "family": "rejection",
+            "date": "2025-10-22",
+            "status": "ok",
+            "bytes": 61431,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/510/CN117280293A/EP/2025-10-22_EP_Notification_concerning_the_date_of_oral_proceedings_I8YHV1CKCWNW.pdf",
+            "error": null
+          },
+          {
+            "name": "Amended description with annotations",
+            "family": "applicant",
+            "date": "2025-10-10",
+            "status": "ok",
+            "bytes": 2081304,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/510/CN117280293A/EP/2025-10-10_EP_Amended_description_with_annotations_U7QMN1U4QGNG.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 2 个，使用本代原申请"
+      },
+      {
+        "country": "EP",
+        "app_num": "EP.26161325.A",
+        "status": "sibling",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 2 个，已取到 2022-01-13 代的文书，不再重复下载"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202280016903.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "KR",
+        "app_num": "KR.20237026922.A",
+        "status": "ok",
+        "doc_total": 4,
+        "picked": [
+          {
+            "name": "Amendment including Specification etc.",
+            "family": "applicant",
+            "date": "2025-01-10",
+            "status": "ok",
+            "bytes": 59892,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/510/CN117280293A/KR/2025-01-10_KR_Amendment_including_Specification_etc_003635019_KR.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendment including Specification etc.",
+            "family": "applicant",
+            "date": "2023-08-14",
+            "status": "ok",
+            "bytes": 69828,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/510/CN117280293A/KR/2023-08-14_KR_Amendment_including_Specification_etc_089081410_KR.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "AU",
+        "app_num": "AU.2022208671.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "WO",
+        "app_num": "US.2022012275.W",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-11T02:55:33+00:00"
+}
