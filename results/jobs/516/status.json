@@ -1,0 +1,232 @@
+{
+  "state": "done",
+  "issue": 516,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-13T07:34:41+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN118338853A（6 篇/局）",
+    "    META JP 特許査定  仅登记元数据（不下载 PDF）",
+    "    OK  JP 手続補正書（自発・内容）  132 KB",
+    "    OK  JP 請求の範囲  117 KB",
+    "    META EP Decision to grant a European patent  仅登记元数据（不下载 PDF）",
+    "    OK  EP European search opinion  164 KB",
+    "    OK  EP Amended claims filed after receipt of (European) search report  154 KB",
+    "    OK  EP Claims  169 KB",
+    "    OK  EP Supplementary European search report  48 KB",
+    "    OK  EP Amended claims with annotations  166 KB",
+    "    OK  US Final Rejection  761 KB",
+    "    OK  US Amendment/Request for Reconsideration-After Non-Final Rejection  17 KB",
+    "    OK  US Claims  234 KB",
+    "    META US Search information including classification, databases and other search related notes  仅登记元数据（不下载 PDF）",
+    "    OK  US Non-Final Rejection  735 KB",
+    "    OK  US Applicant Arguments/Remarks Made in an Amendment  256 KB"
+  ],
+  "query": "CN118338853A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN118338853A",
+    "family_counts": {
+      "JP": 1,
+      "US": 1,
+      "EP": 1,
+      "CN": 1,
+      "WO": 1
+    },
+    "generated_at": "2026-12-13T07:34:45+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "JP",
+        "app_num": "JP.2024511608.A",
+        "status": "ok",
+        "doc_total": 22,
+        "picked": [
+          {
+            "name": "特許査定",
+            "family": "final_grant",
+            "date": "2026-10-06",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "手続補正書（自発・内容）",
+            "family": "applicant",
+            "date": "2024-04-22",
+            "status": "ok",
+            "bytes": 135255,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/516/CN118338853A/JP/2024-04-22_JP_Written_Amendment_%28voluntary-content%29_400886205_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "請求の範囲",
+            "family": "claims",
+            "date": "2024-04-22",
+            "status": "ok",
+            "bytes": 119883,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/516/CN118338853A/JP/2024-04-22_JP_Claims_439909579_JP.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "US",
+        "app_num": "US.202418891572.A",
+        "status": "ok",
+        "doc_total": 53,
+        "picked": [
+          {
+            "name": "Final Rejection",
+            "family": "rejection",
+            "date": "2026-09-23",
+            "status": "ok",
+            "bytes": 779237,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/516/CN118338853A/US/2026-09-23_US_Final_Rejection_1ORITX57X214.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendment/Request for Reconsideration-After Non-Final Rejection",
+            "family": "applicant",
+            "date": "2026-08-17",
+            "status": "ok",
+            "bytes": 17193,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/516/CN118338853A/US/2026-08-17_US_Amendment_Request_for_Reconsideration-After_Non-Final_Reject_9AKYPX147X80.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2026-08-17",
+            "status": "ok",
+            "bytes": 239841,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/516/CN118338853A/US/2026-08-17_US_Claims_9AKYQX147X80.pdf",
+            "error": null
+          },
+          {
+            "name": "Search information including classification, databases and other search related notes",
+            "family": "citation",
+            "date": "2026-09-23",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Non-Final Rejection",
+            "family": "rejection",
+            "date": "2026-06-01",
+            "status": "ok",
+            "bytes": 752740,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/516/CN118338853A/US/2026-06-01_US_Non-Final_Rejection_VQX4DX57X147.pdf",
+            "error": null
+          },
+          {
+            "name": "Applicant Arguments/Remarks Made in an Amendment",
+            "family": "applicant",
+            "date": "2026-08-17",
+            "status": "ok",
+            "bytes": 262493,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/516/CN118338853A/US/2026-08-17_US_Applicant_Arguments_Remarks_Made_in_an_Amendment_9AKYSX147X80.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，本代（2023-03-08）未取到文书，已改用更新一代（2024-09-20）"
+      },
+      {
+        "country": "EP",
+        "app_num": "EP.23779336.A",
+        "status": "ok",
+        "doc_total": 40,
+        "picked": [
+          {
+            "name": "Decision to grant a European patent",
+            "family": "final_grant",
+            "date": "2026-09-10",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "European search opinion",
+            "family": "rejection",
+            "date": "2025-06-11",
+            "status": "ok",
+            "bytes": 167449,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/516/CN118338853A/EP/2025-06-11_EP_European_search_opinion_LF6O0CSMYMVZ.pdf",
+            "error": null
+          },
+          {
+            "name": "Amended claims filed after receipt of (European) search report",
+            "family": "applicant",
+            "date": "2025-12-08",
+            "status": "ok",
+            "bytes": 157999,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/516/CN118338853A/EP/2025-12-08_EP_Amended_claims_filed_after_receipt_of_%28European%29_search_repo_WVFD31UD5MLT.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2024-10-04",
+            "status": "ok",
+            "bytes": 173300,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/516/CN118338853A/EP/2024-10-04_EP_Claims_P9Y8H7ACWYXO.pdf",
+            "error": null
+          },
+          {
+            "name": "Supplementary European search report",
+            "family": "citation",
+            "date": "2025-06-11",
+            "status": "ok",
+            "bytes": 49379,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/516/CN118338853A/EP/2025-06-11_EP_Supplementary_European_search_report_LFK9E1A337SB.pdf",
+            "error": null
+          },
+          {
+            "name": "Amended claims with annotations",
+            "family": "applicant",
+            "date": "2025-12-08",
+            "status": "ok",
+            "bytes": 169731,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/516/CN118338853A/EP/2025-12-08_EP_Amended_claims_with_annotations_WVGQMCNAKPRV.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202380014836.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "WO",
+        "app_num": "JP.2023008702.W",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-13T07:36:04+00:00"
+}
