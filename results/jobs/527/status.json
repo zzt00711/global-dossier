@@ -1,0 +1,243 @@
+{
+  "state": "done",
+  "issue": 527,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-14T08:00:53+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN117434301A（6 篇/局）",
+    "    OK  JP 手続補正書（自発・内容）  139 KB",
+    "    OK  JP 請求の範囲  112 KB",
+    "    OK  EP European search opinion  147 KB",
+    "    OK  EP Amended description filed after receipt of (European) search report  1152 KB",
+    "    OK  EP Claims  155 KB",
+    "    OK  EP Supplementary European search report  62 KB",
+    "    OK  EP Amended claims filed after receipt of (European) search report  159 KB",
+    "    OK  EP Information on Search Strategy  27 KB",
+    "    OK  US Non-Final Rejection  1989 KB",
+    "    OK  US Claims  308 KB",
+    "    META US Search information including classification, databases and other search related notes  仅登记元数据（不下载 PDF）",
+    "    OK  US Examiner's search strategy and results  1597 KB",
+    "    OK  US List of references cited by examiner  27 KB",
+    "    OK  US List of References cited by applicant and considered by examiner  74 KB",
+    "    OK  KR Amendment including Specification etc.  49 KB"
+  ],
+  "query": "CN117434301A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN117434301A",
+    "family_counts": {
+      "JP": 1,
+      "US": 1,
+      "EP": 1,
+      "CN": 1,
+      "KR": 1,
+      "WO": 1
+    },
+    "generated_at": "2026-12-14T08:00:58+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "JP",
+        "app_num": "JP.2026524723.A",
+        "status": "ok",
+        "doc_total": 23,
+        "picked": [
+          {
+            "name": "手続補正書（自発・内容）",
+            "family": "applicant",
+            "date": "2026-04-24",
+            "status": "ok",
+            "bytes": 142539,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/527/CN117434301A/JP/2026-04-24_JP_Written_Amendment_%28voluntary-content%29_600903758_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "請求の範囲",
+            "family": "claims",
+            "date": "2026-04-24",
+            "status": "ok",
+            "bytes": 115002,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/527/CN117434301A/JP/2026-04-24_JP_Claims_600903757_JP.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，本代（2023-10-25）未取到文书，已改用更新一代（2024-10-24）"
+      },
+      {
+        "country": "US",
+        "app_num": "US.202619653824.A",
+        "status": "ok",
+        "doc_total": 34,
+        "picked": [
+          {
+            "name": "Non-Final Rejection",
+            "family": "rejection",
+            "date": "2026-11-30",
+            "status": "ok",
+            "bytes": 2036520,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/527/CN117434301A/US/2026-11-30_US_Non-Final_Rejection_2W9YXX127X77.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2026-04-21",
+            "status": "ok",
+            "bytes": 315523,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/527/CN117434301A/US/2026-04-21_US_Claims_1OJCY101X234.pdf",
+            "error": null
+          },
+          {
+            "name": "Search information including classification, databases and other search related notes",
+            "family": "citation",
+            "date": "2026-11-30",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Examiner's search strategy and results",
+            "family": "citation",
+            "date": "2026-11-30",
+            "status": "ok",
+            "bytes": 1635045,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/527/CN117434301A/US/2026-11-30_US_Examiner%27s_search_strategy_and_results_2W9Z3X127X77.pdf",
+            "error": null
+          },
+          {
+            "name": "List of references cited by examiner",
+            "family": "citation",
+            "date": "2026-11-30",
+            "status": "ok",
+            "bytes": 27439,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/527/CN117434301A/US/2026-11-30_US_List_of_references_cited_by_examiner_2W9Z0X127X77.pdf",
+            "error": null
+          },
+          {
+            "name": "List of References cited by applicant and considered by examiner",
+            "family": "citation",
+            "date": "2026-11-30",
+            "status": "ok",
+            "bytes": 75879,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/527/CN117434301A/US/2026-11-30_US_List_of_References_cited_by_applicant_and_considered_by_exam_2W9Z2X127X77.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，本代（2023-10-25）未取到文书，已改用更新一代（2026-04-21）"
+      },
+      {
+        "country": "EP",
+        "app_num": "EP.24881711.A",
+        "status": "ok",
+        "doc_total": 25,
+        "picked": [
+          {
+            "name": "European search opinion",
+            "family": "rejection",
+            "date": "2026-12-11",
+            "status": "ok",
+            "bytes": 150198,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/527/CN117434301A/EP/2026-12-11_EP_European_search_opinion_PJV4R8RDGM5C.pdf",
+            "error": null
+          },
+          {
+            "name": "Amended description filed after receipt of (European) search report",
+            "family": "applicant",
+            "date": "2026-05-04",
+            "status": "ok",
+            "bytes": 1180071,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/527/CN117434301A/EP/2026-05-04_EP_Amended_description_filed_after_receipt_of_%28European%29_search_X514J1HL9AAT.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2026-05-04",
+            "status": "ok",
+            "bytes": 158432,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/527/CN117434301A/EP/2026-05-04_EP_Claims_X57U0K0XOUEX.pdf",
+            "error": null
+          },
+          {
+            "name": "Supplementary European search report",
+            "family": "citation",
+            "date": "2026-12-11",
+            "status": "ok",
+            "bytes": 63824,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/527/CN117434301A/EP/2026-12-11_EP_Supplementary_European_search_report_PK7BK1UJ8TLC.pdf",
+            "error": null
+          },
+          {
+            "name": "Amended claims filed after receipt of (European) search report",
+            "family": "applicant",
+            "date": "2026-05-04",
+            "status": "ok",
+            "bytes": 162977,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/527/CN117434301A/EP/2026-05-04_EP_Amended_claims_filed_after_receipt_of_%28European%29_search_repo_X56631VYVYKZ.pdf",
+            "error": null
+          },
+          {
+            "name": "Information on Search Strategy",
+            "family": "citation",
+            "date": "2026-12-11",
+            "status": "ok",
+            "bytes": 27500,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/527/CN117434301A/EP/2026-12-11_EP_Information_on_Search_Strategy_PK7T71LFIT87.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，本代（2023-10-25）未取到文书，已改用更新一代（2024-10-24）"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202311400527.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "KR",
+        "app_num": "KR.20267012869.A",
+        "status": "ok",
+        "doc_total": 2,
+        "picked": [
+          {
+            "name": "Amendment including Specification etc.",
+            "family": "applicant",
+            "date": "2026-04-24",
+            "status": "ok",
+            "bytes": 50185,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/527/CN117434301A/KR/2026-04-24_KR_Amendment_including_Specification_etc_050237683_KR.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，本代（2023-10-25）未取到文书，已改用更新一代（2024-10-24）"
+      },
+      {
+        "country": "WO",
+        "app_num": "CN.2024127188.W",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-14T08:02:34+00:00"
+}
