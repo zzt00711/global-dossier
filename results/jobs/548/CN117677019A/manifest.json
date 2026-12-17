@@ -1,0 +1,278 @@
+{
+  "query": "CN117677019A",
+  "input": {
+    "CNTRY_CD_PART": "CN",
+    "NUM_PART": "117677019",
+    "KIND_CD_PART": "A"
+  },
+  "generated_at": "2026-12-17T09:20:45+00:00",
+  "offices": [
+    "JP",
+    "US"
+  ],
+  "max_docs_per_office": 6,
+  "download": true,
+  "family_counts": {
+    "JP": 1,
+    "CN": 1,
+    "DE": 1
+  },
+  "members": [
+    {
+      "country": "JP",
+      "app_num": "JP.2022142288.A",
+      "app_date": "2022-09-07",
+      "family_id": "89905462",
+      "pub_nums": [
+        "JP.2024037424.A"
+      ],
+      "status": "ok",
+      "doc_total": 16,
+      "picked": [
+        {
+          "doc_id": "Notice_of_Reasons_for_Refusal_06126095980_JP",
+          "name": "拒絶理由通知書",
+          "name_en": "Notice of Reasons for Refusal",
+          "date": "2026-03-10",
+          "family": "rejection",
+          "tender_date": "2026-03-10",
+          "file": "JP/2026-03-10_JP_Notice_of_Reasons_for_Refusal_126095980_JP.pdf",
+          "bytes": 204082,
+          "status": "ok"
+        },
+        {
+          "doc_id": "Written_Request_for_Trial_and_Appeal_52602116710_JP",
+          "name": "審判請求書",
+          "name_en": "Written Request for Trial and Appeal",
+          "date": "2026-09-23",
+          "family": "applicant",
+          "tender_date": "2026-09-23",
+          "file": "JP/2026-09-23_JP_Written_Request_for_Trial_and_Appeal_602116710_JP.pdf",
+          "bytes": 198947,
+          "status": "ok"
+        },
+        {
+          "doc_id": "Claims_52202029438_JP",
+          "name": "請求の範囲",
+          "name_en": "Claims",
+          "date": "2022-09-07",
+          "family": "claims",
+          "tender_date": "2022-09-07",
+          "file": "JP/2022-09-07_JP_Claims_202029438_JP.pdf",
+          "bytes": 99642,
+          "status": "ok"
+        },
+        {
+          "doc_id": "Search_Report_by_Registered_Search_Organization_96826028783_JP",
+          "name": "検索報告書",
+          "name_en": "Search Report by Registered Search Organization",
+          "date": "2026-03-06",
+          "family": "citation",
+          "tender_date": "2026-03-06",
+          "file": "JP/2026-03-06_JP_Search_Report_by_Registered_Search_Organization_826028783_JP.pdf",
+          "bytes": 181218,
+          "status": "ok"
+        },
+        {
+          "doc_id": "Decision_of_Refusal_06126276294_JP",
+          "name": "拒絶査定",
+          "name_en": "Decision of Refusal",
+          "date": "2026-06-30",
+          "family": "rejection",
+          "tender_date": "2026-06-30",
+          "file": "JP/2026-06-30_JP_Decision_of_Refusal_126276294_JP.pdf",
+          "bytes": 153583,
+          "status": "ok"
+        },
+        {
+          "doc_id": "Written_Amendment_%2528voluntary-content%2529_52602116711_JP",
+          "name": "手続補正書（自発・内容）",
+          "name_en": "Written Amendment (voluntary-content)",
+          "date": "2026-09-23",
+          "family": "applicant",
+          "tender_date": "2026-09-23",
+          "file": "JP/2026-09-23_JP_Written_Amendment_(voluntary-content)_602116711_JP.pdf",
+          "bytes": 236802,
+          "status": "ok"
+        }
+      ],
+      "title": "PLASMA GENERATING APPARATUS AND PLASMA GENERATING METHOD",
+      "documents": [
+        {
+          "doc_id": "Abstract_52202029438_JP",
+          "name": "要約書",
+          "date": "2022-09-07",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Claims_52202029438_JP",
+          "name": "請求の範囲",
+          "date": "2022-09-07",
+          "family": "claims",
+          "group": "1,4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Drawings_52202029438_JP",
+          "name": "図面",
+          "date": "2022-09-07",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Request_for_a_Patent_52202029438_JP",
+          "name": "特許願",
+          "date": "2022-09-07",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Description_52202029438_JP",
+          "name": "明細書",
+          "date": "2022-09-07",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Request_for_Examination_52501009373_JP",
+          "name": "出願審査請求書",
+          "date": "2025-05-09",
+          "family": "other",
+          "group": "4",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "Search_Report_by_Registered_Search_Organization_96826028783_JP",
+          "name": "検索報告書",
+          "date": "2026-03-06",
+          "family": "citation",
+          "group": "5",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Notice_of_Reasons_for_Refusal_06126095980_JP",
+          "name": "拒絶理由通知書",
+          "date": "2026-03-10",
+          "family": "rejection",
+          "group": "2,21,101,102",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Written_Amendment_%2528voluntary-content%2529_52600862377_JP",
+          "name": "手続補正書（自発・内容）",
+          "date": "2026-04-20",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Written_Opinion_52600862376_JP",
+          "name": "意見書",
+          "date": "2026-04-20",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Decision_of_Refusal_06126276294_JP",
+          "name": "拒絶査定",
+          "date": "2026-06-30",
+          "family": "rejection",
+          "group": "2,23,101",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Written_Request_for_Trial_and_Appeal_52602116710_JP",
+          "name": "審判請求書",
+          "date": "2026-09-23",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Written_Amendment_%2528voluntary-content%2529_52602116711_JP",
+          "name": "手続補正書（自発・内容）",
+          "date": "2026-09-23",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "Notice_of_Transfer_of_a_Case_for_Reconsideration_by_Examiners_before_Appeal_Proceedings_07126070489_JP",
+          "name": "審査前置移管通知",
+          "date": "2026-10-06",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Reconsideration_Report_by_Examiner_before_Appeal_96826118690_JP",
+          "name": "前置報告書",
+          "date": "2026-10-08",
+          "family": "other",
+          "group": "5,101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Notice_of_Termination_of_Reconsideration_by_Examiners_before_Appeal_Proceedings_07126074291_JP",
+          "name": "審査前置解除通知",
+          "date": "2026-10-14",
+          "family": "other",
+          "group": "2",
+          "excluded": false,
+          "picked": false
+        }
+      ],
+      "note": "该局同族成员 1 个，本代（2023-08-31）未取到文书，已降级使用上一代（2022-09-07）"
+    },
+    {
+      "country": "CN",
+      "app_num": "CN.202311114185.A",
+      "app_date": "2023-08-31",
+      "family_id": "89905462",
+      "pub_nums": [
+        "CN.117677019.A"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    },
+    {
+      "country": "DE",
+      "app_num": "DE.102023124009.A",
+      "app_date": "2023-09-06",
+      "family_id": "89905462",
+      "pub_nums": [
+        "DE.102023124009.A1"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    }
+  ],
+  "anchor": {
+    "app_num": "CN.202311114185.A",
+    "app_date": "2023-08-31",
+    "family_id": "89905462"
+  }
+}
