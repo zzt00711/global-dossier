@@ -5,14 +5,14 @@
     "NUM_PART": "117643419",
     "KIND_CD_PART": "A"
   },
-  "generated_at": "2026-12-19T07:13:40+00:00",
+  "generated_at": "2026-12-19T08:15:17+00:00",
   "offices": [
     "JP",
     "EP",
     "US",
     "KR"
   ],
-  "max_docs_per_office": 6,
+  "max_docs_per_office": 8,
   "download": true,
   "family_counts": {
     "JP": 1,
@@ -96,6 +96,28 @@
           "file": "JP/2026-06-24_JP_Written_Amendment_(voluntary-content)_601377602_JP.pdf",
           "bytes": 150585,
           "status": "ok"
+        },
+        {
+          "doc_id": "Written_Statement_%2528applicant%252Fdemandant%2529_52501909884_JP",
+          "name": "上申書（出願人・請求人）",
+          "name_en": "Written Statement (applicant/demandant)",
+          "date": "2025-09-02",
+          "family": "applicant",
+          "tender_date": "2025-09-02",
+          "file": "JP/2025-09-02_JP_Written_Statement_(applicant_demandant)_501909884_JP.pdf",
+          "bytes": 105692,
+          "status": "ok"
+        },
+        {
+          "doc_id": "Written_Amendment_%2528voluntary-content%2529_52501909883_JP",
+          "name": "手続補正書（自発・内容）",
+          "name_en": "Written Amendment (voluntary-content)",
+          "date": "2025-09-02",
+          "family": "applicant",
+          "tender_date": "2025-09-02",
+          "file": "JP/2025-09-02_JP_Written_Amendment_(voluntary-content)_501909883_JP.pdf",
+          "bytes": 144788,
+          "status": "ok"
         }
       ],
       "title": "Clip, skin material attachment tool, and clip coupling body",
@@ -152,7 +174,7 @@
           "family": "applicant",
           "group": "4",
           "excluded": false,
-          "picked": false
+          "picked": true
         },
         {
           "doc_id": "Written_Amendment_%2528voluntary-content%2529_52501909883_JP",
@@ -161,7 +183,7 @@
           "family": "applicant",
           "group": "4",
           "excluded": false,
-          "picked": false
+          "picked": true
         },
         {
           "doc_id": "Request_for_Examination_52501909885_JP",
@@ -292,6 +314,26 @@
           "file": "US/2025-07-17_US_Applicant_Arguments_Remarks_Made_in_an_Amendment_U2F2M118X148.pdf",
           "bytes": 48248,
           "status": "ok"
+        },
+        {
+          "doc_id": "MDRGB8YP186X137",
+          "name": "Examiner's search strategy and results",
+          "name_en": "",
+          "date": "2025-08-01",
+          "family": "citation",
+          "tender_date": "2025-08-01",
+          "file": "US/2025-08-01_US_Examiner's_search_strategy_and_results_GB8YP186X137.pdf",
+          "bytes": 168138,
+          "status": "ok"
+        },
+        {
+          "doc_id": "MG8BQFWI4X40X94",
+          "name": "Issue Notification",
+          "name_en": "",
+          "date": "2025-10-01",
+          "family": "final_grant",
+          "status": "meta_only",
+          "tender_date": "2025-10-01"
         }
       ],
       "title": "Clip, Cover-Member Attachment Tool, and Clip Assembly",
@@ -627,7 +669,7 @@
           "family": "citation",
           "group": "5",
           "excluded": false,
-          "picked": false
+          "picked": true
         },
         {
           "doc_id": "MFN5F3TQ5X176X0",
@@ -672,7 +714,7 @@
           "family": "final_grant",
           "group": "unknown",
           "excluded": false,
-          "picked": false
+          "picked": true
         },
         {
           "doc_id": "MGQ377A9100X166",
