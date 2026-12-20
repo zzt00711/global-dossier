@@ -1,0 +1,192 @@
+{
+  "state": "done",
+  "issue": 568,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-20T09:06:55+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN117501197A（6 篇/局）",
+    "    META EP Decision to grant a European patent  仅登记元数据（不下载 PDF）",
+    "    OK  EP Communication from the Examining Division  41 KB",
+    "    OK  EP Amended claims with annotations  645 KB",
+    "    OPD 暂未返回数据，3s 后重试（1/3）",
+    "    OK  EP Claims  207 KB",
+    "    OK  EP Supplementary European search report  46 KB",
+    "    OK  EP Letter relating to the revocation of the automatic debiting procedure  11 KB",
+    "    META US Notice of Allowance and Fees Due (PTOL-85)  仅登记元数据（不下载 PDF）",
+    "    OK  US Non-Final Rejection  890 KB",
+    "    OK  US Amendment/Request for Reconsideration-After Non-Final Rejection  19 KB",
+    "    OK  US Claims  244 KB",
+    "    META US Search information including classification, databases and other search related notes  仅登记元数据（不下载 PDF）",
+    "    OK  US Applicant Arguments/Remarks Made in an Amendment  423 KB"
+  ],
+  "query": "CN117501197A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN117501197A",
+    "family_counts": {
+      "US": 1,
+      "EP": 1,
+      "CN": 1,
+      "WO": 1
+    },
+    "generated_at": "2026-12-20T09:06:57+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "US",
+        "app_num": "US.202118565186.A",
+        "status": "ok",
+        "doc_total": 74,
+        "picked": [
+          {
+            "name": "Notice of Allowance and Fees Due (PTOL-85)",
+            "family": "final_grant",
+            "date": "2026-02-26",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Non-Final Rejection",
+            "family": "rejection",
+            "date": "2025-08-27",
+            "status": "ok",
+            "bytes": 911113,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/568/CN117501197A/US/2025-08-27_US_Non-Final_Rejection_I7GR1120X170.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendment/Request for Reconsideration-After Non-Final Rejection",
+            "family": "applicant",
+            "date": "2025-11-26",
+            "status": "ok",
+            "bytes": 19668,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/568/CN117501197A/US/2025-11-26_US_Amendment_Request_for_Reconsideration-After_Non-Final_Reject_80JQRX69X101.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2025-11-26",
+            "status": "ok",
+            "bytes": 249947,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/568/CN117501197A/US/2025-11-26_US_Claims_80JQUX69X101.pdf",
+            "error": null
+          },
+          {
+            "name": "Search information including classification, databases and other search related notes",
+            "family": "citation",
+            "date": "2026-02-26",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Applicant Arguments/Remarks Made in an Amendment",
+            "family": "applicant",
+            "date": "2025-11-26",
+            "status": "ok",
+            "bytes": 432727,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/568/CN117501197A/US/2025-11-26_US_Applicant_Arguments_Remarks_Made_in_an_Amendment_80JQWX69X101.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "EP",
+        "app_num": "EP.21944361.A",
+        "status": "ok",
+        "doc_total": 52,
+        "picked": [
+          {
+            "name": "Decision to grant a European patent",
+            "family": "final_grant",
+            "date": "2025-12-11",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Communication from the Examining Division",
+            "family": "rejection",
+            "date": "2025-05-06",
+            "status": "ok",
+            "bytes": 41991,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/568/CN117501197A/EP/2025-05-06_EP_Communication_from_the_Examining_Division_D88JVUD1WA8D.pdf",
+            "error": null
+          },
+          {
+            "name": "Amended claims with annotations",
+            "family": "applicant",
+            "date": "2025-07-10",
+            "status": "ok",
+            "bytes": 660365,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/568/CN117501197A/EP/2025-07-10_EP_Amended_claims_with_annotations_6IM7K1K6WF1M.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2025-07-10",
+            "status": "ok",
+            "bytes": 212326,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/568/CN117501197A/EP/2025-07-10_EP_Claims_6ILTE12TWA5C.pdf",
+            "error": null
+          },
+          {
+            "name": "Supplementary European search report",
+            "family": "citation",
+            "date": "2024-12-11",
+            "status": "ok",
+            "bytes": 46640,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/568/CN117501197A/EP/2024-12-11_EP_Supplementary_European_search_report_2POXJTH6OGBQ.pdf",
+            "error": null
+          },
+          {
+            "name": "Letter relating to the revocation of the automatic debiting procedure",
+            "family": "rejection",
+            "date": "2025-01-03",
+            "status": "ok",
+            "bytes": 10776,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/568/CN117501197A/EP/2025-01-03_EP_Letter_relating_to_the_revocation_of_the_automatic_debiting__2UQZ41DVPG5Z.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202180098897.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "WO",
+        "app_num": "US.2021035155.W",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-20T09:08:02+00:00"
+}
