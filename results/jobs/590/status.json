@@ -1,0 +1,130 @@
+{
+  "state": "done",
+  "issue": 590,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-21T12:39:34+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN117982162A（8 篇/局）",
+    "    META US Notice of Allowance and Fees Due (PTOL-85)  仅登记元数据（不下载 PDF）",
+    "    OK  US Non-Final Rejection  536 KB",
+    "    OK  US Amendment/Request for Reconsideration-After Non-Final Rejection  20 KB",
+    "    OK  US Claims  344 KB",
+    "    META US Search information including classification, databases and other search related notes  仅登记元数据（不下载 PDF）",
+    "    OK  US Applicant Arguments/Remarks Made in an Amendment  341 KB",
+    "    OK  US Examiner's search strategy and results  124 KB",
+    "    META US Issue Notification  仅登记元数据（不下载 PDF）"
+  ],
+  "query": "CN117982162A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 8,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN117982162A",
+    "family_counts": {
+      "US": 1,
+      "CN": 1
+    },
+    "generated_at": "2026-12-21T12:39:36+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "US",
+        "app_num": "US.202318381562.A",
+        "status": "ok",
+        "doc_total": 33,
+        "picked": [
+          {
+            "name": "Notice of Allowance and Fees Due (PTOL-85)",
+            "family": "final_grant",
+            "date": "2025-07-10",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Non-Final Rejection",
+            "family": "rejection",
+            "date": "2025-02-12",
+            "status": "ok",
+            "bytes": 548740,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/590/CN117982162A/US/2025-02-12_US_Non-Final_Rejection_OXY8XWFYBX93.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendment/Request for Reconsideration-After Non-Final Rejection",
+            "family": "applicant",
+            "date": "2025-06-11",
+            "status": "ok",
+            "bytes": 20810,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/590/CN117982162A/US/2025-06-11_US_Amendment_Request_for_Reconsideration-After_Non-Final_Reject_HAR5JWFYBX94.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2025-06-11",
+            "status": "ok",
+            "bytes": 352707,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/590/CN117982162A/US/2025-06-11_US_Claims_HAR5OWFYBX94.pdf",
+            "error": null
+          },
+          {
+            "name": "Search information including classification, databases and other search related notes",
+            "family": "citation",
+            "date": "2025-07-10",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Applicant Arguments/Remarks Made in an Amendment",
+            "family": "applicant",
+            "date": "2025-06-11",
+            "status": "ok",
+            "bytes": 349604,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/590/CN117982162A/US/2025-06-11_US_Applicant_Arguments_Remarks_Made_in_an_Amendment_HAR5TWFYBX94.pdf",
+            "error": null
+          },
+          {
+            "name": "Examiner's search strategy and results",
+            "family": "citation",
+            "date": "2025-07-10",
+            "status": "ok",
+            "bytes": 126865,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/590/CN117982162A/US/2025-07-10_US_Examiner%27s_search_strategy_and_results_85794154X255.pdf",
+            "error": null
+          },
+          {
+            "name": "Issue Notification",
+            "family": "final_grant",
+            "date": "2025-10-22",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，本代（2022-10-31）未取到文书，已改用更新一代（2023-10-18）"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202211352083.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-21T12:40:06+00:00"
+}
