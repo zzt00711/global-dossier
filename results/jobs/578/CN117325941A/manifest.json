@@ -1,0 +1,545 @@
+{
+  "query": "CN117325941A",
+  "input": {
+    "CNTRY_CD_PART": "CN",
+    "NUM_PART": "117325941",
+    "KIND_CD_PART": "A"
+  },
+  "generated_at": "2026-12-21T03:21:06+00:00",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs_per_office": 6,
+  "download": true,
+  "family_counts": {
+    "US": 1,
+    "CN": 1,
+    "KR": 1,
+    "DE": 1
+  },
+  "members": [
+    {
+      "country": "US",
+      "app_num": "US.202217972334.A",
+      "app_date": "2022-10-24",
+      "family_id": "89167523",
+      "pub_nums": [
+        "US.20240002003.A1"
+      ],
+      "status": "ok",
+      "doc_total": 42,
+      "picked": [
+        {
+          "doc_id": "M8ZU4F26WFYBX92",
+          "name": "Notice of Allowance and Fees Due (PTOL-85)",
+          "name_en": "",
+          "date": "2025-04-04",
+          "family": "final_grant",
+          "status": "meta_only",
+          "tender_date": "2025-04-04"
+        },
+        {
+          "doc_id": "M4LIV2EYWFYGX56",
+          "name": "Non-Final Rejection",
+          "name_en": "",
+          "date": "2024-12-16",
+          "family": "rejection",
+          "tender_date": "2024-12-16",
+          "file": "US/2024-12-16_US_Non-Final_Rejection_IV2EYWFYGX56.pdf",
+          "bytes": 422631,
+          "status": "ok"
+        },
+        {
+          "doc_id": "M8FXBDD6X140X82",
+          "name": "Amendment/Request for Reconsideration-After Non-Final Rejection",
+          "name_en": "",
+          "date": "2025-03-17",
+          "family": "applicant",
+          "tender_date": "2025-03-17",
+          "file": "US/2025-03-17_US_Amendment_Request_for_Reconsideration-After_Non-Final_Reject_XBDD6X140X82.pdf",
+          "bytes": 25438,
+          "status": "ok"
+        },
+        {
+          "doc_id": "M8FXBDDLX140X82",
+          "name": "Claims",
+          "name_en": "",
+          "date": "2025-03-17",
+          "family": "claims",
+          "tender_date": "2025-03-17",
+          "file": "US/2025-03-17_US_Claims_XBDDLX140X82.pdf",
+          "bytes": 98750,
+          "status": "ok"
+        },
+        {
+          "doc_id": "M8ZU4F28WFYBX92",
+          "name": "Search information including classification, databases and other search related notes",
+          "name_en": "",
+          "date": "2025-04-04",
+          "family": "citation",
+          "status": "meta_only",
+          "tender_date": "2025-04-04"
+        },
+        {
+          "doc_id": "M8FXBDE1X140X82",
+          "name": "Applicant Arguments/Remarks Made in an Amendment",
+          "name_en": "",
+          "date": "2025-03-17",
+          "family": "applicant",
+          "tender_date": "2025-03-17",
+          "file": "US/2025-03-17_US_Applicant_Arguments_Remarks_Made_in_an_Amendment_XBDE1X140X82.pdf",
+          "bytes": 67842,
+          "status": "ok"
+        }
+      ],
+      "title": "VEHICLE BODY",
+      "documents": [
+        {
+          "doc_id": "L9NBP5VKXBLUEX1",
+          "name": "Transmittal of New Application",
+          "date": "2022-10-24",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "L9NBP5VMXBLUEX1",
+          "name": "Fee Worksheet (SB06)",
+          "date": "2022-10-24",
+          "family": "other",
+          "group": "5",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "L9NBP68TXBLUEX4",
+          "name": "Power of Attorney",
+          "date": "2022-10-24",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "L9NBP68UXBLUEX4",
+          "name": "Assignee showing of ownership per 37 CFR 3.73",
+          "date": "2022-10-24",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "L9NBP735XBLUEX4",
+          "name": "Information Disclosure Statement (IDS) Form (SB08)",
+          "date": "2022-10-24",
+          "family": "other",
+          "group": "3",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "L9NBP736XBLUEX4",
+          "name": "Transmittal Letter",
+          "date": "2022-10-24",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "L9NBP737XBLUEX4",
+          "name": "Specification",
+          "date": "2022-10-24",
+          "family": "other",
+          "group": "1",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "L9NBP738XBLUEX4",
+          "name": "Claims",
+          "date": "2022-10-24",
+          "family": "claims",
+          "group": "1",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "L9NBP739XBLUEX4",
+          "name": "Abstract",
+          "date": "2022-10-24",
+          "family": "other",
+          "group": "1",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "L9NBP73BXBLUEX4",
+          "name": "Drawings-only black and white line drawings",
+          "date": "2022-10-24",
+          "family": "other",
+          "group": "1",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "L9NBP73CXBLUEX4",
+          "name": "Foreign Reference",
+          "date": "2022-10-24",
+          "family": "other",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "L9NBP73DXBLUEX4",
+          "name": "Foreign Reference",
+          "date": "2022-10-24",
+          "family": "other",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "L9NBP73EXBLUEX4",
+          "name": "Foreign Reference",
+          "date": "2022-10-24",
+          "family": "other",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "L9NBP73FXBLUEX4",
+          "name": "Foreign Reference",
+          "date": "2022-10-24",
+          "family": "other",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "L9NBP73GXBLUEX4",
+          "name": "Foreign Reference",
+          "date": "2022-10-24",
+          "family": "other",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "L9NBP73HXBLUEX4",
+          "name": "Fee Worksheet (SB06)",
+          "date": "2022-10-24",
+          "family": "other",
+          "group": "5",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "L9NBP73IXBLUEX4",
+          "name": "Electronic Filing System Acknowledgment Receipt",
+          "date": "2022-10-24",
+          "family": "other",
+          "group": "2",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "L9SEAYAMMBLUEM0",
+          "name": "Transmittal of New Application",
+          "date": "2022-10-24",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "L9ZRVS8BXBLUEX1",
+          "name": "Filing Receipt",
+          "date": "2022-11-03",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "L9ZRVS8CXBLUEX1",
+          "name": "Fee Worksheet (SB06)",
+          "date": "2022-11-03",
+          "family": "other",
+          "group": "5",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LA147T2DXBLUEX4",
+          "name": "Notice of New or Revised Publication Date",
+          "date": "2022-11-04",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "LBM3E8Q2XBLUEX3",
+          "name": "Priority Documents electronically retrieved requiring USPTO confirmation",
+          "date": "2022-12-13",
+          "family": "other",
+          "group": "unknown",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "LQYJVFIJGREENX9",
+          "name": "Notice of Publication",
+          "date": "2024-01-04",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "M4LIV2EYWFYGX56",
+          "name": "Non-Final Rejection",
+          "date": "2024-12-16",
+          "family": "rejection",
+          "group": "21,22",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "M4LIV2EZWFYGX56",
+          "name": "List of references cited by examiner",
+          "date": "2024-12-16",
+          "family": "citation",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "M4LIV2F1WFYGX56",
+          "name": "Search information including classification, databases and other search related notes",
+          "date": "2024-12-16",
+          "family": "citation",
+          "group": "102",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "M4LIV2F2WFYGX56",
+          "name": "List of References cited by applicant and considered by examiner",
+          "date": "2024-12-16",
+          "family": "citation",
+          "group": "101",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "M4LIV2F3WFYGX56",
+          "name": "Examiner's search strategy and results",
+          "date": "2024-12-16",
+          "family": "citation",
+          "group": "5",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "M8D982A0WFYGX61",
+          "name": "Electronic Filing System Acknowledgment Receipt",
+          "date": "2025-03-17",
+          "family": "other",
+          "group": "2",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "M8FXBDD6X140X82",
+          "name": "Amendment/Request for Reconsideration-After Non-Final Rejection",
+          "date": "2025-03-17",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "M8FXBDDLX140X82",
+          "name": "Claims",
+          "date": "2025-03-17",
+          "family": "claims",
+          "group": "1",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "M8FXBDE1X140X82",
+          "name": "Applicant Arguments/Remarks Made in an Amendment",
+          "date": "2025-03-17",
+          "family": "applicant",
+          "group": "4",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "M8ZU4F26WFYBX92",
+          "name": "Notice of Allowance and Fees Due (PTOL-85)",
+          "date": "2025-04-04",
+          "family": "final_grant",
+          "group": "2,23",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "M8ZU4F28WFYBX92",
+          "name": "Search information including classification, databases and other search related notes",
+          "date": "2025-04-04",
+          "family": "citation",
+          "group": "102",
+          "excluded": false,
+          "picked": true
+        },
+        {
+          "doc_id": "M8ZU4F2AWFYBX92",
+          "name": "Issue Information including classification, examiner, name, claim, renumbering, etc.",
+          "date": "2025-04-04",
+          "family": "other",
+          "group": "102",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "M8ZU4F2CWFYBX92",
+          "name": "Examiner's search strategy and results",
+          "date": "2025-04-04",
+          "family": "citation",
+          "group": "5",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "M8ZU4F2FWFYBX92",
+          "name": "Bibliographic Data Sheet",
+          "date": "2025-04-04",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MAR4LN8OWFYGX51",
+          "name": "Issue Fee Payment (PTO-85B)",
+          "date": "2025-05-16",
+          "family": "other",
+          "group": "4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MAR4LN8VWFYGX51",
+          "name": "Electronic Filing System Acknowledgment Receipt",
+          "date": "2025-05-16",
+          "family": "other",
+          "group": "2",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "MAR4LN91WFYGX51",
+          "name": "Electronic Fee Payment",
+          "date": "2025-05-16",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MBIB3FXZWFYBX93",
+          "name": "Issue Notification",
+          "date": "2025-06-04",
+          "family": "final_grant",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "MC00HO3G182X243",
+          "name": "eGrant day-of Notification",
+          "date": "2025-06-17",
+          "family": "other",
+          "group": "unknown",
+          "excluded": false,
+          "picked": false
+        }
+      ],
+      "note": "该局同族成员 1 个，本代（2022-11-14）未取到文书，已降级使用上一代（2022-10-24）"
+    },
+    {
+      "country": "CN",
+      "app_num": "CN.202211424789.A",
+      "app_date": "2022-11-14",
+      "family_id": "89167523",
+      "pub_nums": [
+        "CN.117325941.A"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    },
+    {
+      "country": "KR",
+      "app_num": "KR.20220081371.A",
+      "app_date": "2022-07-01",
+      "family_id": "89167523",
+      "pub_nums": [
+        "KR.20240003597.A"
+      ],
+      "status": "no_doc",
+      "doc_total": 2,
+      "picked": [],
+      "title": "VEHICLE BODY",
+      "documents": [
+        {
+          "doc_id": "Patent_Application_112022069036888_KR",
+          "name": "Patent Application",
+          "date": "2022-07-01",
+          "family": "other",
+          "group": "1",
+          "excluded": true,
+          "picked": false
+        },
+        {
+          "doc_id": "Request_for_Examination_112025064883819_KR",
+          "name": "Request for Examination",
+          "date": "2025-06-11",
+          "family": "other",
+          "group": "4",
+          "excluded": true,
+          "picked": false
+        }
+      ],
+      "error": "该国 2 份文书均为申请文件或程序性表格，无实质审查文书可取"
+    },
+    {
+      "country": "DE",
+      "app_num": "DE.102022212123.A",
+      "app_date": "2022-11-15",
+      "family_id": "89167523",
+      "pub_nums": [
+        "DE.102022212123.A1"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    }
+  ],
+  "anchor": {
+    "app_num": "CN.202211424789.A",
+    "app_date": "2022-11-14",
+    "family_id": "89167523"
+  }
+}
