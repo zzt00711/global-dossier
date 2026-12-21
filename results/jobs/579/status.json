@@ -1,0 +1,677 @@
+{
+  "state": "done",
+  "issue": 579,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-21T03:37:38+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN117337202A（6 篇/局）",
+    "    META JP 特許査定  仅登记元数据（不下载 PDF）",
+    "    OK  JP 拒絶理由通知書  231 KB",
+    "    OK  JP 手続補正書（自発・内容）  191 KB",
+    "    OK  JP 請求の範囲  159 KB",
+    "    OK  JP 検索報告書  214 KB",
+    "    OK  JP 意見書  481 KB",
+    "    META EP Decision to grant a European patent  仅登记元数据（不下载 PDF）",
+    "    OK  EP Communication from the Examining Division  103 KB",
+    "    OK  EP Reply to communication from the Examining Division  460 KB",
+    "    OK  EP Claims  54 KB",
+    "    OK  EP Amended claims with annotations  292 KB",
+    "    OK  EP Filing of the translations of the claims  38 KB",
+    "    OK  US Non-Final Rejection  511 KB",
+    "    OK  US Response to Election / Restriction Filed  19 KB",
+    "    OK  US Claims  118 KB",
+    "    META US Search information including classification, databases and other search related notes  仅登记元数据（不下载 PDF）",
+    "    OK  US Applicant Arguments/Remarks Made in an Amendment  34 KB",
+    "    OK  US Examiner's search strategy and results  173 KB",
+    "    OK  KR Amendment to Bibliographic Information  37 KB"
+  ],
+  "query": "CN117337202A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN117337202A",
+    "family_counts": {
+      "JP": 4,
+      "US": 4,
+      "EP": 4,
+      "CN": 4,
+      "KR": 4,
+      "CA": 4,
+      "AU": 4,
+      "WO": 4,
+      "BR": 3,
+      "IL": 4,
+      "MX": 4,
+      "TW": 3,
+      "ZA": 3
+    },
+    "generated_at": "2026-12-21T03:37:41+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "JP",
+        "app_num": "JP.2023550181.A",
+        "status": "ok",
+        "doc_total": 31,
+        "picked": [
+          {
+            "name": "特許査定",
+            "family": "final_grant",
+            "date": "2026-10-06",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "拒絶理由通知書",
+            "family": "rejection",
+            "date": "2025-12-23",
+            "status": "ok",
+            "bytes": 236372,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/579/CN117337202A/JP/2025-12-23_JP_Notice_of_Reasons_for_Refusal_125567369_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "手続補正書（自発・内容）",
+            "family": "applicant",
+            "date": "2026-06-22",
+            "status": "ok",
+            "bytes": 195340,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/579/CN117337202A/JP/2026-06-22_JP_Written_Amendment_%28voluntary-content%29_601353029_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "請求の範囲",
+            "family": "claims",
+            "date": "2023-10-12",
+            "status": "ok",
+            "bytes": 162888,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/579/CN117337202A/JP/2023-10-12_JP_Claims_302209757_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "検索報告書",
+            "family": "citation",
+            "date": "2025-11-28",
+            "status": "ok",
+            "bytes": 219382,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/579/CN117337202A/JP/2025-11-28_JP_Search_Report_by_Registered_Search_Organization_825143329_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "意見書",
+            "family": "applicant",
+            "date": "2026-06-22",
+            "status": "ok",
+            "bytes": 492054,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/579/CN117337202A/JP/2026-06-22_JP_Written_Opinion_601353030_JP.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 4 个，使用本代原申请"
+      },
+      {
+        "country": "JP",
+        "app_num": "JP.2023550183.A",
+        "status": "sibling",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 4 个，已取到 2022-02-22 代的文书，不再重复下载"
+      },
+      {
+        "country": "JP",
+        "app_num": "JP.2023550205.A",
+        "status": "sibling",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 4 个，已取到 2022-02-22 代的文书，不再重复下载"
+      },
+      {
+        "country": "JP",
+        "app_num": "JP.2024548723.A",
+        "status": "other_generation",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 4 个，已取到 2022-02-22 代的文书，不再重复下载"
+      },
+      {
+        "country": "US",
+        "app_num": "US.202218277952.A",
+        "status": "ok",
+        "doc_total": 43,
+        "picked": [
+          {
+            "name": "Non-Final Rejection",
+            "family": "rejection",
+            "date": "2026-09-30",
+            "status": "ok",
+            "bytes": 523094,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/579/CN117337202A/US/2026-09-30_US_Non-Final_Rejection_TCTD7X59X207.pdf",
+            "error": null
+          },
+          {
+            "name": "Response to Election / Restriction Filed",
+            "family": "applicant",
+            "date": "2026-08-04",
+            "status": "ok",
+            "bytes": 19907,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/579/CN117337202A/US/2026-08-04_US_Response_to_Election___Restriction_Filed_YRF1DX217X36.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2026-08-04",
+            "status": "ok",
+            "bytes": 120918,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/579/CN117337202A/US/2026-08-04_US_Claims_YRF1FX217X36.pdf",
+            "error": null
+          },
+          {
+            "name": "Search information including classification, databases and other search related notes",
+            "family": "citation",
+            "date": "2026-09-30",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Applicant Arguments/Remarks Made in an Amendment",
+            "family": "applicant",
+            "date": "2026-08-04",
+            "status": "ok",
+            "bytes": 34723,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/579/CN117337202A/US/2026-08-04_US_Applicant_Arguments_Remarks_Made_in_an_Amendment_YRF1GX217X36.pdf",
+            "error": null
+          },
+          {
+            "name": "Examiner's search strategy and results",
+            "family": "citation",
+            "date": "2026-09-30",
+            "status": "ok",
+            "bytes": 177154,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/579/CN117337202A/US/2026-09-30_US_Examiner%27s_search_strategy_and_results_TCTDEX59X207.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 4 个，使用本代原申请"
+      },
+      {
+        "country": "US",
+        "app_num": "US.202218277955.A",
+        "status": "sibling",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 4 个，已取到 2022-02-22 代的文书，不再重复下载"
+      },
+      {
+        "country": "US",
+        "app_num": "US.202218277959.A",
+        "status": "sibling",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 4 个，已取到 2022-02-22 代的文书，不再重复下载"
+      },
+      {
+        "country": "US",
+        "app_num": "US.202318839215.A",
+        "status": "other_generation",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 4 个，已取到 2022-02-22 代的文书，不再重复下载"
+      },
+      {
+        "country": "EP",
+        "app_num": "EP.22708885.A",
+        "status": "ok",
+        "doc_total": 60,
+        "picked": [
+          {
+            "name": "Decision to grant a European patent",
+            "family": "final_grant",
+            "date": "2026-10-08",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Communication from the Examining Division",
+            "family": "rejection",
+            "date": "2025-11-24",
+            "status": "ok",
+            "bytes": 105914,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/579/CN117337202A/EP/2025-11-24_EP_Communication_from_the_Examining_Division_6TE2R1TIMH8R.pdf",
+            "error": null
+          },
+          {
+            "name": "Reply to communication from the Examining Division",
+            "family": "applicant",
+            "date": "2026-03-17",
+            "status": "ok",
+            "bytes": 470607,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/579/CN117337202A/EP/2026-03-17_EP_Reply_to_communication_from_the_Examining_Division_CSQ31BG16NIP.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2026-03-17",
+            "status": "ok",
+            "bytes": 55611,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/579/CN117337202A/EP/2026-03-17_EP_Claims_CSQOK1E81TF6.pdf",
+            "error": null
+          },
+          {
+            "name": "Amended claims with annotations",
+            "family": "applicant",
+            "date": "2026-03-17",
+            "status": "ok",
+            "bytes": 299460,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/579/CN117337202A/EP/2026-03-17_EP_Amended_claims_with_annotations_CSQZ7167M6ZT.pdf",
+            "error": null
+          },
+          {
+            "name": "Filing of the translations of the claims",
+            "family": "claims",
+            "date": "2026-09-29",
+            "status": "ok",
+            "bytes": 38776,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/579/CN117337202A/EP/2026-09-29_EP_Filing_of_the_translations_of_the_claims_UNKINKKG4EKJ.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 4 个，使用本代原申请"
+      },
+      {
+        "country": "EP",
+        "app_num": "EP.22709658.A",
+        "status": "sibling",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 4 个，已取到 2022-02-22 代的文书，不再重复下载"
+      },
+      {
+        "country": "EP",
+        "app_num": "EP.22709659.A",
+        "status": "sibling",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 4 个，已取到 2022-02-22 代的文书，不再重复下载"
+      },
+      {
+        "country": "EP",
+        "app_num": "EP.23706020.A",
+        "status": "other_generation",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 4 个，已取到 2022-02-22 代的文书，不再重复下载"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202280029503.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202280029506.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202280029511.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202380033316.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "KR",
+        "app_num": "KR.20237032598.A",
+        "status": "ok",
+        "doc_total": 4,
+        "picked": [
+          {
+            "name": "Amendment to Bibliographic Information",
+            "family": "applicant",
+            "date": "2023-11-16",
+            "status": "ok",
+            "bytes": 38212,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/579/CN117337202A/KR/2023-11-16_KR_Amendment_to_Bibliographic_Information_126791993_KR.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 4 个，使用本代原申请"
+      },
+      {
+        "country": "KR",
+        "app_num": "KR.20237032643.A",
+        "status": "sibling",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 4 个，已取到 2022-02-22 代的文书，不再重复下载"
+      },
+      {
+        "country": "KR",
+        "app_num": "KR.20237032660.A",
+        "status": "sibling",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 4 个，已取到 2022-02-22 代的文书，不再重复下载"
+      },
+      {
+        "country": "KR",
+        "app_num": "KR.20247030738.A",
+        "status": "other_generation",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 4 个，已取到 2022-02-22 代的文书，不再重复下载"
+      },
+      {
+        "country": "CA",
+        "app_num": "CA.3208561.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "CA",
+        "app_num": "CA.3208563.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "CA",
+        "app_num": "CA.3208568.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "CA",
+        "app_num": "CA.3244448.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "AU",
+        "app_num": "AU.2022222326.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "AU",
+        "app_num": "AU.2022223654.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "AU",
+        "app_num": "AU.2022224442.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "AU",
+        "app_num": "AU.2023220850.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "WO",
+        "app_num": "EP.2022054356.W",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "WO",
+        "app_num": "EP.2022054360.W",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "WO",
+        "app_num": "EP.2022054361.W",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "WO",
+        "app_num": "EP.2023054105.W",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "BR",
+        "app_num": "BR.112023016791.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "BR",
+        "app_num": "BR.112023016797.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "BR",
+        "app_num": "BR.112023016811.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "IL",
+        "app_num": "IL.305228.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "IL",
+        "app_num": "IL.305232.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "IL",
+        "app_num": "IL.305233.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "IL",
+        "app_num": "IL.315014.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "MX",
+        "app_num": "MX.2023009819.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "MX",
+        "app_num": "MX.2023009820.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "MX",
+        "app_num": "MX.2023009821.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "MX",
+        "app_num": "MX.2024010229.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "TW",
+        "app_num": "TW.111106339.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "TW",
+        "app_num": "TW.111106374.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "TW",
+        "app_num": "TW.111106375.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "ZA",
+        "app_num": "ZA.202308267.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "ZA",
+        "app_num": "ZA.202308268.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "ZA",
+        "app_num": "ZA.202308269.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-21T03:39:11+00:00"
+}
