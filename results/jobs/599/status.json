@@ -1,0 +1,21 @@
+{
+  "state": "error",
+  "issue": 599,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-23T01:31:46+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN115113641A（6 篇/局）",
+    "Traceback (most recent call last):\n  File \"/home/runner/work/global-dossier/global-dossier/runner/job.py\", line 323, in main\n    full = collect(\n           ^^^^^^^^\n  File \"/home/runner/work/global-dossier/global-dossier/runner/fetch.py\", line 528, in collect\n    input_parts, members = family_by_publication(client, query)\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/global-dossier/global-dossier/runner/opd.py\", line 694, in family_by_publication\n    members = client.family(parts, bul_type=bul_type)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/global-dossier/global-dossier/runner/opd.py\", line 495, in family\n    self._cookie_hash(\"WSH0701\", _num_key(inqry), \"H0200\")\n  File \"/home/runner/work/global-dossier/global-dossier/runner/opd.py\", line 458, in _cookie_hash\n    raise OpdError(\"AUTH\", f\"Cookie 签名握手失败: {last}\")\nopd.OpdError: [AUTH] Cookie 签名握手失败: 403 Client Error: Forbidden for url: https://www.j-platpat.inpit.go.jp/app/docgw/wsc1101\n"
+  ],
+  "query": "CN115113641A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": false,
+  "error": "OpdError: [AUTH] Cookie 签名握手失败: 403 Client Error: Forbidden for url: https://www.j-platpat.inpit.go.jp/app/docgw/wsc1101",
+  "finished_at": "2026-12-23T01:31:46+00:00"
+}
