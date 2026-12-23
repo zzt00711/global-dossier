@@ -1,0 +1,213 @@
+{
+  "query": "CN117750929A",
+  "input": {
+    "CNTRY_CD_PART": "CN",
+    "NUM_PART": "117750929",
+    "KIND_CD_PART": "A"
+  },
+  "generated_at": "2026-12-23T02:23:11+00:00",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs_per_office": 6,
+  "download": true,
+  "family_counts": {
+    "JP": 3,
+    "CN": 3,
+    "WO": 3,
+    "TW": 1
+  },
+  "members": [
+    {
+      "country": "JP",
+      "app_num": "JP.2021141755.A",
+      "app_date": "2021-08-31",
+      "family_id": "85412208",
+      "pub_nums": [
+        "JP.2023035127.A"
+      ],
+      "status": "ok",
+      "doc_total": 5,
+      "picked": [
+        {
+          "doc_id": "Claims_52101857993_JP",
+          "name": "請求の範囲",
+          "name_en": "Claims",
+          "date": "2021-08-31",
+          "family": "claims",
+          "tender_date": "2021-08-31",
+          "file": "JP/2021-08-31_JP_Claims_101857993_JP.pdf",
+          "bytes": 119092,
+          "status": "ok"
+        }
+      ],
+      "title": "Absorbent article package",
+      "documents": [
+        {
+          "doc_id": "Abstract_52101857993_JP",
+          "name": "要約書",
+          "date": "2021-08-31",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Drawings_52101857993_JP",
+          "name": "図面",
+          "date": "2021-08-31",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Request_for_a_Patent_52101857993_JP",
+          "name": "特許願",
+          "date": "2021-08-31",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Description_52101857993_JP",
+          "name": "明細書",
+          "date": "2021-08-31",
+          "family": "other",
+          "group": "1,4",
+          "excluded": false,
+          "picked": false
+        },
+        {
+          "doc_id": "Claims_52101857993_JP",
+          "name": "請求の範囲",
+          "date": "2021-08-31",
+          "family": "claims",
+          "group": "1,4",
+          "excluded": false,
+          "picked": true
+        }
+      ],
+      "note": "该局同族成员 3 个，本代（2022-08-10）未取到文书，已降级使用上一代（2021-08-31）"
+    },
+    {
+      "country": "JP",
+      "app_num": "JP.2021141756.A",
+      "app_date": "2021-08-31",
+      "family_id": "85412176",
+      "pub_nums": [
+        "JP.2023035128.A"
+      ],
+      "status": "other_generation",
+      "doc_total": 0,
+      "picked": [],
+      "note": "该局同族成员 3 个，已取到 2021-08-31 代的文书，不再重复下载"
+    },
+    {
+      "country": "JP",
+      "app_num": "JP.2021141757.A",
+      "app_date": "2021-08-31",
+      "family_id": "85412187",
+      "pub_nums": [
+        "JP.2023035129.A"
+      ],
+      "status": "other_generation",
+      "doc_total": 0,
+      "picked": [],
+      "note": "该局同族成员 3 个，已取到 2021-08-31 代的文书，不再重复下载"
+    },
+    {
+      "country": "CN",
+      "app_num": "CN.202280050618.A",
+      "app_date": "2022-08-10",
+      "family_id": "85412208",
+      "pub_nums": [
+        "CN.117750929.A"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    },
+    {
+      "country": "CN",
+      "app_num": "CN.202280050637.A",
+      "app_date": "2022-08-10",
+      "family_id": "85412176",
+      "pub_nums": [
+        "CN.117677364.A"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    },
+    {
+      "country": "CN",
+      "app_num": "CN.202280050664.A",
+      "app_date": "2022-08-10",
+      "family_id": "85412187",
+      "pub_nums": [
+        "CN.117693329.A"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    },
+    {
+      "country": "WO",
+      "app_num": "JP.2022030599.W",
+      "app_date": "2022-08-10",
+      "family_id": "85412176",
+      "pub_nums": [
+        "WO.2023032628.A1"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    },
+    {
+      "country": "WO",
+      "app_num": "JP.2022030601.W",
+      "app_date": "2022-08-10",
+      "family_id": "85412208",
+      "pub_nums": [
+        "WO.2023032629.A1"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    },
+    {
+      "country": "WO",
+      "app_num": "JP.2022030602.W",
+      "app_date": "2022-08-10",
+      "family_id": "85412187",
+      "pub_nums": [
+        "WO.2023032630.A1"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    },
+    {
+      "country": "TW",
+      "app_num": "TW.111132872.A",
+      "app_date": "2022-08-31",
+      "family_id": "88147812",
+      "pub_nums": [
+        "TW.202327536.A"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    }
+  ],
+  "anchor": {
+    "app_num": "CN.202280050618.A",
+    "app_date": "2022-08-10",
+    "family_id": "85412208"
+  }
+}
