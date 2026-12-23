@@ -1,0 +1,359 @@
+{
+  "state": "done",
+  "issue": 600,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-23T01:54:38+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN117859960A（4 篇/局）",
+    "    META JP 特許査定  仅登记元数据（不下载 PDF）",
+    "    OK  JP 拒絶理由通知書  174 KB",
+    "    OK  JP 手続補正書（自発・内容）  150 KB",
+    "    OK  JP 請求の範囲  131 KB",
+    "    META EP Decision to grant a European patent  仅登记元数据（不下载 PDF）",
+    "    OK  EP Amended claims with annotations  170 KB",
+    "    OK  EP Claims  163 KB",
+    "    OK  EP Request for correction/amendment of the text proposed for grant sent from 01.04.2012  66 KB",
+    "    META US Notice of Allowance and Fees Due (PTOL-85)  仅登记元数据（不下载 PDF）",
+    "    OK  US Final Rejection  385 KB",
+    "    OK  US Request for Continued Examination (RCE)  51 KB",
+    "    OK  US Claims  250 KB",
+    "    META KR Written Decision on Registration  仅登记元数据（不下载 PDF）",
+    "    OK  KR Request for the Submission of an Opinion  48 KB",
+    "    OK  KR Amendment including Specification etc.  36 KB",
+    "    OK  KR Amendment including Specification etc.  49 KB"
+  ],
+  "query": "CN117859960A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 4,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN117859960A",
+    "family_counts": {
+      "JP": 2,
+      "US": 3,
+      "EP": 1,
+      "CN": 2,
+      "KR": 1,
+      "WO": 1,
+      "BR": 1,
+      "IL": 1,
+      "MY": 1,
+      "PH": 1,
+      "PL": 1,
+      "RU": 1,
+      "TW": 1
+    },
+    "generated_at": "2026-12-23T01:54:40+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "JP",
+        "app_num": "JP.2020511955.A",
+        "status": "ok",
+        "doc_total": 27,
+        "picked": [
+          {
+            "name": "特許査定",
+            "family": "final_grant",
+            "date": "2023-08-31",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "拒絶理由通知書",
+            "family": "rejection",
+            "date": "2023-03-13",
+            "status": "ok",
+            "bytes": 178095,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/600/CN117859960A/JP/2023-03-13_JP_Notice_of_Reasons_for_Refusal_123127036_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "手続補正書（自発・内容）",
+            "family": "applicant",
+            "date": "2023-06-13",
+            "status": "ok",
+            "bytes": 153130,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/600/CN117859960A/JP/2023-06-13_JP_Written_Amendment_%28voluntary-content%29_301254532_JP.pdf",
+            "error": null
+          },
+          {
+            "name": "請求の範囲",
+            "family": "claims",
+            "date": "2020-02-27",
+            "status": "ok",
+            "bytes": 134586,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/600/CN117859960A/JP/2020-02-27_JP_Claims_000409434_JP.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 2 个，使用本代原申请"
+      },
+      {
+        "country": "JP",
+        "app_num": "JP.2023169284.A",
+        "status": "other_generation",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 2 个，已取到 2018-08-16 代的文书，不再重复下载"
+      },
+      {
+        "country": "US",
+        "app_num": "US.201816217518.A",
+        "status": "ok",
+        "doc_total": 81,
+        "picked": [
+          {
+            "name": "Notice of Allowance and Fees Due (PTOL-85)",
+            "family": "final_grant",
+            "date": "2021-07-28",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Final Rejection",
+            "family": "rejection",
+            "date": "2021-03-11",
+            "status": "ok",
+            "bytes": 394285,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/600/CN117859960A/US/2021-03-11_US_Final_Rejection_3UT5PDFLYX10.pdf",
+            "error": null
+          },
+          {
+            "name": "Request for Continued Examination (RCE)",
+            "family": "applicant",
+            "date": "2021-07-07",
+            "status": "ok",
+            "bytes": 51717,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/600/CN117859960A/US/2021-07-07_US_Request_for_Continued_Examination_%28RCE%29_ITFXBLDFLYX9.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2021-06-11",
+            "status": "ok",
+            "bytes": 255545,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/600/CN117859960A/US/2021-06-11_US_Claims_KRSEDLDFLYM4.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 3 个，本代（2018-08-16）未取到文书，已改用更新一代（2018-12-12）"
+      },
+      {
+        "country": "US",
+        "app_num": "US.202117535055.A",
+        "status": "other_generation",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 3 个，已取到 2018-12-12 代的文书，不再重复下载"
+      },
+      {
+        "country": "US",
+        "app_num": "US.202418973399.A",
+        "status": "other_generation",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 3 个，已取到 2018-12-12 代的文书，不再重复下载"
+      },
+      {
+        "country": "EP",
+        "app_num": "EP.18752519.A",
+        "status": "ok",
+        "doc_total": 77,
+        "picked": [
+          {
+            "name": "Decision to grant a European patent",
+            "family": "final_grant",
+            "date": "2021-11-05",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Amended claims with annotations",
+            "family": "applicant",
+            "date": "2021-06-02",
+            "status": "ok",
+            "bytes": 174431,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/600/CN117859960A/EP/2021-06-02_EP_Amended_claims_with_annotations_4B47A9134DSU.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2021-06-02",
+            "status": "ok",
+            "bytes": 167278,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/600/CN117859960A/EP/2021-06-02_EP_Claims_4B4919573DSU.pdf",
+            "error": null
+          },
+          {
+            "name": "Request for correction/amendment of the text proposed for grant sent from 01.04.2012",
+            "family": "applicant",
+            "date": "2021-06-02",
+            "status": "ok",
+            "bytes": 67590,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/600/CN117859960A/EP/2021-06-02_EP_Request_for_correction_amendment_of_the_text_proposed_for_gr_4B5C71069DSU.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.201880052770.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202410240523.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "KR",
+        "app_num": "KR.20207005462.A",
+        "status": "ok",
+        "doc_total": 8,
+        "picked": [
+          {
+            "name": "Written Decision on Registration",
+            "family": "final_grant",
+            "date": "2024-03-05",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Request for the Submission of an Opinion",
+            "family": "rejection",
+            "date": "2024-01-02",
+            "status": "ok",
+            "bytes": 49615,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/600/CN117859960A/KR/2024-01-02_KR_Request_for_the_Submission_of_an_Opinion_000199203_KR.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendment including Specification etc.",
+            "family": "applicant",
+            "date": "2024-05-30",
+            "status": "ok",
+            "bytes": 37123,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/600/CN117859960A/KR/2024-05-30_KR_Amendment_including_Specification_etc_501132215_KR.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendment including Specification etc.",
+            "family": "applicant",
+            "date": "2024-02-28",
+            "status": "ok",
+            "bytes": 50102,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/600/CN117859960A/KR/2024-02-28_KR_Amendment_including_Specification_etc_022917179_KR.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "WO",
+        "app_num": "EP.2018072262.W",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "BR",
+        "app_num": "BR.112020002895.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "IL",
+        "app_num": "IL.272285.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "MY",
+        "app_num": "MY.PI2020000388.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "PH",
+        "app_num": "PH.12020500082.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "PL",
+        "app_num": "PL.18752519.T",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "RU",
+        "app_num": "RU.2020113005.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "TW",
+        "app_num": "TW.107127225.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-23T01:55:54+00:00"
+}
