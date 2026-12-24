@@ -1,0 +1,191 @@
+{
+  "state": "done",
+  "issue": 610,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-24T03:05:30+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN115128948A（6 篇/局）",
+    "    META EP Decision to grant a European patent  仅登记元数据（不下载 PDF）",
+    "    OK  EP Communication from the Examining Division  41 KB",
+    "    OK  EP Reply to communication from the Examining Division  88 KB",
+    "    OK  EP Claims  131 KB",
+    "    OK  EP European search report  39 KB",
+    "    OK  EP European search opinion  145 KB",
+    "    META US Amendment after Notice of Allowance (Rule 312)  仅登记元数据（不下载 PDF）",
+    "    OK  US Final Rejection  3081 KB",
+    "    OK  US Specification-Amendment Not Entered  71 KB",
+    "    OK  US Claims  298 KB",
+    "    META US Search information including classification, databases and other search related notes  仅登记元数据（不下载 PDF）",
+    "    OK  US Non-Final Rejection  2781 KB"
+  ],
+  "query": "CN115128948A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN115128948A",
+    "family_counts": {
+      "US": 1,
+      "EP": 1,
+      "CN": 1,
+      "CA": 1
+    },
+    "generated_at": "2026-12-24T03:05:32+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "US",
+        "app_num": "US.202217580857.A",
+        "status": "ok",
+        "doc_total": 68,
+        "picked": [
+          {
+            "name": "Amendment after Notice of Allowance (Rule 312)",
+            "family": "final_grant",
+            "date": "2025-02-21",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Final Rejection",
+            "family": "rejection",
+            "date": "2024-08-16",
+            "status": "ok",
+            "bytes": 3154878,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/610/CN115128948A/US/2024-08-16_US_Final_Rejection_SCXTTWFYBX95.pdf",
+            "error": null
+          },
+          {
+            "name": "Specification-Amendment Not Entered",
+            "family": "applicant",
+            "date": "2025-02-28",
+            "status": "ok",
+            "bytes": 72884,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/610/CN115128948A/US/2025-02-28_US_Specification-Amendment_Not_Entered_4CQM2WFYGX51.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2024-11-14",
+            "status": "ok",
+            "bytes": 305082,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/610/CN115128948A/US/2024-11-14_US_Claims_SDYQLWFYGX53.pdf",
+            "error": null
+          },
+          {
+            "name": "Search information including classification, databases and other search related notes",
+            "family": "citation",
+            "date": "2024-12-18",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Non-Final Rejection",
+            "family": "rejection",
+            "date": "2024-03-06",
+            "status": "ok",
+            "bytes": 2847940,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/610/CN115128948A/US/2024-03-06_US_Non-Final_Rejection_3JZQUBLUEX10.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，本代（2022-03-23）未取到文书，已降级使用上一代（2022-01-21）"
+      },
+      {
+        "country": "EP",
+        "app_num": "EP.22305192.A",
+        "status": "ok",
+        "doc_total": 53,
+        "picked": [
+          {
+            "name": "Decision to grant a European patent",
+            "family": "final_grant",
+            "date": "2026-04-10",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Communication from the Examining Division",
+            "family": "rejection",
+            "date": "2023-10-23",
+            "status": "ok",
+            "bytes": 41955,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/610/CN115128948A/EP/2023-10-23_EP_Communication_from_the_Examining_Division_F6X6D1SIINHM.pdf",
+            "error": null
+          },
+          {
+            "name": "Reply to communication from the Examining Division",
+            "family": "applicant",
+            "date": "2024-05-02",
+            "status": "ok",
+            "bytes": 90491,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/610/CN115128948A/EP/2024-05-02_EP_Reply_to_communication_from_the_Examining_Division_1577Y164ZWY3.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2024-05-02",
+            "status": "ok",
+            "bytes": 134301,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/610/CN115128948A/EP/2024-05-02_EP_Claims_157KG1MYZ9T5.pdf",
+            "error": null
+          },
+          {
+            "name": "European search report",
+            "family": "citation",
+            "date": "2022-08-19",
+            "status": "ok",
+            "bytes": 40396,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/610/CN115128948A/EP/2022-08-19_EP_European_search_report_3Z88RBTOA2OZ.pdf",
+            "error": null
+          },
+          {
+            "name": "European search opinion",
+            "family": "rejection",
+            "date": "2022-08-19",
+            "status": "ok",
+            "bytes": 148628,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/610/CN115128948A/EP/2022-08-19_EP_European_search_opinion_44A4G1DQYUY8.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，本代（2022-03-23）未取到文书，已降级使用上一代（2022-02-22）"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202210291182.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "CA",
+        "app_num": "CA.3152739.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-24T03:06:38+00:00"
+}
