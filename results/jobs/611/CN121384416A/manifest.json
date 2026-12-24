@@ -1,0 +1,52 @@
+{
+  "query": "CN121384416A",
+  "input": {
+    "CNTRY_CD_PART": "CN",
+    "NUM_PART": "121384416",
+    "KIND_CD_PART": "A"
+  },
+  "generated_at": "2026-12-24T04:49:07+00:00",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs_per_office": 6,
+  "download": true,
+  "family_counts": {
+    "CN": 1,
+    "WO": 1
+  },
+  "members": [
+    {
+      "country": "CN",
+      "app_num": "CN.202410993120.A",
+      "app_date": "2024-07-23",
+      "family_id": "98472286",
+      "pub_nums": [
+        "CN.121384416.A"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    },
+    {
+      "country": "WO",
+      "app_num": "CN.2025107599.W",
+      "app_date": "2025-07-08",
+      "family_id": "98472286",
+      "pub_nums": [
+        "WO.2026021265.A1"
+      ],
+      "status": "skipped",
+      "doc_total": 0,
+      "picked": []
+    }
+  ],
+  "anchor": {
+    "app_num": "CN.202410993120.A",
+    "app_date": "2024-07-23",
+    "family_id": "98472286"
+  }
+}
