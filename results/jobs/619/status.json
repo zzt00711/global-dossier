@@ -1,0 +1,220 @@
+{
+  "state": "done",
+  "issue": 619,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-25T01:46:49+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN116490788A（6 篇/局）",
+    "    OK  US Examiner's Answer to Appeal Brief  479 KB",
+    "    OK  US Reply Brief Filed  199 KB",
+    "    OK  US Claims  182 KB",
+    "    META US Search information including classification, databases and other search related notes  仅登记元数据（不下载 PDF）",
+    "    OK  US Final Rejection  1304 KB",
+    "    OK  US Appeal Brief Filed  750 KB",
+    "    META KR Written Decision on Registration  仅登记元数据（不下载 PDF）",
+    "    OK  KR Request for the Submission of an Opinion  108 KB",
+    "    OK  KR Amendment including Specification etc.  38 KB",
+    "    OK  KR Amendment including Specification etc.  56 KB",
+    "    OK  KR Written Opinion  61 KB",
+    "    OK  KR Amendment including Specification etc.  48 KB"
+  ],
+  "query": "CN116490788A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN116490788A",
+    "family_counts": {
+      "US": 2,
+      "CN": 1,
+      "KR": 1,
+      "WO": 1,
+      "DE": 1,
+      "GB": 1
+    },
+    "generated_at": "2026-12-25T01:46:51+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "US",
+        "app_num": "US.202117463980.A",
+        "status": "ok",
+        "doc_total": 141,
+        "picked": [
+          {
+            "name": "Examiner's Answer to Appeal Brief",
+            "family": "rejection",
+            "date": "2025-11-17",
+            "status": "ok",
+            "bytes": 490290,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/619/CN116490788A/US/2025-11-17_US_Examiner%27s_Answer_to_Appeal_Brief_7IJLOX82X183.pdf",
+            "error": null
+          },
+          {
+            "name": "Reply Brief Filed",
+            "family": "applicant",
+            "date": "2025-12-26",
+            "status": "ok",
+            "bytes": 203951,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/619/CN116490788A/US/2025-12-26_US_Reply_Brief_Filed_388A6159X147.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2025-03-13",
+            "status": "ok",
+            "bytes": 186662,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/619/CN116490788A/US/2025-03-13_US_Claims_OZC78WFYGX54.pdf",
+            "error": null
+          },
+          {
+            "name": "Search information including classification, databases and other search related notes",
+            "family": "citation",
+            "date": "2025-04-30",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Final Rejection",
+            "family": "rejection",
+            "date": "2025-04-30",
+            "status": "ok",
+            "bytes": 1335558,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/619/CN116490788A/US/2025-04-30_US_Final_Rejection_XDFBWWFYBX95.pdf",
+            "error": null
+          },
+          {
+            "name": "Appeal Brief Filed",
+            "family": "applicant",
+            "date": "2025-09-29",
+            "status": "ok",
+            "bytes": 767585,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/619/CN116490788A/US/2025-09-29_US_Appeal_Brief_Filed_416AX66X9X15.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 2 个，本代（2021-09-24）未取到文书，已降级使用上一代（2021-09-01）"
+      },
+      {
+        "country": "US",
+        "app_num": "US.202117463998.A",
+        "status": "other_generation",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": "该局同族成员 2 个，已取到 2021-09-01 代的文书，不再重复下载"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202180074661.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "KR",
+        "app_num": "KR.20237016469.A",
+        "status": "ok",
+        "doc_total": 8,
+        "picked": [
+          {
+            "name": "Written Decision on Registration",
+            "family": "final_grant",
+            "date": "2026-02-02",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Request for the Submission of an Opinion",
+            "family": "rejection",
+            "date": "2025-06-23",
+            "status": "ok",
+            "bytes": 110191,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/619/CN116490788A/KR/2025-06-23_KR_Request_for_the_Submission_of_an_Opinion_059589919_KR.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendment including Specification etc.",
+            "family": "applicant",
+            "date": "2026-03-13",
+            "status": "ok",
+            "bytes": 38418,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/619/CN116490788A/KR/2026-03-13_KR_Amendment_including_Specification_etc_500561942_KR.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendment including Specification etc.",
+            "family": "applicant",
+            "date": "2025-08-22",
+            "status": "ok",
+            "bytes": 57283,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/619/CN116490788A/KR/2025-08-22_KR_Amendment_including_Specification_etc_095890473_KR.pdf",
+            "error": null
+          },
+          {
+            "name": "Written Opinion",
+            "family": "applicant",
+            "date": "2025-08-22",
+            "status": "ok",
+            "bytes": 62515,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/619/CN116490788A/KR/2025-08-22_KR_Written_Opinion_095890901_KR.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendment including Specification etc.",
+            "family": "applicant",
+            "date": "2024-09-20",
+            "status": "ok",
+            "bytes": 48858,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/619/CN116490788A/KR/2024-09-20_KR_Amendment_including_Specification_etc_102474503_KR.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，使用本代原申请"
+      },
+      {
+        "country": "WO",
+        "app_num": "US.2021052009.W",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "DE",
+        "app_num": "DE.112021005695.T",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "GB",
+        "app_num": "GB.202304568.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-25T01:47:55+00:00"
+}
