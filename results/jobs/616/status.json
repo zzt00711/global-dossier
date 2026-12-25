@@ -1,29 +1,10 @@
 {
   "state": "done",
-  "issue": 605,
+  "issue": 616,
   "site": "https://zzt00711.github.io/global-dossier",
-  "started_at": "2026-12-23T07:27:34+00:00",
+  "started_at": "2026-12-25T01:25:04+00:00",
   "logs": [
-    "未命中缓存，开始 OPD 抓取：CN117296015A（6 篇/局）",
-    "    OK  JP 拒絶理由通知書  173 KB",
-    "    OK  JP 意見書  189 KB",
-    "    OK  JP 請求の範囲  118 KB",
-    "    OK  JP 検索報告書  259 KB",
-    "    OK  JP 拒絶理由通知書  225 KB",
-    "    OK  JP 手続補正書（自発・内容）  139 KB",
-    "    META EP Decision to grant a European patent  仅登记元数据（不下载 PDF）",
-    "    OK  EP Communication from the Examining Division  99 KB",
-    "    OK  EP Reply to communication from the Examining Division  604 KB",
-    "    OPD 暂未返回数据，2s 后重试（1/3）",
-    "    OK  EP Claims  118 KB",
-    "    OK  EP Communication from the Examining Division  42 KB",
-    "    OK  EP Amended claims with annotations  361 KB",
-    "    META US Notice of Allowance and Fees Due (PTOL-85)  仅登记元数据（不下载 PDF）",
-    "    OK  US Final Rejection  695 KB",
-    "    OK  US Request for Continued Examination (RCE)  136 KB",
-    "    OK  US Claims  136 KB",
-    "    META US Search information including classification, databases and other search related notes  仅登记元数据（不下载 PDF）",
-    "    OK  US Non-Final Rejection  782 KB"
+    "命中缓存 CN117296015A（6 篇/局，JP,EP,US,KR），跳过 OPD 抓取"
   ],
   "query": "CN117296015A",
   "offices": [
@@ -33,7 +14,7 @@
     "KR"
   ],
   "max_docs": 6,
-  "cached": false,
+  "cached": true,
   "partial": false,
   "result": {
     "query": "CN117296015A",
@@ -60,7 +41,7 @@
             "date": "2025-06-17",
             "status": "ok",
             "bytes": 177091,
-            "url": "https://zzt00711.github.io/global-dossier/results/jobs/605/CN117296015A/JP/2025-06-17_JP_Notice_of_Reasons_for_Refusal_125261421_JP.pdf",
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/616/CN117296015A/JP/2025-06-17_JP_Notice_of_Reasons_for_Refusal_125261421_JP.pdf",
             "error": null
           },
           {
@@ -69,7 +50,7 @@
             "date": "2025-09-12",
             "status": "ok",
             "bytes": 193850,
-            "url": "https://zzt00711.github.io/global-dossier/results/jobs/605/CN117296015A/JP/2025-09-12_JP_Written_Opinion_502004928_JP.pdf",
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/616/CN117296015A/JP/2025-09-12_JP_Written_Opinion_502004928_JP.pdf",
             "error": null
           },
           {
@@ -78,7 +59,7 @@
             "date": "2024-02-08",
             "status": "ok",
             "bytes": 120833,
-            "url": "https://zzt00711.github.io/global-dossier/results/jobs/605/CN117296015A/JP/2024-02-08_JP_Claims_400284620_JP.pdf",
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/616/CN117296015A/JP/2024-02-08_JP_Claims_400284620_JP.pdf",
             "error": null
           },
           {
@@ -87,7 +68,7 @@
             "date": "2024-12-09",
             "status": "ok",
             "bytes": 265271,
-            "url": "https://zzt00711.github.io/global-dossier/results/jobs/605/CN117296015A/JP/2024-12-09_JP_Search_Report_by_Registered_Search_Organization_824155007_JP.pdf",
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/616/CN117296015A/JP/2024-12-09_JP_Search_Report_by_Registered_Search_Organization_824155007_JP.pdf",
             "error": null
           },
           {
@@ -96,7 +77,7 @@
             "date": "2024-12-17",
             "status": "ok",
             "bytes": 230821,
-            "url": "https://zzt00711.github.io/global-dossier/results/jobs/605/CN117296015A/JP/2024-12-17_JP_Notice_of_Reasons_for_Refusal_124611342_JP.pdf",
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/616/CN117296015A/JP/2024-12-17_JP_Notice_of_Reasons_for_Refusal_124611342_JP.pdf",
             "error": null
           },
           {
@@ -105,7 +86,7 @@
             "date": "2025-09-12",
             "status": "ok",
             "bytes": 141891,
-            "url": "https://zzt00711.github.io/global-dossier/results/jobs/605/CN117296015A/JP/2025-09-12_JP_Written_Amendment_%28voluntary-content%29_502004927_JP.pdf",
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/616/CN117296015A/JP/2025-09-12_JP_Written_Amendment_%28voluntary-content%29_502004927_JP.pdf",
             "error": null
           }
         ],
@@ -133,7 +114,7 @@
             "date": "2025-06-04",
             "status": "ok",
             "bytes": 711397,
-            "url": "https://zzt00711.github.io/global-dossier/results/jobs/605/CN117296015A/US/2025-06-04_US_Final_Rejection_FWUVWWFYBX97.pdf",
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/616/CN117296015A/US/2025-06-04_US_Final_Rejection_FWUVWWFYBX97.pdf",
             "error": null
           },
           {
@@ -142,7 +123,7 @@
             "date": "2025-09-03",
             "status": "ok",
             "bytes": 139409,
-            "url": "https://zzt00711.github.io/global-dossier/results/jobs/605/CN117296015A/US/2025-09-03_US_Request_for_Continued_Examination_%28RCE%29_7ZVDU195X217.pdf",
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/616/CN117296015A/US/2025-09-03_US_Request_for_Continued_Examination_%28RCE%29_7ZVDU195X217.pdf",
             "error": null
           },
           {
@@ -151,7 +132,7 @@
             "date": "2025-09-03",
             "status": "ok",
             "bytes": 138859,
-            "url": "https://zzt00711.github.io/global-dossier/results/jobs/605/CN117296015A/US/2025-09-03_US_Claims_7ZVDX195X217.pdf",
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/616/CN117296015A/US/2025-09-03_US_Claims_7ZVDX195X217.pdf",
             "error": null
           },
           {
@@ -169,7 +150,7 @@
             "date": "2024-12-12",
             "status": "ok",
             "bytes": 800654,
-            "url": "https://zzt00711.github.io/global-dossier/results/jobs/605/CN117296015A/US/2024-12-12_US_Non-Final_Rejection_K47O3WFYGX56.pdf",
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/616/CN117296015A/US/2024-12-12_US_Non-Final_Rejection_K47O3WFYGX56.pdf",
             "error": null
           }
         ],
@@ -197,7 +178,7 @@
             "date": "2025-10-29",
             "status": "ok",
             "bytes": 100889,
-            "url": "https://zzt00711.github.io/global-dossier/results/jobs/605/CN117296015A/EP/2025-10-29_EP_Communication_from_the_Examining_Division_XKEJR12TUUC4.pdf",
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/616/CN117296015A/EP/2025-10-29_EP_Communication_from_the_Examining_Division_XKEJR12TUUC4.pdf",
             "error": null
           },
           {
@@ -206,7 +187,7 @@
             "date": "2026-03-02",
             "status": "ok",
             "bytes": 618523,
-            "url": "https://zzt00711.github.io/global-dossier/results/jobs/605/CN117296015A/EP/2026-03-02_EP_Reply_to_communication_from_the_Examining_Division_BPT5FIWN0RCF.pdf",
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/616/CN117296015A/EP/2026-03-02_EP_Reply_to_communication_from_the_Examining_Division_BPT5FIWN0RCF.pdf",
             "error": null
           },
           {
@@ -215,7 +196,7 @@
             "date": "2026-03-02",
             "status": "ok",
             "bytes": 120922,
-            "url": "https://zzt00711.github.io/global-dossier/results/jobs/605/CN117296015A/EP/2026-03-02_EP_Claims_BPTOIIEO4P6C.pdf",
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/616/CN117296015A/EP/2026-03-02_EP_Claims_BPTOIIEO4P6C.pdf",
             "error": null
           },
           {
@@ -224,7 +205,7 @@
             "date": "2024-12-04",
             "status": "ok",
             "bytes": 42931,
-            "url": "https://zzt00711.github.io/global-dossier/results/jobs/605/CN117296015A/EP/2024-12-04_EP_Communication_from_the_Examining_Division_TA4S11KRVU3F.pdf",
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/616/CN117296015A/EP/2024-12-04_EP_Communication_from_the_Examining_Division_TA4S11KRVU3F.pdf",
             "error": null
           },
           {
@@ -233,7 +214,7 @@
             "date": "2026-03-02",
             "status": "ok",
             "bytes": 369322,
-            "url": "https://zzt00711.github.io/global-dossier/results/jobs/605/CN117296015A/EP/2026-03-02_EP_Amended_claims_with_annotations_BPU4F12JBMS1.pdf",
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/616/CN117296015A/EP/2026-03-02_EP_Amended_claims_with_annotations_BPU4F12JBMS1.pdf",
             "error": null
           }
         ],
@@ -269,5 +250,5 @@
       }
     ]
   },
-  "finished_at": "2026-12-23T07:29:09+00:00"
+  "finished_at": "2026-12-25T01:25:04+00:00"
 }
