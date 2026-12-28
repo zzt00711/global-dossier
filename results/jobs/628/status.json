@@ -1,0 +1,39 @@
+{
+  "state": "done",
+  "issue": 628,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-28T02:25:15+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN118490020A（6 篇/局）"
+  ],
+  "query": "CN118490020A",
+  "offices": [
+    "JP",
+    "EP",
+    "US",
+    "KR"
+  ],
+  "max_docs": 6,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN118490020A",
+    "family_counts": {
+      "CN": 1
+    },
+    "generated_at": "2026-12-28T02:25:24+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "CN",
+        "app_num": "CN.202310119831.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-28T02:25:24+00:00"
+}
