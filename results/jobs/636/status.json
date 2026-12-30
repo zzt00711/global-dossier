@@ -1,0 +1,190 @@
+{
+  "state": "done",
+  "issue": 636,
+  "site": "https://zzt00711.github.io/global-dossier",
+  "started_at": "2026-12-30T02:12:14+00:00",
+  "logs": [
+    "未命中缓存，开始 OPD 抓取：CN118050834A（6 篇/局）",
+    "    OK  EP European search opinion  90 KB",
+    "    OK  EP Amendments received before examination  398 KB",
+    "    OK  EP Claims  55 KB",
+    "    OK  EP Supplementary European search report  59 KB",
+    "    OK  EP Amended claims with annotations  195 KB",
+    "    OK  EP Information on Search Strategy  31 KB",
+    "    OK  US Non-Final Rejection  392 KB",
+    "    OK  US Claims  126 KB",
+    "    META US Search information including classification, databases and other search related notes  仅登记元数据（不下载 PDF）",
+    "    OK  US Examiner's search strategy and results  16 KB",
+    "    OK  US List of references cited by examiner  28 KB",
+    "    OK  US Examiner's search strategy and results  557 KB"
+  ],
+  "query": "CN118050834A",
+  "offices": [
+    "JP",
+    "EP",
+    "US"
+  ],
+  "max_docs": 6,
+  "cached": false,
+  "partial": false,
+  "result": {
+    "query": "CN118050834A",
+    "family_counts": {
+      "US": 1,
+      "EP": 1,
+      "CN": 1,
+      "WO": 1
+    },
+    "generated_at": "2026-12-30T02:12:17+00:00",
+    "partial": false,
+    "members": [
+      {
+        "country": "US",
+        "app_num": "US.202519208971.A",
+        "status": "ok",
+        "doc_total": 33,
+        "picked": [
+          {
+            "name": "Non-Final Rejection",
+            "family": "rejection",
+            "date": "2026-11-23",
+            "status": "ok",
+            "bytes": 401289,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/636/CN118050834A/US/2026-11-23_US_Non-Final_Rejection_ZERDA6X72X77.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2025-05-15",
+            "status": "ok",
+            "bytes": 128933,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/636/CN118050834A/US/2025-05-15_US_Claims_MKBCUWFYGX57.pdf",
+            "error": null
+          },
+          {
+            "name": "Search information including classification, databases and other search related notes",
+            "family": "citation",
+            "date": "2026-11-23",
+            "status": "meta_only",
+            "bytes": null,
+            "url": "",
+            "error": null
+          },
+          {
+            "name": "Examiner's search strategy and results",
+            "family": "citation",
+            "date": "2026-11-23",
+            "status": "ok",
+            "bytes": 16486,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/636/CN118050834A/US/2026-11-23_US_Examiner%27s_search_strategy_and_results_ZERDN6X72X77.pdf",
+            "error": null
+          },
+          {
+            "name": "List of references cited by examiner",
+            "family": "citation",
+            "date": "2026-11-23",
+            "status": "ok",
+            "bytes": 28327,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/636/CN118050834A/US/2026-11-23_US_List_of_references_cited_by_examiner_ZERDE6X72X77.pdf",
+            "error": null
+          },
+          {
+            "name": "Examiner's search strategy and results",
+            "family": "citation",
+            "date": "2026-11-23",
+            "status": "ok",
+            "bytes": 570681,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/636/CN118050834A/US/2026-11-23_US_Examiner%27s_search_strategy_and_results_ZERDT6X72X77.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，本代（2022-11-16）未取到文书，已改用更新一代（2025-05-15）"
+      },
+      {
+        "country": "EP",
+        "app_num": "EP.23890581.A",
+        "status": "ok",
+        "doc_total": 26,
+        "picked": [
+          {
+            "name": "European search opinion",
+            "family": "rejection",
+            "date": "2025-11-06",
+            "status": "ok",
+            "bytes": 92573,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/636/CN118050834A/EP/2025-11-06_EP_European_search_opinion_VB5E9Q4LXW25.pdf",
+            "error": null
+          },
+          {
+            "name": "Amendments received before examination",
+            "family": "applicant",
+            "date": "2026-05-12",
+            "status": "ok",
+            "bytes": 407488,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/636/CN118050834A/EP/2026-05-12_EP_Amendments_received_before_examination_URU1N60YT4P5.pdf",
+            "error": null
+          },
+          {
+            "name": "Claims",
+            "family": "claims",
+            "date": "2025-04-02",
+            "status": "ok",
+            "bytes": 56283,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/636/CN118050834A/EP/2025-04-02_EP_Claims_T9P2VFQCQXAJ.pdf",
+            "error": null
+          },
+          {
+            "name": "Supplementary European search report",
+            "family": "citation",
+            "date": "2025-11-06",
+            "status": "ok",
+            "bytes": 59941,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/636/CN118050834A/EP/2025-11-06_EP_Supplementary_European_search_report_V9Z6NQ44BS29.pdf",
+            "error": null
+          },
+          {
+            "name": "Amended claims with annotations",
+            "family": "applicant",
+            "date": "2026-05-12",
+            "status": "ok",
+            "bytes": 199174,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/636/CN118050834A/EP/2026-05-12_EP_Amended_claims_with_annotations_URVKW1P793HY.pdf",
+            "error": null
+          },
+          {
+            "name": "Information on Search Strategy",
+            "family": "citation",
+            "date": "2025-11-06",
+            "status": "ok",
+            "bytes": 31438,
+            "url": "https://zzt00711.github.io/global-dossier/results/jobs/636/CN118050834A/EP/2025-11-06_EP_Information_on_Search_Strategy_V9ZIL6K3RQ0Q.pdf",
+            "error": null
+          }
+        ],
+        "error": null,
+        "note": "该局同族成员 1 个，本代（2022-11-16）未取到文书，已改用更新一代（2023-10-31）"
+      },
+      {
+        "country": "CN",
+        "app_num": "CN.202211435617.A",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      },
+      {
+        "country": "WO",
+        "app_num": "CN.2023128497.W",
+        "status": "skipped",
+        "doc_total": 0,
+        "picked": [],
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "finished_at": "2026-12-30T02:13:12+00:00"
+}
